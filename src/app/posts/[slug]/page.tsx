@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: PageProps<"/posts/[slug]">): 
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
       tags: post.tags,
-      ...(post.image ? { images: [{ url: post.image, width: 1200, height: 675 }] } : {}),
+      ...(post.image ? { images: [{ url: post.image, width: 1200, height: 675, alt: post.title }] } : {}),
     },
     twitter: { card: "summary_large_image", title: post.title, description: post.summary },
   };
@@ -85,6 +85,14 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
               <div className="flex flex-wrap items-center gap-2">
                 {post.tags[0] && <TopicChip tag={post.tags[0]} />}
                 {post.sample && <SampleBadge />}
+                {post.dataYear && (
+                  <span
+                    className="rounded-full bg-zinc-900 px-2.5 py-0.5 text-xs font-semibold tracking-wide text-white"
+                    title={post.kind === "history" ? `Data runs up to ${post.dataYear}` : `Latest available data: ${post.dataYear}`}
+                  >
+                    {post.dataYear} data
+                  </span>
+                )}
               </div>
               <h1 className="mt-3 font-serif text-[2rem] font-bold leading-[1.12] tracking-tight sm:text-[2.75rem]">
                 {post.title}
@@ -131,6 +139,20 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
                     <Link href="/corrections" className="underline">Tell us</Link>.
                   </p>
                 </section>
+              )}
+
+              {/* The share image, shown on the page so readers can save or post it and search engines can index it. */}
+              {(post.chart || post.image) && (
+              <figure className="mt-10">
+                <a href={image} target="_blank" rel="noopener" className="block overflow-hidden rounded-xl border border-[var(--line)]">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={image} alt={`${post.title}: share image`} width={1200} height={675} loading="lazy" className="h-auto w-full" />
+                </a>
+                <figcaption className="mt-2 text-sm text-zinc-500">
+                  Free to share: post this image anywhere with a link to this page.{" "}
+                  <a href={image} download={`${post.slug}.png`} className="underline hover:text-zinc-900">Download it</a>.
+                </figcaption>
+              </figure>
               )}
 
               <div className="dw-share mt-8 flex flex-col gap-4 border-t border-[var(--line)] pt-6">

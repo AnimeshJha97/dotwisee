@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# flags copied from node_modules/flag-icons by scripts/copy-flags.mjs
+/public/flags/

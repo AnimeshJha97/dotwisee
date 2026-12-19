@@ -39,6 +39,23 @@ for (const f of files) {
   if (data.title && String(data.title).length > 70) warnings.push(`${where}: title is ${String(data.title).length} characters; Google cuts titles after about 60`);
   if (data.summary && String(data.summary).length > 170) warnings.push(`${where}: summary is ${String(data.summary).length} characters; Google cuts descriptions after about 160`);
   if (data.summary && String(data.summary).length < 70) warnings.push(`${where}: summary is short (${String(data.summary).length} characters); 120–160 works best in search results`);
+  // Freshness rule (Animesh, 19 Dec 2026): a post is either history or current facts. Current facts must use the
+  // latest data: the publish year, or at the oldest the year before (the newest full year most sources have).
+  // Older data is rejected. See docs/DAILY_TASK.md §0.
+  const isDataPost = Array.isArray(data.sources) && data.sources.length > 0;
+  if (isDataPost) {
+    const year = Number(d(data.updated || data.date).slice(0, 4));
+    const dy = Number(data.dataYear);
+    if (data.kind !== "current" && data.kind !== "history") problems.push(`${where}: kind must be "current" (today's facts) or "history" (how something changed over time)`);
+    if (!Number.isInteger(dy) || dy < 1000) problems.push(`${where}: dataYear must be the year the headline numbers are for, e.g. 2026`);
+    else if (data.kind === "current") {
+      if (dy < year - 1) problems.push(`${where}: stale data: a current-facts post published in ${year} needs ${year} data (or ${year - 1} if no source has ${year} yet), not ${dy}. Find newer data, make it a history post, or pick another topic`);
+      if (data.title && !String(data.title).includes(String(dy))) problems.push(`${where}: a current-facts title must say the data year (${dy})`);
+      const now = new Date().getUTCFullYear();
+      if (dy < now - 1 && dy >= year - 1) warnings.push(`${where}: uses ${dy} data, which is now out of date; refresh it with newer data`);
+    }
+  }
+  if (data.image && !/^(\/|https:\/\/)/.test(String(data.image))) problems.push(`${where}: image must be a /path in public/ or an https URL`);
   if (data.title) {
     const key = String(data.title).toLowerCase().trim();
     if (titles.has(key)) problems.push(`${where}: same title as content/posts/${titles.get(key)}`);

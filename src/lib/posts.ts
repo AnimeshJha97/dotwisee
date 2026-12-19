@@ -20,6 +20,10 @@ export type PostMeta = {
   sources: string[];
   author?: string;
   image?: string;
+  /** "current" = today's facts (must use the latest data), "history" = how something changed over time. */
+  kind?: "current" | "history";
+  /** Year the headline numbers are for, e.g. 2025. Shown as a "2025 data" badge. */
+  dataYear?: number;
   draft: boolean;
   /** First chart in the post, used for the card preview. */
   chart?: ChartSpec;
@@ -97,6 +101,8 @@ function readPostFile(dir: string, file: string): Parsed {
       sources: Array.isArray(data.sources) ? data.sources.map(String) : [],
       author: data.author ? String(data.author) : undefined,
       image: data.image ? String(data.image) : undefined,
+      kind: data.kind === "current" || data.kind === "history" ? data.kind : undefined,
+      dataYear: Number.isInteger(Number(data.dataYear)) && data.dataYear ? Number(data.dataYear) : undefined,
       draft: data.draft === true,
       chart: charts[0],
       leadChartHtml: lead,

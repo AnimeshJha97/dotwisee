@@ -1,0 +1,212 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "Norway",
+   24490
+  ],
+  [
+   "Qatar",
+   18030
+  ],
+  [
+   "Canada",
+   16090
+  ],
+  [
+   "United States",
+   13061
+  ],
+  [
+   "Sweden",
+   12866
+  ],
+  [
+   "South Korea",
+   12090
+  ],
+  [
+   "Australia",
+   10615
+  ],
+  [
+   "Japan",
+   8366
+  ],
+  [
+   "Russia",
+   8168
+  ],
+  [
+   "China",
+   7460
+  ],
+  [
+   "France",
+   7152
+  ],
+  [
+   "Germany",
+   6188
+  ],
+  [
+   "Spain",
+   5744
+  ],
+  [
+   "Malaysia",
+   5556
+  ],
+  [
+   "Italy",
+   5268
+  ],
+  [
+   "United Kingdom",
+   4621
+  ],
+  [
+   "Turkey",
+   4014
+  ],
+  [
+   "South Africa",
+   3658
+  ],
+  [
+   "Brazil",
+   3581
+  ],
+  [
+   "Argentina",
+   3543
+  ],
+  [
+   "Thailand",
+   3143
+  ],
+  [
+   "Vietnam",
+   3087
+  ],
+  [
+   "Mexico",
+   2703
+  ],
+  [
+   "Egypt",
+   2064
+  ],
+  [
+   "India",
+   1423
+  ],
+  [
+   "Philippines",
+   1054
+  ],
+  [
+   "Pakistan",
+   766
+  ],
+  [
+   "Bangladesh",
+   672
+  ],
+  [
+   "Kenya",
+   271
+  ],
+  [
+   "Nigeria",
+   165
+  ]
+ ],
+ "line": {
+  "x": [
+   2001,
+   2005,
+   2009,
+   2013,
+   2017,
+   2021,
+   2025
+  ],
+  "series": [
+   {
+    "name": "India",
+    "values": [
+     545,
+     611,
+     721,
+     884,
+     1074,
+     1187,
+     1423
+    ]
+   },
+   {
+    "name": "China",
+    "values": [
+     1151,
+     1904,
+     2758,
+     3931,
+     4667,
+     5973,
+     7460
+    ]
+   },
+   {
+    "name": "United Kingdom",
+    "values": [
+     6665,
+     6711,
+     6073,
+     5788,
+     5320,
+     4916,
+     4621
+    ]
+   },
+   {
+    "name": "United States",
+    "values": [
+     13190,
+     13729,
+     12901,
+     12850,
+     12368,
+     12326,
+     13061
+    ]
+   },
+   {
+    "name": "World",
+    "values": [
+     2478,
+     2753,
+     2877,
+     3175,
+     3328,
+     3553,
+     3860
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "world": 3860,
+  "india": 1423,
+  "india_rank": 25,
+  "n": 30,
+  "india_share_of_world_pct": 37,
+  "us_over_india": 9.2,
+  "india_growth_since_2000_pct": 163,
+  "china_passed_uk_year": 2019,
+  "india_change_vs_prev_year_pct": 1.5,
+  "uk_change_since_2000_pct": -30,
+  "top_over_bottom": 148,
+  "china_over_world": 1.93
+ }
+}

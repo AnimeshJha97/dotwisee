@@ -52,9 +52,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 ))}
               </ul>
             </nav>
-            <Link href="/about" className="text-sm font-medium text-zinc-600 hover:text-zinc-950">
-              About
-            </Link>
+            <div className="flex items-center gap-5 text-sm font-medium text-zinc-600">
+              <Link href="/posts" className="hover:text-zinc-950">All charts</Link>
+              <Link href="/about" className="hover:text-zinc-950">About</Link>
+            </div>
           </div>
           <nav aria-label="Topics" className="overflow-x-auto border-t border-[var(--line)] px-5 md:hidden">
             <ul className="flex gap-2 whitespace-nowrap py-2.5 text-[0.8rem] font-medium">
@@ -87,6 +88,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               ))}
             </ul>
             <ul className="space-y-2 text-zinc-600">
+              <li><Link href="/posts" className="hover:text-zinc-950">All charts</Link></li>
               <li><Link href="/about" className="hover:text-zinc-950">About</Link></li>
               <li><Link href="/methodology" className="hover:text-zinc-950">Methodology</Link></li>
               <li><Link href="/corrections" className="hover:text-zinc-950">Corrections</Link></li>

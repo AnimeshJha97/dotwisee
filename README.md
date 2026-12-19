@@ -5,7 +5,10 @@ Next.js site, deployed on Vercel at dotwisee.vercel.app.
 
 ## Adding a post
 
-Create `content/posts/<slug>.md` and commit it to `main`. The full format, including charts, is in
+**Easiest:** open [/admin](https://dotwisee.arkionlabs.in/admin) (Decap CMS), write, and press Publish. It commits to
+`main` and the site rebuilds in about a minute. Setup and details: [docs/CMS.md](docs/CMS.md).
+
+**By hand or from the daily task:** Create `content/posts/<slug>.md` and commit it to `main`. The full format, including charts, is in
 [docs/POSTING.md](docs/POSTING.md). Quick version:
 
 ````md
@@ -43,6 +46,7 @@ Run `npm run check` before committing. Add `draft: true` to keep a post hidden u
 | `NEXT_PUBLIC_ADSENSE_SLOT_SIDEBAR` | Ad unit for the sticky sidebar box (desktop only, 300×600) |
 | `NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE` | Ad unit for the banner after each article (never inside the text) |
 | `NEXT_PUBLIC_ADSENSE_SLOT_HOME` | Ad unit for the banner at the bottom of the homepage |
+| `GITHUB_OAUTH_CLIENT_ID`, `GITHUB_OAUTH_CLIENT_SECRET` | GitHub sign-in for the `/admin` editor (see [docs/CMS.md](docs/CMS.md)) |
 | `NEXT_PUBLIC_AD_PREVIEW` | `1` shows dashed boxes where ads will go (for previews only) |
 
 Redeploy after changing a variable. Turn on **Web Analytics** in the Vercel project to start counting visits.
@@ -51,7 +55,8 @@ Redeploy after changing a variable. Turn on **Web Analytics** in the Vercel proj
 
 - `content/posts/` — published posts. `content/examples/` — examples, never published.
 - `src/lib/chart.ts` — chart blocks → HTML/SVG. `src/lib/posts.ts` — reads posts.
-- `src/app/` — pages, plus `sitemap.ts`, `robots.ts`, `feed.xml`, `ads.txt` and social preview images.
+- `public/admin/` — Decap CMS editor (`config.yml` = fields). `src/app/api/auth`, `api/callback` — its GitHub sign-in.
+- `src/app/` — pages (`posts/page.tsx` is the full list of posts), plus `sitemap.ts`, `robots.ts`, `feed.xml`, `ads.txt` and social preview images.
 
 ## Develop
 

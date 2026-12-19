@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const tags = new Set([...topics.map((t) => t.tag), ...getAllTags()]);
   return [
     { url: site.url, lastModified: latest, changeFrequency: "daily", priority: 1 },
+    { url: `${site.url}/posts`, lastModified: latest, changeFrequency: "daily", priority: 0.9 },
     ...posts.map((p) => ({
       url: `${site.url}/posts/${p.slug}`,
       lastModified: p.updated ?? p.date,

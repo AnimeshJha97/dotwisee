@@ -8,11 +8,13 @@ import { site } from "@/lib/site";
 
 // How many posts show their full chart on the homepage before the compact grid.
 const FEATURED = 5;
+// How many compact cards follow before the "See all charts" link (the rest live on /posts).
+const MORE = 8;
 
 export default function Home() {
   const posts = getAllPosts();
   const featured = posts.slice(0, FEATURED);
-  const more = posts.slice(FEATURED);
+  const more = posts.slice(FEATURED, FEATURED + MORE);
   return (
     <>
       <JsonLd
@@ -57,6 +59,14 @@ export default function Home() {
             ))}
           </div>
         </section>
+      )}
+
+      {posts.length > FEATURED && (
+        <p className="mt-8">
+          <Link href="/posts" className="inline-flex items-center gap-1 font-semibold text-[var(--dw-blue-text)] hover:underline">
+            See all {posts.length} charts <span aria-hidden="true">→</span>
+          </Link>
+        </p>
       )}
 
       <AdSlot kind="wide" slot={site.adSlots.home} className="mt-16" />

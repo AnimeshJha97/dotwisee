@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { Marked } from "marked";
-import { ChartError, parseChart, renderChart, type ChartSpec } from "./chart";
+import { ChartError, parseChart, renderChart, repairEscapedCharts, type ChartSpec } from "./chart";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
 // Local design previews only: INCLUDE_EXAMPLES=1 also loads content/examples/.
@@ -81,7 +81,8 @@ type Parsed = { meta: PostMeta; html: string };
 function readPostFile(dir: string, file: string): Parsed {
   const slug = file.replace(/\.md$/, "");
   const raw = fs.readFileSync(path.join(dir, file), "utf8");
-  const { data, content } = matter(raw);
+  const { data, content: original } = matter(raw);
+  const content = repairEscapedCharts(original);
   const { html, charts, lead } = renderMarkdown(content, slug);
   const words = content.replace(/```[\s\S]*?```/g, "").split(/\s+/).filter(Boolean).length;
   return {

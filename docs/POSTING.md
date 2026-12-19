@@ -25,6 +25,9 @@ draft: true                 # hide the post until a person approves it (then del
 ---
 ```
 
+Posts saved from the CMS editor (`/admin`, see [CMS.md](CMS.md)) write the same fields in YAML block style
+(`tags:` followed by `- item` lines, unquoted dates). Both styles are valid; leave either as it is.
+
 Dates are compared in UTC at build time. A post dated in the future only appears after a build on or after that
 date, and a build happens on every commit, so the daily task should commit on (or after) the publish date.
 

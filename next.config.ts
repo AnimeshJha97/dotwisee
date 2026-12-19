@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Decap CMS editor: /admin serves public/admin/index.html.
+  async rewrites() {
+    return [{ source: "/admin", destination: "/admin/index.html" }];
+  },
   turbopack: {
     rules: {
       "*.css": {

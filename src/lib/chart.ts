@@ -463,3 +463,14 @@ export function renderThumb(spec: ChartSpec): string {
   }
   return `<svg class="dw-thumb" viewBox="0 0 ${W} ${H}" aria-hidden="true">${inner}</svg>`;
 }
+
+/**
+ * Markdown typed into the CMS's rich-text mode gets escaped (\`\`\`chart, \[India, 42]).
+ * Turn such blocks back into real chart blocks so a post never shows raw YAML.
+ */
+export function repairEscapedCharts(markdown: string): string {
+  return markdown.replace(/^\\`\\`\\`chart([^\n]*)\n([\s\S]*?)^\\`\\`\\`[ \t]*$/gm, (_m, info: string, body: string) => {
+    const clean = body.replace(/\\([\\`*_{}\[\]()#+\-.!<>|~])/g, "$1");
+    return "```chart" + info + "\n" + clean + "```";
+  });
+}

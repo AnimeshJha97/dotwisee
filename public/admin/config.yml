@@ -1,0 +1,121 @@
+# Decap CMS settings. The editor lives at /admin.
+# Every "Publish" commits the post straight to `main`, and Vercel rebuilds the site (about a minute).
+# Posts are written in the exact format of docs/POSTING.md, the same files the daily task writes.
+
+backend:
+  name: github
+  repo: AnimeshJha97/dotwisee
+  branch: main
+  # GitHub sign-in goes through the site's own small OAuth helper (src/app/api/auth and /api/callback).
+  base_url: https://dotwisee.arkionlabs.in
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "CMS: add post {{slug}}"
+    update: "CMS: update post {{slug}}"
+    delete: "CMS: delete post {{slug}}"
+    uploadMedia: "CMS: upload {{path}}"
+    deleteMedia: "CMS: delete {{path}}"
+
+# On your own computer: run `npx decap-server` next to `npm run dev`, then open
+# http://localhost:3000/admin to edit local files without signing in to GitHub.
+local_backend: true
+
+# No editorial workflow: Publish goes live. Use the "Draft" switch to keep a post hidden.
+site_url: https://dotwisee.arkionlabs.in
+display_url: https://dotwisee.arkionlabs.in
+logo_url: /icon.svg
+
+media_folder: public/images/posts
+public_folder: /images/posts
+
+collections:
+  - name: posts
+    label: Posts
+    label_singular: Post
+    description: >
+      Each post is content/posts/<slug>.md. The first chart in the body is shown under the headline and on the
+      homepage, and the title and summary become the Google title and description.
+    folder: content/posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{slug}}"
+    preview_path: "posts/{{slug}}"
+    summary: "{{date}} · {{title}}"
+    sortable_fields: ["date", "title"]
+    view_filters:
+      - { label: Drafts, field: draft, pattern: true }
+    fields:
+      - label: Title
+        name: title
+        widget: string
+        hint: >
+          Says exactly what the chart shows, e.g. "Ranked: Average Monthly Salary in 40 Countries (2026)".
+          This is the headline, the Google result title and the share title. Aim for 50–65 characters; never
+          change it to the same title as another post. The web address is made from it and must not change later.
+        pattern: ['^.{10,90}$', "Keep the title between 10 and 90 characters (50–65 is best for Google)."]
+      - label: Publish date
+        name: date
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        picker_utc: true
+        default: "{{now}}"
+        hint: A future date keeps the post hidden until the site rebuilds on or after that day.
+      - label: Summary
+        name: summary
+        widget: text
+        hint: >
+          The answer, with its number. Shown under the headline, on the homepage card, and as the Google
+          description. 120–160 characters is best.
+        pattern: ['^[\s\S]{40,220}$', "Keep the summary between 40 and 220 characters (120–160 is best for Google)."]
+      - label: Tags
+        name: tags
+        widget: list
+        hint: >
+          Comma separated. The first tag is the topic label. Pillars: money, careers, tech, countries, india.
+        default: ["countries"]
+      - label: Region
+        name: region
+        widget: select
+        options: ["global", "india", "us", "uk", "europe", "asia"]
+        default: global
+        hint: Who the post is aimed at (used for scheduling, not shown).
+      - label: Sources
+        name: sources
+        widget: list
+        hint: Every dataset URL used, comma separated. Shown at the bottom of the post.
+        default: []
+      - label: Updated on
+        name: updated
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        picker_utc: true
+        required: false
+        hint: Only when the numbers are refreshed. Shown under the headline and tells Google the page changed.
+      - label: Author
+        name: author
+        widget: string
+        required: false
+        hint: Leave empty for the site's default byline.
+      - label: Preview image
+        name: image
+        widget: image
+        required: false
+        hint: Optional 1200×675 image for shares. Leave empty and one is made from the title and chart.
+      - label: Draft (hidden from the site)
+        name: draft
+        widget: boolean
+        default: false
+        required: false
+      - label: Body
+        name: body
+        widget: markdown
+        modes: ["raw", "rich_text"]
+        hint: >
+          Opens in Markdown mode, so text pasted from the posting guide or an AI draft is saved exactly as written.
+          Switch to Rich Text for formatting buttons and the + → Chart block. Order: two sentences with the finding,
+          the chart, 3–5 bullet takeaways, then "## How we made this". Numbers come from the dataset, never memory.

@@ -30,6 +30,9 @@ date, and a build happens on every commit, so the daily task should commit on (o
 
 ## 3. Body: answer first
 
+The **first chart** in the file is always shown right under the headline and summary (and on the homepage),
+wherever it sits in the Markdown. So the `summary` must state the finding with its number.
+
 1. First two sentences: the finding and its number.
 2. The chart (a `chart` block, below).
 3. 3–5 takeaways as a bulleted list.

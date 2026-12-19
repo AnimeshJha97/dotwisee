@@ -13,7 +13,7 @@ export function ShareLinks({ url, title }: { url: string; title: string }) {
     { name: "Reddit", href: `https://www.reddit.com/submit?url=${u}&title=${t}` },
   ];
   const btn =
-    "rounded-full border border-zinc-300 px-3 py-1 text-sm text-zinc-700 hover:border-zinc-900 hover:text-zinc-900 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-100 dark:hover:text-zinc-100";
+    "rounded-full border border-zinc-300 px-3 py-1 text-sm text-zinc-700 hover:border-zinc-900 hover:text-zinc-900";
   return (
     <div className="flex flex-wrap items-center gap-2">
       <span className="mr-1 text-sm font-medium">Share</span>

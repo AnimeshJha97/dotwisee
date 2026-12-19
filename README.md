@@ -40,8 +40,10 @@ Run `npm run check` before committing. Add `draft: true` to keep a post hidden u
 | `NEXT_PUBLIC_AUTHOR_NAME` | Byline on posts and in article markup (default "Dotwisee Editors") |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Shown on Contact, Privacy, Corrections |
 | `NEXT_PUBLIC_ADSENSE_CLIENT` | `ca-pub-...` from AdSense. Turns on the AdSense script and `/ads.txt` |
-| `NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE` | Ad unit id for the slot at the end of each post |
-| `NEXT_PUBLIC_ADSENSE_SLOT_FEED` | Ad unit id for the slot in the homepage list |
+| `NEXT_PUBLIC_ADSENSE_SLOT_SIDEBAR` | Ad unit for the sticky sidebar box (desktop only, 300×600) |
+| `NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE` | Ad unit for the banner after each article (never inside the text) |
+| `NEXT_PUBLIC_ADSENSE_SLOT_HOME` | Ad unit for the banner at the bottom of the homepage |
+| `NEXT_PUBLIC_AD_PREVIEW` | `1` shows dashed boxes where ads will go (for previews only) |
 
 Redeploy after changing a variable. Turn on **Web Analytics** in the Vercel project to start counting visits.
 
@@ -56,4 +58,10 @@ Redeploy after changing a variable. Turn on **Web Analytics** in the Vercel proj
 ```bash
 npm install
 npm run dev
+```
+
+Design preview with sample posts (made-up numbers, never published) and ad placeholders:
+
+```bash
+INCLUDE_EXAMPLES=1 NEXT_PUBLIC_AD_PREVIEW=1 npm run build && INCLUDE_EXAMPLES=1 npm start
 ```

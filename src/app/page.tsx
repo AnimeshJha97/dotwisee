@@ -1,15 +1,20 @@
 import Link from "next/link";
 import { AdSlot } from "@/components/AdSlot";
 import { JsonLd } from "@/components/JsonLd";
-import { PostCard } from "@/components/PostCard";
+import { FeatureCard, PostCard } from "@/components/PostCard";
+import { Sidebar } from "@/components/Sidebar";
 import { getAllPosts } from "@/lib/posts";
-import { site, topics } from "@/lib/site";
+import { site } from "@/lib/site";
+
+// How many posts show their full chart on the homepage before the compact grid.
+const FEATURED = 5;
 
 export default function Home() {
   const posts = getAllPosts();
-  const [lead, ...rest] = posts;
+  const featured = posts.slice(0, FEATURED);
+  const more = posts.slice(FEATURED);
   return (
-    <div>
+    <>
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -20,50 +25,52 @@ export default function Home() {
           publisher: { "@type": "Organization", name: site.name, url: site.url, logo: `${site.url}/icon.svg` },
         }}
       />
-      <section className="mb-12 max-w-3xl">
-        <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-          The world, one chart at a time.
-        </h1>
-        <p className="mt-4 text-lg text-zinc-600 dark:text-zinc-400">
-          Short, sourced data stories on how countries compare, with India always in the frame. Find your dot.
+      <h1 className="sr-only">{site.name}: the world in charts</h1>
+      <div className="mb-6 flex items-center gap-3 text-sm text-zinc-600">
+        <span className="flex shrink-0 gap-1" aria-hidden="true">
+          {["#c3ccd8", "#c3ccd8", "#257de0", "#c3ccd8"].map((c, i) => (
+            <span key={i} className="h-2.5 w-2.5 rounded-full" style={{ background: c }} />
+          ))}
+        </span>
+        <p>
+          <span className="font-semibold text-zinc-900">The world, one chart at a time.</span> How countries compare,
+          with India always in <span className="font-semibold text-[var(--dw-blue-text)]">blue</span>.
         </p>
-      </section>
+      </div>
 
-      {lead ? (
-        <>
-          <section aria-label="Latest" className="border-b border-zinc-200 pb-12 dark:border-zinc-800">
-            <PostCard post={lead} large />
-          </section>
-          {rest.length > 0 && (
-            <section aria-label="More charts" className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-              {rest.map((p, i) => (
-                <div key={p.slug} className="contents">
-                  <PostCard post={p} />
-                  {i === 5 && site.adSlots.feed && (
-                    <div className="sm:col-span-2 lg:col-span-3">
-                      <AdSlot client={site.adsenseClient} slot={site.adSlots.feed} className="!my-0" />
-                    </div>
-                  )}
-                </div>
-              ))}
-            </section>
-          )}
-        </>
-      ) : (
-        <p className="text-zinc-500">The first charts are on the way.</p>
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
+        <div className="min-w-0 space-y-8">
+          {featured.length === 0 && <p className="card p-8 text-zinc-500">The first charts are on the way.</p>}
+          {featured.map((p, i) => (
+            <FeatureCard key={p.slug} post={p} lead={i === 0} />
+          ))}
+        </div>
+        <Sidebar latest={posts.slice(FEATURED, FEATURED + 5)} showAbout />
+      </div>
+
+      {more.length > 0 && (
+        <section aria-labelledby="more" className="mt-16">
+          <h2 id="more" className="font-serif text-2xl font-bold">More charts</h2>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {more.map((p) => (
+              <PostCard key={p.slug} post={p} />
+            ))}
+          </div>
+        </section>
       )}
 
-      <section aria-label="Topics" className="mt-20 rounded-2xl bg-[var(--dw-surface-2)] p-8">
-        <h2 className="font-serif text-2xl font-semibold">Browse by topic</h2>
-        <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
-          {topics.map((t) => (
-            <li key={t.tag}>
-              <Link href={`/topics/${t.tag}`} className="font-semibold hover:underline">{t.name}</Link>
-              <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{t.blurb}</p>
-            </li>
-          ))}
-        </ul>
+      <AdSlot kind="wide" slot={site.adSlots.home} className="mt-16" />
+
+      <section aria-label="Topics" className="mt-12">
+        <p className="text-sm text-zinc-600">
+          Browse by topic:{" "}
+          <Link href="/topics/india" className="font-semibold text-[var(--dw-blue-text)] hover:underline">India vs the world</Link>,{" "}
+          <Link href="/topics/money" className="font-semibold hover:underline">money</Link>,{" "}
+          <Link href="/topics/careers" className="font-semibold hover:underline">careers</Link>,{" "}
+          <Link href="/topics/tech" className="font-semibold hover:underline">tech</Link> and{" "}
+          <Link href="/topics/countries" className="font-semibold hover:underline">countries</Link>.
+        </p>
       </section>
-    </div>
+    </>
   );
 }

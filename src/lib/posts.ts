@@ -5,6 +5,9 @@ import { Marked } from "marked";
 import { ChartError, parseChart, renderChart, type ChartSpec } from "./chart";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
+// Local design previews only: INCLUDE_EXAMPLES=1 also loads content/examples/.
+const EXAMPLES_DIR = path.join(process.cwd(), "content", "examples");
+const includeExamples = process.env.INCLUDE_EXAMPLES === "1";
 
 export type PostMeta = {
   slug: string;
@@ -20,6 +23,10 @@ export type PostMeta = {
   draft: boolean;
   /** First chart in the post, used for the card preview. */
   chart?: ChartSpec;
+  /** The first chart, rendered. Shown right under the headline and on the homepage. */
+  leadChartHtml?: string;
+  /** Example post with made-up numbers (local previews only). */
+  sample: boolean;
   readingMinutes: number;
 };
 
@@ -39,8 +46,9 @@ function dateStr(v: unknown): string {
 }
 
 /** Markdown → HTML, turning ```chart blocks into rendered charts. */
-function renderMarkdown(body: string, slug: string): { html: string; charts: ChartSpec[] } {
+function renderMarkdown(body: string, slug: string): { html: string; charts: ChartSpec[]; lead?: string } {
   const charts: ChartSpec[] = [];
+  let lead: string | undefined;
   const md = new Marked({
     renderer: {
       code({ text, lang }) {
@@ -48,7 +56,13 @@ function renderMarkdown(body: string, slug: string): { html: string; charts: Cha
         try {
           const spec = parseChart(text);
           charts.push(spec);
-          return renderChart(spec);
+          const out = renderChart(spec);
+          // The first chart is lifted out and shown right under the headline.
+          if (charts.length === 1) {
+            lead = out;
+            return "";
+          }
+          return out;
         } catch (e) {
           if (e instanceof ChartError) {
             throw new Error(`content/posts/${slug}.md: chart ${charts.length + 1}: ${e.message}`);
@@ -59,16 +73,16 @@ function renderMarkdown(body: string, slug: string): { html: string; charts: Cha
     },
   });
   const html = md.parse(body, { async: false });
-  return { html, charts };
+  return { html, charts, lead };
 }
 
 type Parsed = { meta: PostMeta; html: string };
 
-function readPostFile(file: string): Parsed {
+function readPostFile(dir: string, file: string): Parsed {
   const slug = file.replace(/\.md$/, "");
-  const raw = fs.readFileSync(path.join(POSTS_DIR, file), "utf8");
+  const raw = fs.readFileSync(path.join(dir, file), "utf8");
   const { data, content } = matter(raw);
-  const { html, charts } = renderMarkdown(content, slug);
+  const { html, charts, lead } = renderMarkdown(content, slug);
   const words = content.replace(/```[\s\S]*?```/g, "").split(/\s+/).filter(Boolean).length;
   return {
     meta: {
@@ -84,6 +98,8 @@ function readPostFile(file: string): Parsed {
       image: data.image ? String(data.image) : undefined,
       draft: data.draft === true,
       chart: charts[0],
+      leadChartHtml: lead,
+      sample: dir === EXAMPLES_DIR,
       readingMinutes: Math.max(1, Math.round(words / 220)),
     },
     html,
@@ -94,12 +110,15 @@ let cache: Parsed[] | null = null;
 
 function loadAll(): Parsed[] {
   if (cache && process.env.NODE_ENV === "production") return cache;
-  const all = fs.existsSync(POSTS_DIR)
-    ? fs
-        .readdirSync(POSTS_DIR)
-        .filter((f) => f.endsWith(".md"))
-        .map(readPostFile)
-    : [];
+  const dirs = includeExamples ? [POSTS_DIR, EXAMPLES_DIR] : [POSTS_DIR];
+  const all = dirs.flatMap((dir) =>
+    fs.existsSync(dir)
+      ? fs
+          .readdirSync(dir)
+          .filter((f) => f.endsWith(".md"))
+          .map((f) => readPostFile(dir, f))
+      : [],
+  );
   cache = all;
   return all;
 }

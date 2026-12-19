@@ -1,0 +1,109 @@
+# Posting guide (for people and the daily posting task)
+
+Every post is one Markdown file: `content/posts/<slug>.md`. Commit it to `main` and Vercel publishes it.
+
+## 1. File name
+
+`<slug>.md`, lowercase words joined by dashes, e.g. `average-salary-by-country-2026.md`. The slug becomes the URL
+(`/posts/average-salary-by-country-2026`), so never rename a published post.
+
+## 2. Frontmatter
+
+```yaml
+---
+title: "Ranked: Average Monthly Salary in 40 Countries (2026)"   # says exactly what the chart shows
+date: "2026-12-20"          # publish date. Future dates stay hidden until a build on/after that day
+summary: "Switzerland pays the most; India ranks 34th at $410 a month."  # the answer, with a number
+tags: ["money", "india"]    # first tag is the topic label. Pillars: money, careers, tech, countries, india
+region: "global"            # target audience region (used by the scheduler, not shown)
+sources: ["https://data.worldbank.org/..."]   # every dataset used
+# optional:
+updated: "2027-01-15"       # set when the numbers are refreshed; shown under the headline
+author: "Name"              # overrides the site's default byline
+image: "/charts/my-preview.png"  # custom 1200x675 preview image in public/; otherwise one is generated
+draft: true                 # hide the post until a person approves it (then delete this line)
+---
+```
+
+Dates are compared in UTC at build time. A post dated in the future only appears after a build on or after that
+date, and a build happens on every commit, so the daily task should commit on (or after) the publish date.
+
+## 3. Body: answer first
+
+1. First two sentences: the finding and its number.
+2. The chart (a `chart` block, below).
+3. 3–5 takeaways as a bulleted list.
+4. `## How we made this`: the method, any calculation, data years.
+
+Sources go in the frontmatter, not the body; the page lists them automatically.
+
+## 4. Charts
+
+Write a fenced code block with the language `chart`. The contents are YAML (JSON also works). The site draws it,
+adds hover values and a "Show the data" table, and highlights **India** in blue automatically when it is in the data.
+
+**Numbers must come from the dataset via code, never typed from memory.**
+
+### Ranked bar (the workhorse)
+
+````md
+```chart
+type: bar
+title: "Average monthly salary, 2026"
+subtitle: "US dollars, after tax"
+prefix: "$"
+source: "ILO, ILOSTAT"
+sourceUrl: "https://ilostat.ilo.org/data/"
+data:
+  - [Switzerland, 6100]
+  - [United States, 4800]
+  - [India, 410]
+```
+````
+
+### Line over time
+
+````md
+```chart
+type: line
+title: "GDP per person, 2000–2024"
+prefix: "$"
+x: [2000, 2008, 2016, 2024]
+series:
+  - name: India
+    values: [440, 990, 1730, 2480]
+  - name: World
+    values: [5500, 9400, 10300, 13100]
+```
+````
+
+### All options
+
+| Key | Used by | Meaning |
+| --- | --- | --- |
+| `type` | all | `bar` (ranked, horizontal), `column`, `dot` (dot plot, axis need not start at 0), `line` |
+| `title`, `subtitle` | all | shown above the chart |
+| `data` | bar, column, dot | list of `[label, value]` or `{ label, value }` |
+| `x`, `series` | line | `x`: list of years/labels; `series`: list of `{ name, values }`, one value per x (`null` for gaps) |
+| `sort` | bar, column, dot | `desc` (default), `asc` or `none` (keep the given order; use for years in columns) |
+| `highlight` | all | labels/series to show in blue. Default: India if present. `highlight: []` for none |
+| `prefix`, `suffix` | all | e.g. `"$"`, `"%"`, `" kWh"` (note the space) |
+| `decimals` | all | fixed number of decimals |
+| `compact` | all | `true` shows 1.2M, 3.4B |
+| `source`, `sourceUrl`, `note` | all | shown under the chart |
+
+Limits: line charts take at most 8 series (4 or fewer get labels at the line ends). Keep column charts to about
+15 bars and ranked bars to about 30.
+
+See `content/examples/chart-gallery.md` for every type (that folder is never published). The example numbers in
+this guide and the gallery are illustrative only.
+
+## 5. Check before committing
+
+```bash
+npm run check          # checks frontmatter and every chart block
+npm run build          # full build; fails on a broken chart
+```
+
+A broken chart fails the build, and Vercel then keeps the previous version live, so always run `npm run check`
+first.

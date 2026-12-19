@@ -3,14 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/copy-flags.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/copy-flags.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "check": "node --experimental-strip-types --no-warnings scripts/check-posts.mjs"
   },
   "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/source-serif-4": "^5.3.2",
     "@vercel/analytics": "^2.0.1",
+    "flag-icons": "^7.9.0",
     "gray-matter": "^4.0.3",
     "js-yaml": "^5.6.1",
     "marked": "^18.4.2",

@@ -125,6 +125,17 @@ body {
 }
 .dw-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; color: var(--dw-text-2); }
 .dw-track { position: relative; height: 18px; }
+.dw-flag {
+  display: inline-block;
+  width: 20px;
+  height: 15px;
+  margin: -2px 0.4rem 0 0;
+  vertical-align: middle;
+  border-radius: 2px;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08);
+}
+.dw-table .dw-flag { width: 16px; height: 12px; margin-right: 0.35rem; }
 .dw-fill {
   position: absolute;
   top: 0;

@@ -12,6 +12,15 @@ on its own, and when in doubt it should skip a day rather than publish something
   news article, or from an LLM answer. If the data can't be fetched, pick another topic.
 - Only use data that may be republished with credit (World Bank, OWID, IMF, UN, OECD, ILO, national statistics
   offices and other CC BY / open-licence sources). Note the licence in "How we made this".
+- **History or current facts, never stale facts.** Every post is one of two kinds (Animesh's rule, 19 Dec 2026):
+  - `kind: "current"`: how things stand now ("Electricity use per person", "Average salary by country"). It
+    **must use the latest data**: the current year where a source has it (IMF World Economic Outlook estimates,
+    monthly or quarterly series), otherwise last year (the newest full year most annual datasets have). Anything
+    older is an automatic rejection, even if it is the newest the dataset offers: pick another dataset or topic.
+    `npm run check` fails such a post.
+  - `kind: "history"`: how something changed over a long span ("India's electricity use, 1985–2025"). Old years
+    are the point here, but the series must still run to the newest year available.
+  - Set `dataYear:` to the year the headline numbers are for, and put that year in the title of a current post.
 - One post per run. Never edit or rename a published post (except to fix a broken build).
 - Follow `docs/POSTING.md` for the file format and chart blocks. It wins if this file and it ever disagree.
 
@@ -34,8 +43,9 @@ on its own, and when in doubt it should skip a day rather than publish something
    Bank indicators use OWID's copies (OWID republishes most WDI series, credited "World Bank via OWID"), and
    cite both. If a host is refused, use another source or another topic; don't try to work around it.
 2. Run it and save the output as `data/<slug>/chart.json`. Commit both files with the post so anyone can re-run it.
-3. Use the latest year with data for most countries, and say which year. Drop countries with missing values
-   rather than guessing. Round in code.
+3. Use the latest year with data for most countries, and say which year. For a current post that year must be this
+   year or last year (see §0); if the dataset stops earlier, it is the wrong dataset for today. When a few countries
+   lack the newest year, drop or swap them rather than falling back to an older year. Round in code.
 4. Sanity-check: India's value and the top value should be plausible. If anything looks wrong (a unit off by
    1000, a country far off the rest), check the dataset's units and notes; if still unsure, choose another topic.
 
@@ -52,6 +62,20 @@ on its own, and when in doubt it should skip a day rather than publish something
    - `## How we made this`: source, year, filters, calculations, licence.
 3. Plain, friendly English for a general reader. No hype, no claims the data doesn't show, no investment, medical
    or legal advice.
+
+## 3b. The share image (our answer to Visual Capitalist)
+
+Visual Capitalist is our direct competitor. Their posts win clicks with a big image that shows up in Google
+results, Google Discover and social shares, and makes people ask "is my country on this?". Every Dotwisee post
+gets one automatically at `/posts/<slug>/opengraph-image` (1200×675): the title, the top of the ranking with
+flags and values, India's rank, a "2025 DATA" badge from `dataYear`, and the source. It is built from the
+**first chart**, so make that chart earn the click:
+
+- The first chart should be a ranked `bar` of countries (the image shows the top 8 plus India with its rank).
+  Use country names exactly as in `src/lib/countries.ts` (e.g. "United States", "South Korea") so flags appear.
+- Give it a short, plain `title` (it is printed on the image) and a `subtitle` with the unit.
+- Write the post title as the question the image answers: "Ranked: …", "Which countries …", "… by country (2026)".
+- Open `/posts/<slug>/opengraph-image` after `npm run build && npx next start` if you want to see it.
 
 ## 4. Check
 

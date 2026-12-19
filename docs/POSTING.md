@@ -17,10 +17,12 @@ summary: "Switzerland pays the most; India ranks 34th at $410 a month."  # the a
 tags: ["money", "india"]    # first tag is the topic label. Pillars: money, careers, tech, countries, india
 region: "global"            # target audience region (used by the scheduler, not shown)
 sources: ["https://data.worldbank.org/..."]   # every dataset used
+kind: "current"             # "current" = how things stand now (must use this or last year's data) or "history"
+dataYear: 2026              # year the headline numbers are for; shown as a "2026 data" badge and on the share image
 # optional:
 updated: "2027-01-15"       # set when the numbers are refreshed; shown under the headline
 author: "Name"              # overrides the site's default byline
-image: "/charts/my-preview.png"  # custom 1200x675 preview image in public/; otherwise one is generated
+image: "/charts/my-preview.png"  # custom 1200x675 share image in public/; otherwise one is drawn from the first chart
 draft: true                 # hide the post until a person approves it (then delete this line)
 ---
 ```
@@ -30,6 +32,9 @@ Posts saved from the CMS editor (`/admin`, see [CMS.md](CMS.md)) write the same 
 
 Dates are compared in UTC at build time. A post dated in the future only appears after a build on or after that
 date, and a build happens on every commit, so the daily task should commit on (or after) the publish date.
+
+`npm run check` rejects a data post without `kind` and `dataYear`, and a `current` post whose data is older than
+last year: current facts must be the latest facts.
 
 ## 3. Body: answer first
 
@@ -46,7 +51,9 @@ Sources go in the frontmatter, not the body; the page lists them automatically.
 ## 4. Charts
 
 Write a fenced code block with the language `chart`. The contents are YAML (JSON also works). The site draws it,
-adds hover values and a "Show the data" table, and highlights **India** in blue automatically when it is in the data.
+adds hover values and a "Show the data" table, puts a flag next to every country name it knows
+(`src/lib/countries.ts`), and highlights **India** in blue automatically when it is in the data. The first chart
+also becomes the post's share image (title, top 8 with flags, India's rank, data year).
 
 **Numbers must come from the dataset via code, never typed from memory.**
 

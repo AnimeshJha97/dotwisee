@@ -3,6 +3,7 @@
 // and Google can read the numbers. A small client script adds hover tooltips.
 // See docs/POSTING.md for the format.
 import { load as loadYaml } from "js-yaml";
+import { flagUrl } from "./countries.ts";
 
 export type ChartType = "bar" | "column" | "line" | "dot";
 
@@ -132,6 +133,12 @@ export function parseChart(source: string): ChartSpec {
 
 // ---------- formatting ----------
 
+/** A small flag before a country name (nothing for years, regions or "World"). */
+function flag(label: string): string {
+  const u = flagUrl(label);
+  return u ? `<img class="dw-flag" src="${u}" alt="" width="20" height="15" loading="lazy" decoding="async">` : "";
+}
+
 function esc(s: string): string {
   return s
     .replace(/&/g, "&amp;")
@@ -215,7 +222,7 @@ function table(spec: ChartSpec): string {
     rows = spec.data
       .map(
         (d, i) =>
-          `<tr${spec.highlight.includes(d.label) ? ' class="is-hl"' : ""}><td>${i + 1}</td><th scope="row">${esc(d.label)}</th><td>${esc(formatValue(spec, d.value))}</td></tr>`,
+          `<tr${spec.highlight.includes(d.label) ? ' class="is-hl"' : ""}><td>${i + 1}</td><th scope="row">${flag(d.label)}${esc(d.label)}</th><td>${esc(formatValue(spec, d.value))}</td></tr>`,
       )
       .join("");
   }
@@ -239,7 +246,7 @@ function renderBar(spec: ChartSpec): string {
       const left = ((Math.min(d.value, 0) - lo) / span) * 100;
       const width = (Math.abs(d.value) / span) * 100;
       const tip = `${d.label}: ${formatValue(spec, d.value)}`;
-      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label">${esc(d.label)}</span><span class="dw-track">${
+      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label">${flag(d.label)}${esc(d.label)}</span><span class="dw-track">${
         lo < 0 ? `<span class="dw-zero" style="left:${pct(zero)}"></span>` : ""
       }<span class="dw-fill${d.value < 0 ? " is-neg" : ""}" style="left:${pct(left)};width:${pct(width)}"></span></span><span class="dw-val">${esc(formatValue(spec, d.value))}</span></div>`;
     })
@@ -257,7 +264,7 @@ function renderDot(spec: ChartSpec): string {
     .map((d) => {
       const hl = spec.highlight.includes(d.label);
       const tip = `${d.label}: ${formatValue(spec, d.value)}`;
-      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label">${esc(d.label)}</span><span class="dw-track dw-dottrack">${grid}<span class="dw-stem" style="width:${pct(pos(d.value))}"></span><span class="dw-dot" style="left:${pct(pos(d.value))}"></span></span><span class="dw-val">${esc(formatValue(spec, d.value))}</span></div>`;
+      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label">${flag(d.label)}${esc(d.label)}</span><span class="dw-track dw-dottrack">${grid}<span class="dw-stem" style="width:${pct(pos(d.value))}"></span><span class="dw-dot" style="left:${pct(pos(d.value))}"></span></span><span class="dw-val">${esc(formatValue(spec, d.value))}</span></div>`;
     })
     .join("");
   const axis = `<div class="dw-row dw-axisrow" aria-hidden="true"><span class="dw-label"></span><span class="dw-track">${ticks

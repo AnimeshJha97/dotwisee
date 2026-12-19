@@ -82,6 +82,23 @@ collections:
         options: ["global", "india", "us", "uk", "europe", "asia"]
         default: global
         hint: Who the post is aimed at (used for scheduling, not shown).
+      - label: Post kind
+        name: kind
+        widget: select
+        options:
+          - { label: "Current facts (must use this or last year's data)", value: current }
+          - { label: "History (how something changed over time)", value: history }
+        default: current
+        hint: >
+          Current-facts posts with older data are rejected. Example: in 2026, electricity use per person needs 2026
+          figures, or 2025 if no source has 2026 yet. Never 2024.
+      - label: Data year
+        name: dataYear
+        widget: number
+        value_type: int
+        min: 1900
+        max: 2100
+        hint: The year the headline numbers are for. Shown as a "2025 data" badge and on the share image; put it in a current post's title.
       - label: Sources
         name: sources
         widget: list
@@ -105,7 +122,9 @@ collections:
         name: image
         widget: image
         required: false
-        hint: Optional 1200×675 image for shares. Leave empty and one is made from the title and chart.
+        hint: >
+          Optional 1200×675 share image. Leave empty: one is drawn from the first chart (title, top 8 countries with
+          flags, India's rank, data year), which is what Google and social feeds show.
       - label: Draft (hidden from the site)
         name: draft
         widget: boolean

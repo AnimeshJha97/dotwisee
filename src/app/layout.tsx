@@ -26,36 +26,41 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, "max-image-preview": "large" },
 };
 
-export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#121212" },
-  ],
-};
-
-const nav = topics.filter((t) => t.tag !== "countries");
+export const viewport: Viewport = { themeColor: "#ffffff", colorScheme: "light" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${inter.variable} ${serif.variable} ${mono.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
-        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-background focus:px-3 focus:py-2">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2">
           Skip to content
         </a>
-        <header className="border-b border-zinc-200 dark:border-zinc-800">
-          <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-4">
+        <header className="border-b border-[var(--line)] bg-white">
+          <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-6 px-5 py-3.5">
             <Link href="/" aria-label={`${site.name} home`}>
               <Logo />
             </Link>
-            <Link href="/about" className="text-sm text-zinc-600 hover:text-foreground dark:text-zinc-400">
+            <nav aria-label="Topics" className="hidden md:block">
+              <ul className="flex items-center gap-6 text-sm font-medium">
+                {topics.map((t) => (
+                  <li key={t.tag}>
+                    <Link href={`/topics/${t.tag}`} className="group flex items-center gap-2 text-zinc-700 hover:text-zinc-950">
+                      <span className="h-2 w-2 rounded-full transition-transform group-hover:scale-125" style={{ background: t.color }} />
+                      {t.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <Link href="/about" className="text-sm font-medium text-zinc-600 hover:text-zinc-950">
               About
             </Link>
           </div>
-          <nav aria-label="Topics" className="mx-auto max-w-6xl overflow-x-auto px-5">
-            <ul className="flex gap-5 whitespace-nowrap pb-3 text-sm">
-              {nav.map((t) => (
+          <nav aria-label="Topics" className="overflow-x-auto border-t border-[var(--line)] px-5 md:hidden">
+            <ul className="flex gap-2 whitespace-nowrap py-2.5 text-[0.8rem] font-medium">
+              {topics.map((t) => (
                 <li key={t.tag}>
-                  <Link href={`/topics/${t.tag}`} className="text-zinc-600 hover:text-foreground dark:text-zinc-400">
+                  <Link href={`/topics/${t.tag}`} className="inline-block rounded-full px-3 py-1" style={{ color: t.color, background: t.tint }}>
                     {t.name}
                   </Link>
                 </li>
@@ -63,36 +68,36 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </ul>
           </nav>
         </header>
-        <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-5 py-10">
+        <main id="main" className="mx-auto w-full max-w-[1200px] flex-1 px-4 py-6 sm:px-5 sm:py-8">
           {children}
         </main>
-        <footer className="mt-16 border-t border-zinc-200 dark:border-zinc-800">
-          <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 text-sm sm:grid-cols-[2fr_1fr_1fr]">
+        <footer className="mt-16 border-t border-[var(--line)] bg-[#efede6]">
+          <div className="mx-auto grid max-w-[1200px] gap-8 px-5 py-12 text-sm sm:grid-cols-[2fr_1fr_1fr]">
             <div>
               <Logo />
-              <p className="mt-3 max-w-sm text-zinc-600 dark:text-zinc-400">
+              <p className="mt-3 max-w-sm text-zinc-600">
                 {site.tagline} Daily charts on how countries compare. Every number links to its source.
               </p>
             </div>
-            <ul className="space-y-2 text-zinc-600 dark:text-zinc-400">
+            <ul className="space-y-2 text-zinc-600">
               {topics.map((t) => (
                 <li key={t.tag}>
-                  <Link href={`/topics/${t.tag}`} className="hover:text-foreground">{t.name}</Link>
+                  <Link href={`/topics/${t.tag}`} className="hover:text-zinc-950">{t.name}</Link>
                 </li>
               ))}
             </ul>
-            <ul className="space-y-2 text-zinc-600 dark:text-zinc-400">
-              <li><Link href="/about" className="hover:text-foreground">About</Link></li>
-              <li><Link href="/methodology" className="hover:text-foreground">Methodology</Link></li>
-              <li><Link href="/corrections" className="hover:text-foreground">Corrections</Link></li>
-              <li><Link href="/privacy" className="hover:text-foreground">Privacy</Link></li>
-              <li><Link href="/contact" className="hover:text-foreground">Contact</Link></li>
-              <li><a href="/feed.xml" className="hover:text-foreground">RSS</a></li>
+            <ul className="space-y-2 text-zinc-600">
+              <li><Link href="/about" className="hover:text-zinc-950">About</Link></li>
+              <li><Link href="/methodology" className="hover:text-zinc-950">Methodology</Link></li>
+              <li><Link href="/corrections" className="hover:text-zinc-950">Corrections</Link></li>
+              <li><Link href="/privacy" className="hover:text-zinc-950">Privacy</Link></li>
+              <li><Link href="/contact" className="hover:text-zinc-950">Contact</Link></li>
+              <li><a href="/feed.xml" className="hover:text-zinc-950">RSS</a></li>
             </ul>
           </div>
-          <p className="mx-auto max-w-6xl px-5 pb-8 text-xs text-zinc-500">
+          <p className="mx-auto max-w-[1200px] px-5 pb-8 text-xs text-zinc-500">
             © {new Date().getFullYear()} {site.name}. A project by{" "}
-            <a href={site.parent.url} className="underline hover:text-foreground">{site.parent.name}</a>.
+            <a href={site.parent.url} className="underline hover:text-zinc-950">{site.parent.name}</a>.
           </p>
         </footer>
         <ChartTooltip />

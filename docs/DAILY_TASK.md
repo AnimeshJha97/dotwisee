@@ -17,8 +17,7 @@ on its own, and when in doubt it should skip a day rather than publish something
 
 ## 1. Pick today's topic
 
-1. Read every file in `content/posts/` (title, tags, date) and the titles of open pull requests that start with
-   `Daily post:` (`gh api "repos/AnimeshJha97/dotwisee/pulls?state=open&per_page=100"`). Don't repeat a topic from
+1. Read every file in `content/posts/` (title, tags, date). Don't repeat a topic from
    the last 60 days. Revisiting an older topic with newer data is fine (say "updated for <year>").
 2. Rotate the pillars so no tag leads two days running: `money`, `careers`, `tech`, `countries`, `india`.
 3. Pick a question a US/UK reader would click on, where India makes an interesting comparison point:
@@ -64,19 +63,21 @@ publishing and report the error.
 
 ## 5. Publish
 
-Current mode: **pull request for approval.**
+Current mode: **auto-publish straight to `main`** (Animesh chose this on 19 Dec 2026; he reviews posts after they
+go live). This is his standing permission for the daily task to push to `main`.
 
-1. Work on the branch the session was given (start it from the latest `main`), commit the post and its
-   `data/<slug>/` folder, and push.
-2. Open a pull request into `main` titled `Daily post: <post title>`. Body: the summary, the headline numbers,
-   the sources, and one line on why this topic was picked. Assign it to `AnimeshJha97` and request their review.
-3. Merging the PR publishes the post (Vercel deploys `main`). If it is merged on a later day, the post shows its
-   original date, which is fine.
+1. Make sure your work is on top of the latest `main` (`git fetch origin main` and rebase onto it).
+2. Commit the post and its `data/<slug>/` folder in one commit: `Daily post: <post title>`.
+3. Run `npm run check -- <slug>` and `npm run build` once more, then `git push origin HEAD:main`.
+   Vercel deploys it within a few minutes.
+4. Never force-push `main`. If the push is rejected, fetch, rebase, re-run the checks and push again.
+5. Only touch your own post's files (`content/posts/<slug>.md`, `data/<slug>/`). If something else in the repo
+   needs fixing, don't change it: say so in the report.
 
-(If the mode is ever switched to auto-publish, step 5 becomes: commit straight to `main` and push, once
-`npm run build` has passed.)
+(To switch back to approval mode: open a pull request into `main` titled `Daily post: <post title>` instead of
+pushing, and assign it to `AnimeshJha97`.)
 
 ## 6. Finish
 
-End with a short report: the post title, the PR link, the main number, and anything that went wrong or was
+End with a short report: the post title, the post URL (`https://dotwisee.arkionlabs.in/posts/<slug>`), the main number, and anything that went wrong or was
 skipped.

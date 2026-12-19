@@ -27,9 +27,12 @@ on its own, and when in doubt it should skip a day rather than publish something
 ## 2. Get the data (code only)
 
 1. Create `data/<slug>/fetch.py` (Python 3, standard library only) that downloads the raw data, filters it, and
-   prints the exact chart rows as JSON. Hosts that work: `api.worldbank.org`, `ourworldindata.org`,
-   `www.imf.org`, `raw.githubusercontent.com` (OWID's GitHub data repos such as `owid/co2-data`,
-   `owid/energy-data`). If a host is refused, use another source or another topic; don't try to work around it.
+   prints the exact chart rows as JSON. Hosts that work: `ourworldindata.org` (grapher CSVs, e.g.
+   `https://ourworldindata.org/grapher/<chart>.csv`), `www.imf.org` (DataMapper API),
+   `raw.githubusercontent.com` (OWID's GitHub data repos such as `owid/co2-data`, `owid/energy-data`).
+   `api.worldbank.org` is allowed but its own firewall currently answers cloud servers with HTTP 502; for World
+   Bank indicators use OWID's copies (OWID republishes most WDI series, credited "World Bank via OWID"), and
+   cite both. If a host is refused, use another source or another topic; don't try to work around it.
 2. Run it and save the output as `data/<slug>/chart.json`. Commit both files with the post so anyone can re-run it.
 3. Use the latest year with data for most countries, and say which year. Drop countries with missing values
    rather than guessing. Round in code.

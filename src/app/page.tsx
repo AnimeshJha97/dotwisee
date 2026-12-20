@@ -36,7 +36,7 @@ export default function Home() {
         </span>
         <p>
           <span className="font-semibold text-zinc-900">The world, one chart at a time.</span> How countries compare,
-          with India always in <span className="font-semibold text-[var(--dw-blue-text)]">blue</span>.
+          so you can <span className="font-semibold text-[var(--dw-blue-text)]">find your dot</span>.
         </p>
       </div>
 
@@ -74,10 +74,11 @@ export default function Home() {
       <section aria-label="Topics" className="mt-12">
         <p className="text-sm text-zinc-600">
           Browse by topic:{" "}
-          <Link href="/topics/india" className="font-semibold text-[var(--dw-blue-text)] hover:underline">India vs the world</Link>,{" "}
           <Link href="/topics/money" className="font-semibold hover:underline">money</Link>,{" "}
           <Link href="/topics/careers" className="font-semibold hover:underline">careers</Link>,{" "}
-          <Link href="/topics/tech" className="font-semibold hover:underline">tech</Link> and{" "}
+          <Link href="/topics/tech" className="font-semibold hover:underline">tech</Link>,{" "}
+          <Link href="/topics/climate" className="font-semibold hover:underline">climate</Link>,{" "}
+          <Link href="/topics/people" className="font-semibold hover:underline">people</Link> and{" "}
           <Link href="/topics/countries" className="font-semibold hover:underline">countries</Link>.
         </p>
       </section>

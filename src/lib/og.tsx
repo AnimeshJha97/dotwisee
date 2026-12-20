@@ -1,6 +1,6 @@
 // Share / hero images (1200×675, the 16:9 size Google Discover and social cards show large).
 // Rendered at build time with next/og. The post image is a real, readable chart: title, ranked countries with
-// flags and values, India's rank, the data year and the source, so a reader scrolling Google or a feed can see
+// flags and values, the data year and the source, so a reader scrolling Google or a feed can see
 // "is my country in this?" before clicking.
 import fs from "node:fs";
 import path from "node:path";
@@ -42,7 +42,7 @@ function flagData(label: string): string | null {
 
 type Row = { rank: number; label: string; value: number };
 
-/** Ranked rows for the image: the top of the list, then India (or the highlighted item) with its real rank. */
+/** Ranked rows for the image: the top of the list, then the highlighted item (if any) with its real rank. */
 function pickRows(chart: ChartSpec, max = 9): { rows: Row[]; total: number; gapBeforeLast: boolean; ranked: boolean } {
   let all: Row[];
   let ranked = true;
@@ -140,7 +140,7 @@ function ChartRows({ chart }: { chart: ChartSpec }) {
                     width: `${Math.max(2, (Math.abs(r.value) / max) * 100)}%`,
                     height: 22,
                     borderRadius: "0 6px 6px 0",
-                    background: hl ? BLUE : BAR,
+                    background: hl || chart.highlight.length === 0 ? BLUE : BAR,
                   }}
                 />
               </div>

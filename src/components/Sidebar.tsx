@@ -13,8 +13,8 @@ export function Sidebar({ latest, showAbout = false }: { latest: PostMeta[]; sho
           <div className="card p-5">
             <p className="font-serif text-lg font-bold">Find your dot.</p>
             <p className="mt-1.5 text-sm text-zinc-600">
-              One chart a story, every number sourced, and India always marked in{" "}
-              <span className="font-semibold text-[var(--dw-blue-text)]">blue</span>.
+              One chart a story, every number sourced, and enough countries in every chart that you can find{" "}
+              <span className="font-semibold text-[var(--dw-blue-text)]">yours</span>.
             </p>
             <Link href="/about" className="mt-3 inline-block text-sm font-semibold text-[var(--dw-blue-text)] hover:underline">
               About {site.name} →

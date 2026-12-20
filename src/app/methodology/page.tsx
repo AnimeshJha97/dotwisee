@@ -22,7 +22,7 @@ export default function Methodology() {
         <li>Charts are drawn directly from the data by code, not by hand, so the picture always matches the numbers.</li>
         <li>Every chart has a data table under it (&quot;Show the data&quot;) with the exact values plotted.</li>
         <li>Bar and column charts start at zero. Dot plots and line charts may not, and their axes are labelled.</li>
-        <li>India is highlighted in blue whenever it is in the data. Everything else is grey unless the story needs colour.</li>
+        <li>No country is highlighted by default. Bars are one colour unless the story is about a particular group, and then the post says why.</li>
         <li>
           When we compare countries of very different sizes, we also show the number per person, because totals and
           per-person figures often tell different stories.

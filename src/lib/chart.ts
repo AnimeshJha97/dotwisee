@@ -121,12 +121,9 @@ export function parseChart(source: string): ChartSpec {
     if (spec.sort === "asc") spec.data.sort((a, b) => a.value - b.value);
   }
 
-  // Highlight: explicit list, or India by default when it is in the chart.
+  // Highlight: only what the post lists. No country is highlighted by default (the site is for everyone).
   if (r.highlight !== undefined) {
     spec.highlight = (Array.isArray(r.highlight) ? r.highlight : [r.highlight]).map(String);
-  } else {
-    const names = type === "line" ? spec.series.map((s) => s.name) : spec.data.map((d) => d.label);
-    if (names.includes("India")) spec.highlight = ["India"];
   }
   return spec;
 }
@@ -415,14 +412,16 @@ export function renderChart(spec: ChartSpec): string {
         : spec.type === "column"
           ? renderColumn(spec)
           : renderLine(spec);
-  return `<figure class="dw-chart dw-type-${spec.type}">${head(spec)}${body}${foot(spec)}${table(spec)}</figure>`;
+  const noHl = spec.type !== "line" && spec.highlight.length === 0 ? " no-hl" : "";
+  return `<figure class="dw-chart dw-type-${spec.type}${noHl}">${head(spec)}${body}${foot(spec)}${table(spec)}</figure>`;
 }
 
 /** A tiny decorative preview of a chart for post cards. */
 export function renderThumb(spec: ChartSpec): string {
   const W = 160;
   const H = 90;
-  const hl = (label: string) => spec.highlight.includes(label);
+  // With nothing highlighted, bars and dots all take the accent colour (lines keep their own rule below).
+  const hl = (label: string) => (spec.type !== "line" && spec.highlight.length === 0) || spec.highlight.includes(label);
   let inner = "";
   if (spec.type === "line") {
     const all = spec.series.flatMap((s) => s.values).filter((v): v is number => v !== null);

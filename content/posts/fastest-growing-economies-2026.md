@@ -1,7 +1,7 @@
 ---
 title: "Ranked: The Fastest-Growing Big Economies in 2026"
 date: "2026-12-20"
-summary: "Among the world's 30 largest economies, Taiwan grows fastest in 2026 at 10.7%. India is second at 7.0%, more than double the world's 3.1%."
+summary: "Among the world's 30 largest economies, Taiwan grows fastest in 2026 at 10.7%, more than three times the world's 3.1%. Three of the 30 shrink."
 tags: ["money", "countries"]
 region: "global"
 kind: "current"
@@ -10,8 +10,8 @@ sources: ["https://www.imf.org/external/datamapper/NGDP_RPCH@WEO", "https://www.
 ---
 
 Of the world's 30 largest economies, Taiwan is set to grow the fastest in 2026, with real GDP up 10.7% according to
-the IMF. India is second at 7.0%, more than twice the world rate of 3.1% and three times the 2.3% expected for the
-United States.
+the IMF, more than three times the world rate of 3.1%. Growth is fastest in Asia: Taiwan, India, Indonesia, Singapore
+and China take five of the top six places.
 
 ```chart
 type: bar
@@ -55,8 +55,7 @@ data:
 ```
 
 - Only 8 of the 30 biggest economies grow faster than the world average of 3.1% this year.
-- India, the sixth-largest economy at about $4.06 trillion, grows 7.0%, ahead of China's 4.5%. India has outgrown
-  China in 8 of the 12 years since 2015.
+- The United States grows 2.3% and China 4.5%.
 - Most rich economies are in the slow lane: the UK and Germany grow 1.3%, Japan 0.7% and France 0.4%. Eight of the 30
   grow less than 1%.
 - Three economies shrink: Ireland (-1.0%), Saudi Arabia (-3.3%) and the United Arab Emirates (-3.9%). The IMF expects

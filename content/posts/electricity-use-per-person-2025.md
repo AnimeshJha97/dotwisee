@@ -1,8 +1,8 @@
 ---
 title: "Ranked: Electricity Use per Person in 30 Countries (2025)"
 date: "2026-12-19"
-updated: "2026-12-19"
-summary: "Norway uses 24,490 kWh per person a year. India uses 1,423 kWh, 37% of the world average, ranking 25th of 30."
+updated: "2026-12-20"
+summary: "Norway uses 24,490 kWh of electricity per person a year, more than six times the world average of 3,860 kWh and 148 times Nigeria's 165 kWh."
 tags: ["countries", "tech"]
 region: "global"
 kind: "current"
@@ -10,8 +10,8 @@ dataYear: 2025
 sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/"]
 ---
 
-The average person in Norway used 24,490 kWh of electricity in 2025, the most of the 30 countries here. India used
-1,423 kWh per person, about 37% of the world average of 3,860 kWh, and ranks 25th.
+The average person in Norway used 24,490 kWh of electricity in 2025, the most of the 30 countries here and more than
+six times the world average of 3,860 kWh. At the other end, the average Nigerian used 165 kWh.
 
 ```chart
 type: bar
@@ -53,9 +53,8 @@ data:
   - [Nigeria, 165]
 ```
 
-- The average American used 13,061 kWh, about 9.2 times as much as the average Indian.
-- India's use per person grew 1.5% in 2025 and is up 163% since 2000, but is still well below the
-  world average.
+- 17 of the 30 countries use more than the world average; 13 use less.
+- The average American used 13,061 kWh, 3.4 times the world average.
 - China now uses 1.93 times the world average per person (7,460 kWh); it overtook the UK in 2019.
 - The UK went the other way: use per person fell 30% since 2000, to 4,621 kWh.
 - At the bottom, the average Nigerian used 165 kWh, while the average Norwegian used 148 times as much.

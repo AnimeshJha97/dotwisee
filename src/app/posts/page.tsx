@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
-import { TopicChip } from "@/components/TopicChip";
+import { PostRow } from "@/components/PostCard";
 import { getAllPosts } from "@/lib/posts";
-import { formatDate, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "All charts",
@@ -50,18 +49,7 @@ export default function AllPostsPage() {
             <h2 id={`m-${key}`} className="text-xs font-semibold uppercase tracking-wider text-zinc-500">{monthLabel(key)}</h2>
             <ul className="card mt-3 divide-y divide-[var(--line)]">
               {list.map((p) => (
-                <li key={p.slug} className="group relative px-5 py-4">
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                    {p.tags[0] && <TopicChip tag={p.tags[0]} />}
-                    <time dateTime={p.date} className="text-xs text-zinc-500">{formatDate(p.date)}</time>
-                  </div>
-                  <h3 className="mt-1.5 font-serif text-lg font-bold leading-snug">
-                    <Link href={`/posts/${p.slug}`} className="after:absolute after:inset-0 group-hover:text-[var(--dw-blue-text)]">
-                      {p.title}
-                    </Link>
-                  </h3>
-                  {p.summary && <p className="mt-1 text-sm text-zinc-600">{p.summary}</p>}
-                </li>
+                <PostRow key={p.slug} post={p} />
               ))}
             </ul>
           </section>

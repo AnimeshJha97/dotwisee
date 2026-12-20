@@ -3,6 +3,11 @@
 This is the full instruction set for the scheduled task that writes one Dotwisee post a day. The scheduled task's
 own prompt only says "follow docs/DAILY_TASK.md", so change the process by editing this file.
 
+**If the scheduled task's prompt disagrees with this file, this file wins.** The prompt was written on 19 Dec 2026
+and still says "India must be in the data" and links to dotwisee.arkionlabs.in. Both are out of date: no country is
+singled out (§0), and the site lives at https://dotwisee.com. Only change your post's files and your topic's line in
+`docs/TOPICS.md` (§5).
+
 The task runs in a fresh cloud session with this repo cloned. Nobody is watching while it runs, so it must finish
 on its own, and when in doubt it should skip a day rather than publish something wrong.
 

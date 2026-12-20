@@ -13,8 +13,8 @@ Every post is one Markdown file: `content/posts/<slug>.md`. Commit it to `main` 
 ---
 title: "Ranked: Average Monthly Salary in 40 Countries (2026)"   # says exactly what the chart shows
 date: "2026-12-20"          # publish date. Future dates stay hidden until a build on/after that day
-summary: "Switzerland pays the most; India ranks 34th at $410 a month."  # the answer, with a number
-tags: ["money", "india"]    # first tag is the topic label. Pillars: money, careers, tech, countries, india
+summary: "Switzerland pays the most at $6,100 a month, 15 times the lowest."  # the answer, with a number
+tags: ["money", "careers"] # first tag is the topic label. Pillars: money, careers, tech, countries, climate, people
 region: "global"            # target audience region (used by the scheduler, not shown)
 sources: ["https://data.worldbank.org/..."]   # every dataset used
 kind: "current"             # "current" = how things stand now (must use this or last year's data) or "history"
@@ -52,8 +52,9 @@ Sources go in the frontmatter, not the body; the page lists them automatically.
 
 Write a fenced code block with the language `chart`. The contents are YAML (JSON also works). The site draws it,
 adds hover values and a "Show the data" table, puts a flag next to every country name it knows
-(`src/lib/countries.ts`), and highlights **India** in blue automatically when it is in the data. The first chart
-also becomes the post's share image (title, top 8 with flags, India's rank, data year).
+(`src/lib/countries.ts`). No country is highlighted by default (the site is for everyone): all bars take the
+accent colour unless the post lists `highlight:`. The first chart also becomes the post's share image (title, top
+of the ranking with flags, data year).
 
 **Numbers must come from the dataset via code, never typed from memory.**
 
@@ -70,7 +71,7 @@ sourceUrl: "https://ilostat.ilo.org/data/"
 data:
   - [Switzerland, 6100]
   - [United States, 4800]
-  - [India, 410]
+  - [Brazil, 1100]
 ```
 ````
 
@@ -83,8 +84,8 @@ title: "GDP per person, 2000–2024"
 prefix: "$"
 x: [2000, 2008, 2016, 2024]
 series:
-  - name: India
-    values: [440, 990, 1730, 2480]
+  - name: Low-income countries
+    values: [270, 480, 640, 720]
   - name: World
     values: [5500, 9400, 10300, 13100]
 ```
@@ -99,7 +100,7 @@ series:
 | `data` | bar, column, dot | list of `[label, value]` or `{ label, value }` |
 | `x`, `series` | line | `x`: list of years/labels; `series`: list of `{ name, values }`, one value per x (`null` for gaps) |
 | `sort` | bar, column, dot | `desc` (default), `asc` or `none` (keep the given order; use for years in columns) |
-| `highlight` | all | labels/series to show in blue. Default: India if present. `highlight: []` for none |
+| `highlight` | all | labels/series to show in blue. Default: none (every bar in the accent colour) |
 | `prefix`, `suffix` | all | e.g. `"$"`, `"%"`, `" kWh"` (note the space) |
 | `decimals` | all | fixed number of decimals |
 | `compact` | all | `true` shows 1.2M, 3.4B |

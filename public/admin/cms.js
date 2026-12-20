@@ -10,7 +10,7 @@ const CHART_TEMPLATE = [
   'sourceUrl: "https://..."',
   "data:",
   "  - [Country A, 100]",
-  "  - [India, 40]",
+  "  - [Country B, 40]",
 ].join("\n");
 
 CMS.registerEditorComponent({
@@ -22,7 +22,7 @@ CMS.registerEditorComponent({
       label: "Chart settings (YAML)",
       widget: "text",
       default: CHART_TEMPLATE,
-      hint: "type: bar, column, dot or line. See docs/POSTING.md for every option. India is highlighted in blue automatically.",
+      hint: "type: bar, column, dot or line. See docs/POSTING.md for every option. No country is highlighted unless you add highlight: [Name].",
     },
   ],
   pattern: /^```chart[^\n]*\n([\s\S]*?)\n```$/,

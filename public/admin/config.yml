@@ -74,7 +74,7 @@ collections:
         name: tags
         widget: list
         hint: >
-          Comma separated. The first tag is the topic label. Pillars: money, careers, tech, countries, india.
+          Comma separated. The first tag is the topic label. Pillars: money, careers, tech, countries, climate, people.
         default: ["countries"]
       - label: Region
         name: region
@@ -124,7 +124,7 @@ collections:
         required: false
         hint: >
           Optional 1200×675 share image. Leave empty: one is drawn from the first chart (title, top 8 countries with
-          flags, India's rank, data year), which is what Google and social feeds show.
+          flags, data year), which is what Google and social feeds show.
       - label: Draft (hidden from the site)
         name: draft
         widget: boolean

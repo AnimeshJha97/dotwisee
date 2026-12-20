@@ -8,7 +8,7 @@ sources: []
 ---
 
 Dotwisee is a daily chart site. Each post picks one question, such as how much electricity a person uses in a year,
-and shows how countries compare, with India always marked in blue so you can see where it stands.
+and shows how countries compare, with enough countries in every chart that you can find yours.
 
 ## What to expect
 
@@ -17,4 +17,4 @@ and shows how countries compare, with India always marked in blue so you can see
   see the exact values.
 - New charts arrive every day on money, careers, tech and how countries rank.
 
-Read [how we make our charts](/methodology), or browse [India vs the world](/topics/india).
+Read [how we make our charts](/methodology), or browse [all charts](/posts).

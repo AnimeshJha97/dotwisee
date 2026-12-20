@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/posts/electricity-use-per-person-2024", destination: "/posts/electricity-use-per-person-2025", permanent: true },
+      // The "India vs the world" topic was retired on 20 Dec 2026 (the site no longer singles out a country).
+      { source: "/topics/india", destination: "/posts", permanent: true },
     ];
   },
   turbopack: {

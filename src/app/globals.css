@@ -148,6 +148,9 @@ body {
 .dw-zero { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--dw-axis); }
 .dw-val { font-variant-numeric: tabular-nums; min-width: 3.5rem; text-align: left; }
 .dw-row.is-hl .dw-fill { background: var(--dw-blue); }
+/* No highlight in the chart: every bar, column and dot takes the accent colour, none is singled out. */
+.dw-chart.no-hl .dw-fill, .dw-chart.no-hl .dw-cfill, .dw-chart.no-hl .dw-dot { background: var(--dw-blue); }
+.dw-chart.no-hl .dw-stem { background: color-mix(in srgb, var(--dw-blue) 40%, transparent); }
 .dw-row.is-hl .dw-label, .dw-row.is-hl .dw-val { color: var(--foreground); font-weight: 650; }
 .dw-row[data-tip]:hover, .dw-row.is-active { background: var(--dw-surface-2); }
 

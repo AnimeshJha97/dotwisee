@@ -11,16 +11,17 @@ export const metadata = {
 
 export default function About() {
   return (
-    <Prose title={`About ${site.name}`} intro="The world, ranked and compared, with India in every picture.">
+    <Prose title={`About ${site.name}`} intro="The world, ranked and compared, so everyone can find their place in it.">
       <p>
         {site.name} publishes short data stories built around one chart. Each one answers a single question, such as
         how much a software engineer earns in 25 countries or who spends the most on defence per person, and shows
         where each country stands.
       </p>
       <p>
-        Most chart sites leave India out or bury it in &quot;rest of world&quot;. We always show it, highlighted in
-        blue, so readers in India and everywhere else can see how it compares. That is the idea behind our name and
-        our logo: one blue dot among the grey ones. Find your dot.
+        Many chart sites show only the biggest or richest countries and bury the rest in &quot;rest of world&quot;. We
+        show 20 to 30 countries from every region in each ranking and single none of them out, so readers anywhere
+        can see where their country stands. That is the idea behind our name and our logo: your dot among all the
+        others. Find your dot.
       </p>
       <h2>How we work</h2>
       <ul>

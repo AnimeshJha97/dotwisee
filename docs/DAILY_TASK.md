@@ -38,7 +38,7 @@ on its own, and when in doubt it should skip a day rather than publish something
 3. A news story this week can jump the queue when an open dataset supports it; otherwise follow the order.
    If the queue is empty, pick a question readers anywhere would click on ("Which countries…", "How much…",
    "Ranked: …") and add it to the end of the queue as ticked.
-4. Tags: the first tag is the topic label. Pillars: `money`, `careers`, `tech`, `countries`. Don't use `india`.
+4. Tags: the first tag is the topic label. Pillars: `money`, `careers`, `tech`, `countries`, `climate`, `people`. Don't use `india`.
 
 ## 2. Get the data (code only)
 

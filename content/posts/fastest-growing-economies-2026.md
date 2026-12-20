@@ -2,7 +2,7 @@
 title: "Ranked: The Fastest-Growing Big Economies in 2026"
 date: "2026-12-20"
 summary: "Among the world's 30 largest economies, Taiwan grows fastest in 2026 at 10.7%. India is second at 7.0%, more than double the world's 3.1%."
-tags: ["money", "india", "countries"]
+tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026

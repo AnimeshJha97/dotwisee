@@ -3,7 +3,7 @@ title: "Ranked: Electricity Use per Person in 30 Countries (2025)"
 date: "2026-12-19"
 updated: "2026-12-19"
 summary: "Norway uses 24,490 kWh per person a year. India uses 1,423 kWh, 37% of the world average, ranking 25th of 30."
-tags: ["countries", "india", "tech"]
+tags: ["countries", "tech"]
 region: "global"
 kind: "current"
 dataYear: 2025

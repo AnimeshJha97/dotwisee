@@ -6,7 +6,8 @@ import { Sidebar } from "@/components/Sidebar";
 import { getAllPosts } from "@/lib/posts";
 import { site } from "@/lib/site";
 
-// How many posts show their full chart on the homepage before the compact grid.
+// The lead story plus the cards beside the sidebar. Cards show a preview image and the
+// headline, never the full chart: the chart is what the reader clicks through for.
 const FEATURED = 5;
 // How many compact cards follow before the "See all charts" link (the rest live on /posts).
 const MORE = 8;
@@ -43,9 +44,14 @@ export default function Home() {
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="min-w-0 space-y-8">
           {featured.length === 0 && <p className="card p-8 text-zinc-500">The first charts are on the way.</p>}
-          {featured.map((p, i) => (
-            <FeatureCard key={p.slug} post={p} lead={i === 0} />
-          ))}
+          {featured[0] && <FeatureCard post={featured[0]} lead />}
+          {featured.length > 1 && (
+            <div className="grid gap-6 sm:grid-cols-2">
+              {featured.slice(1).map((p) => (
+                <PostCard key={p.slug} post={p} />
+              ))}
+            </div>
+          )}
         </div>
         <Sidebar latest={posts.slice(FEATURED, FEATURED + 5)} showAbout />
       </div>

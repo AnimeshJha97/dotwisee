@@ -117,13 +117,24 @@ body {
 .dw-bars { display: grid; gap: 4px; }
 .dw-row {
   display: grid;
-  grid-template-columns: minmax(5.5rem, 28%) 1fr auto;
+  /* label column fits the longest name (set per chart as --dw-lw), capped so bars keep room */
+  grid-template-columns: min(var(--dw-lw, 8rem), 45%) 1fr auto;
   align-items: center;
   gap: 0.6rem;
   min-height: 26px;
   border-radius: 6px;
 }
-.dw-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; color: var(--dw-text-2); }
+.dw-label {
+  text-align: right;
+  color: var(--dw-text-2);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  /* long names wrap to a second line rather than being cut */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
 .dw-track { position: relative; height: 18px; }
 .dw-flag {
   display: inline-block;
@@ -174,7 +185,7 @@ body {
 .dw-tick { position: absolute; transform: translateX(-50%); font-size: 0.72rem; color: var(--dw-axis); white-space: nowrap; }
 
 /* shared plot area for columns and lines */
-.dw-area { position: relative; height: 240px; margin-left: 2.75rem; }
+.dw-area { position: relative; height: 240px; margin-left: var(--dw-ax, 2.75rem); }
 @media (min-width: 640px) { .dw-area { height: 300px; } }
 .dw-hgrid { position: absolute; left: 0; right: 0; height: 0; border-top: 1px solid var(--dw-grid); }
 .dw-hgrid.is-zero { border-top-color: var(--dw-axis); }
@@ -203,7 +214,7 @@ body {
   font-size: 0.78rem;
   white-space: nowrap;
 }
-.dw-clabels { display: flex; gap: clamp(2px, 1.2%, 8px); margin: 0.4rem 0 0 2.75rem; }
+.dw-clabels { display: flex; gap: clamp(2px, 1.2%, 8px); margin: 0.4rem 0 0 var(--dw-ax, 2.75rem); }
 .dw-clabel {
   flex: 1;
   min-width: 0;
@@ -217,7 +228,7 @@ body {
 .dw-columns[style*="--n"] .dw-clabel { font-size: clamp(0.6rem, calc(9rem / var(--n)), 0.78rem); }
 
 /* lines */
-.dw-linechart.has-ends .dw-area { margin-right: 5.5rem; }
+.dw-linechart.has-ends .dw-area { margin-right: 7rem; }
 .dw-linechart .dw-area svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .dw-line { fill: none; stroke-width: 2px; stroke-linejoin: round; stroke-linecap: round; }
 .dw-line.is-hl { stroke: var(--dw-blue); stroke-width: 3px; }
@@ -237,7 +248,7 @@ body {
   position: absolute;
   left: calc(100% + 0.6rem);
   transform: translateY(-50%);
-  max-width: 5.2rem;
+  max-width: 6.6rem;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -261,8 +272,8 @@ body {
   width: 1px;
   background: var(--dw-axis);
 }
-.dw-xaxis { position: relative; height: 1.4rem; margin: 0.35rem 0 0 2.75rem; }
-.dw-linechart.has-ends .dw-xaxis { margin-right: 5.5rem; }
+.dw-xaxis { position: relative; height: 1.4rem; margin: 0.35rem 0 0 var(--dw-ax, 2.75rem); }
+.dw-linechart.has-ends .dw-xaxis { margin-right: 7rem; }
 .dw-xlabel { position: absolute; transform: translateX(-50%); font-size: 0.72rem; color: var(--dw-axis); white-space: nowrap; }
 .dw-xlabel.is-first { transform: none; }
 .dw-xlabel.is-last { transform: translateX(-100%); }

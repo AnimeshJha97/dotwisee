@@ -1,50 +1,74 @@
 import Link from "next/link";
-import { renderThumb } from "@/lib/chart";
 import type { PostMeta } from "@/lib/posts";
 import { formatDate, topicOf } from "@/lib/site";
 import { TopicChip } from "./TopicChip";
 
-/** Chart-first card: the post's real chart, right on the page. */
+/**
+ * The preview image for a post: its own `image` if set, otherwise the share image the build
+ * renders from its first chart. Cards show this instead of the full chart, so the chart itself
+ * is the reason to open the story.
+ */
+export function previewImage(post: PostMeta): string | undefined {
+  if (post.image) return post.image;
+  if (post.chart) return `/posts/${post.slug}/opengraph-image`;
+  return undefined;
+}
+
+function Thumb({ post, eager = false }: { post: PostMeta; eager?: boolean }) {
+  const src = previewImage(post);
+  return (
+    <div className="aspect-[16/9] overflow-hidden" style={{ background: topicOf(post.tags[0] ?? "").tint }}>
+      {src ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={src}
+          alt=""
+          width={1200}
+          height={675}
+          loading={eager ? "eager" : "lazy"}
+          fetchPriority={eager ? "high" : undefined}
+          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+        />
+      ) : (
+        <div className="flex h-full w-full items-center justify-center p-5">
+          <DotsPlaceholder />
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Big card for the lead story: preview image, headline and summary. */
 export function FeatureCard({ post, lead = false }: { post: PostMeta; lead?: boolean }) {
   return (
-    <article className="card dw-feature relative overflow-hidden p-5 pt-6 sm:p-7 sm:pt-8">
-      <span className="absolute inset-x-0 top-0 h-1.5" style={{ background: topicOf(post.tags[0] ?? "").color }} aria-hidden="true" />
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-        {post.tags[0] && <TopicChip tag={post.tags[0]} />}
-        <time dateTime={post.date} className="text-xs text-zinc-500">{formatDate(post.date)}</time>
-        {post.sample && <SampleBadge />}
+    <article className="card group relative grid overflow-hidden md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:items-center">
+      <span className="absolute inset-x-0 top-0 z-10 h-1.5" style={{ background: topicOf(post.tags[0] ?? "").color }} aria-hidden="true" />
+      <Thumb post={post} eager={lead} />
+      <div className="p-5 sm:p-7">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+          {post.tags[0] && <TopicChip tag={post.tags[0]} />}
+          <time dateTime={post.date} className="text-xs text-zinc-500">{formatDate(post.date)}</time>
+          {post.sample && <SampleBadge />}
+        </div>
+        <h2 className={`mt-3 font-serif font-bold leading-[1.15] tracking-tight ${lead ? "text-[1.7rem] sm:text-[2rem]" : "text-2xl"}`}>
+          <Link href={`/posts/${post.slug}`} className="after:absolute after:inset-0 group-hover:text-[var(--dw-blue-text)]">
+            {post.title}
+          </Link>
+        </h2>
+        {post.summary && <p className="mt-2 text-zinc-600">{post.summary}</p>}
+        <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--dw-blue-text)] group-hover:underline">
+          See the full chart <span aria-hidden="true">→</span>
+        </span>
       </div>
-      <h2 className={`mt-3 font-serif font-bold leading-[1.15] tracking-tight ${lead ? "text-[1.9rem] sm:text-[2.6rem]" : "text-2xl sm:text-[1.75rem]"}`}>
-        <Link href={`/posts/${post.slug}`} className="hover:text-[var(--dw-blue-text)]">
-          {post.title}
-        </Link>
-      </h2>
-      {post.summary && <p className={`mt-2 text-zinc-600 ${lead ? "text-lg" : ""}`}>{post.summary}</p>}
-      {post.leadChartHtml && <div dangerouslySetInnerHTML={{ __html: post.leadChartHtml }} />}
-      <Link
-        href={`/posts/${post.slug}`}
-        className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--dw-blue-text)] hover:underline"
-      >
-        Read the story <span aria-hidden="true">→</span>
-      </Link>
     </article>
   );
 }
 
-/** Compact card with a mini chart, for grids and lists. */
+/** Compact card with a small preview image and the headline, for grids. */
 export function PostCard({ post }: { post: PostMeta }) {
   return (
     <article className="card group relative flex flex-col overflow-hidden">
-      <div
-        className="flex aspect-[16/9] items-center justify-center p-5"
-        style={{ background: topicOf(post.tags[0] ?? "").tint }}
-      >
-        {post.chart ? (
-          <div className="h-full w-full" dangerouslySetInnerHTML={{ __html: renderThumb(post.chart) }} />
-        ) : (
-          <DotsPlaceholder />
-        )}
-      </div>
+      <Thumb post={post} />
       <div className="flex flex-1 flex-col p-5">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           {post.tags[0] && <TopicChip tag={post.tags[0]} />}
@@ -57,6 +81,39 @@ export function PostCard({ post }: { post: PostMeta }) {
         </h3>
       </div>
     </article>
+  );
+}
+
+/** Row for long lists: small preview image on the left, headline and summary on the right. */
+export function PostRow({ post }: { post: PostMeta }) {
+  const src = previewImage(post);
+  return (
+    <li className="group relative flex gap-4 px-4 py-4 sm:px-5">
+      <div className="w-28 shrink-0 overflow-hidden rounded-lg sm:w-40" style={{ background: topicOf(post.tags[0] ?? "").tint }}>
+        <div className="aspect-[16/9]">
+          {src ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={src} alt="" width={1200} height={675} loading="lazy" className="h-full w-full object-cover" />
+          ) : (
+            <div className="flex h-full w-full items-center justify-center p-2">
+              <DotsPlaceholder />
+            </div>
+          )}
+        </div>
+      </div>
+      <div className="min-w-0">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          {post.tags[0] && <TopicChip tag={post.tags[0]} />}
+          <time dateTime={post.date} className="text-xs text-zinc-500">{formatDate(post.date)}</time>
+        </div>
+        <h3 className="mt-1.5 font-serif text-base font-bold leading-snug sm:text-lg">
+          <Link href={`/posts/${post.slug}`} className="after:absolute after:inset-0 group-hover:text-[var(--dw-blue-text)]">
+            {post.title}
+          </Link>
+        </h3>
+        {post.summary && <p className="mt-1 hidden text-sm text-zinc-600 sm:block">{post.summary}</p>}
+      </div>
+    </li>
   );
 }
 

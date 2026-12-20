@@ -260,3 +260,86 @@ export function SiteOgImage({ kicker, title }: { kicker: string; title: string }
     </div>
   );
 }
+
+/** Shorten at a word break, with an ellipsis. */
+function clip(text: string, n: number): string {
+  if (text.length <= n) return text;
+  const cut = text.slice(0, n + 1);
+  const at = cut.lastIndexOf(" ");
+  return `${(at > n * 0.6 ? cut.slice(0, at) : text.slice(0, n)).replace(/[\s,:;–-]+$/, "")}…`;
+}
+
+export const THUMB_SIZE = { width: 800, height: 450 };
+
+/**
+ * Small card preview (800×450) for the homepage, topic pages and lists. Unlike the share image it
+ * carries no headline (the card shows that next to it) and only the top three rows, drawn large so
+ * they read at thumbnail size. The rest of the ranking is the reason to open the story.
+ */
+export function PostThumbImage({ chart, tint }: { chart: ChartSpec; tint: string }) {
+  const { rows: all, total } = pickRows(chart, 9);
+  const rows = all.slice(0, 3);
+  const faded = all.slice(3, 4);
+  const max = Math.max(...all.map((r) => Math.abs(r.value))) || 1;
+  const hasFlags = all.some((r) => countryCode(r.label));
+  const more = Math.max(0, total - rows.length);
+  const ThumbRow = ({ r, dim }: { r: Row; dim?: boolean }) => (
+    <div style={{ display: "flex", alignItems: "center", height: dim ? 48 : 70, opacity: dim ? 0.35 : 1 }}>
+      <div style={{ display: "flex", width: 44, fontSize: 30, fontWeight: 800, color: GREY_TEXT }}>{r.rank}</div>
+      {hasFlags && (
+        <div style={{ display: "flex", width: 68 }}>
+          <Flag label={r.label} w={52} />
+        </div>
+      )}
+      <div style={{ display: "flex", width: 210, fontSize: 32, fontWeight: 800, color: INK, overflow: "hidden", whiteSpace: "nowrap" }}>
+        {r.label.length > 11 ? shortName(r.label) : r.label}
+      </div>
+      <div style={{ display: "flex", flex: 1, height: 30, marginRight: 18 }}>
+        <div style={{ width: `${Math.max(3, (Math.abs(r.value) / max) * 100)}%`, height: 30, borderRadius: "0 8px 8px 0", background: BLUE }} />
+      </div>
+      <div style={{ display: "flex", fontSize: 30, fontWeight: 800, color: INK }}>{formatValue(chart, r.value)}</div>
+    </div>
+  );
+  return (
+    <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", flexDirection: "column", background: tint, fontFamily: "Inter" }}>
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "center",
+          flex: 1,
+          margin: 30,
+          padding: "0 32px",
+          background: "#ffffff",
+          borderRadius: 22,
+          boxShadow: "0 2px 10px rgba(20,20,30,0.08)",
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 6 }}>
+          <div style={{ display: "flex", fontSize: 24, fontWeight: 600, color: GREY_TEXT }}>{clip(chart.title ?? "", more > 0 ? 40 : 52)}</div>
+          {more > 0 && (
+            <div
+              style={{
+                display: "flex",
+                padding: "6px 16px",
+                borderRadius: 999,
+                background: INK,
+                color: "#ffffff",
+                fontSize: 22,
+                fontWeight: 800,
+              }}
+            >
+              {`+${more} more`}
+            </div>
+          )}
+        </div>
+        {rows.map((r) => (
+          <ThumbRow key={r.label} r={r} />
+        ))}
+        {faded.map((r) => (
+          <ThumbRow key={r.label} r={r} dim />
+        ))}
+      </div>
+    </div>
+  );
+}

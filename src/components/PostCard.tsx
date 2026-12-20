@@ -4,30 +4,34 @@ import { formatDate, topicOf } from "@/lib/site";
 import { TopicChip } from "./TopicChip";
 
 /**
- * The preview image for a post: its own `image` if set, otherwise the share image the build
- * renders from its first chart. Cards show this instead of the full chart, so the chart itself
- * is the reason to open the story.
+ * The small preview for a post's card: a teaser of its first chart (top three rows, drawn large)
+ * made at build time, or the post's own `image` when it has no chart. The big share image stays
+ * in the article and is what Google and social sites pick up.
  */
 export function previewImage(post: PostMeta): string | undefined {
-  if (post.image) return post.image;
-  if (post.chart) return `/posts/${post.slug}/opengraph-image`;
-  return undefined;
+  if (post.chart) return `/posts/${post.slug}/thumb`;
+  return post.image;
 }
 
-function Thumb({ post, eager = false }: { post: PostMeta; eager?: boolean }) {
+function Thumb({ post, eager = false, fill = false }: { post: PostMeta; eager?: boolean; fill?: boolean }) {
   const src = previewImage(post);
+  // fill: stretch to the card's height on wide screens; the image is centred and the topic tint
+  // around it matches the image's own background.
   return (
-    <div className="aspect-[16/9] overflow-hidden" style={{ background: topicOf(post.tags[0] ?? "").tint }}>
+    <div
+      className={`aspect-[16/9] overflow-hidden ${fill ? "md:flex md:aspect-auto md:h-full md:items-center" : ""}`}
+      style={{ background: topicOf(post.tags[0] ?? "").tint }}
+    >
       {src ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={src}
           alt=""
-          width={1200}
-          height={675}
+          width={800}
+          height={450}
           loading={eager ? "eager" : "lazy"}
           fetchPriority={eager ? "high" : undefined}
-          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+          className={`w-full object-cover transition-transform duration-300 group-hover:scale-[1.02] ${fill ? "h-full md:h-auto" : "h-full"}`}
         />
       ) : (
         <div className="flex h-full w-full items-center justify-center p-5">
@@ -41,10 +45,10 @@ function Thumb({ post, eager = false }: { post: PostMeta; eager?: boolean }) {
 /** Big card for the lead story: preview image, headline and summary. */
 export function FeatureCard({ post, lead = false }: { post: PostMeta; lead?: boolean }) {
   return (
-    <article className="card group relative grid overflow-hidden md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:items-center">
+    <article className="card group relative grid overflow-hidden md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
       <span className="absolute inset-x-0 top-0 z-10 h-1.5" style={{ background: topicOf(post.tags[0] ?? "").color }} aria-hidden="true" />
-      <Thumb post={post} eager={lead} />
-      <div className="p-5 sm:p-7">
+      <Thumb post={post} eager={lead} fill />
+      <div className="p-5 sm:p-7 md:self-center">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           {post.tags[0] && <TopicChip tag={post.tags[0]} />}
           <time dateTime={post.date} className="text-xs text-zinc-500">{formatDate(post.date)}</time>
@@ -68,6 +72,7 @@ export function FeatureCard({ post, lead = false }: { post: PostMeta; lead?: boo
 export function PostCard({ post }: { post: PostMeta }) {
   return (
     <article className="card group relative flex flex-col overflow-hidden">
+      <span className="absolute inset-x-0 top-0 z-10 h-1.5" style={{ background: topicOf(post.tags[0] ?? "").color }} aria-hidden="true" />
       <Thumb post={post} />
       <div className="flex flex-1 flex-col p-5">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
@@ -89,11 +94,11 @@ export function PostRow({ post }: { post: PostMeta }) {
   const src = previewImage(post);
   return (
     <li className="group relative flex gap-4 px-4 py-4 sm:px-5">
-      <div className="w-28 shrink-0 overflow-hidden rounded-lg sm:w-40" style={{ background: topicOf(post.tags[0] ?? "").tint }}>
+      <div className="w-28 shrink-0 self-start overflow-hidden rounded-lg sm:w-40" style={{ background: topicOf(post.tags[0] ?? "").tint }}>
         <div className="aspect-[16/9]">
           {src ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={src} alt="" width={1200} height={675} loading="lazy" className="h-full w-full object-cover" />
+            <img src={src} alt="" width={800} height={450} loading="lazy" className="h-full w-full object-cover" />
           ) : (
             <div className="flex h-full w-full items-center justify-center p-2">
               <DotsPlaceholder />

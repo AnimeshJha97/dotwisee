@@ -1,7 +1,7 @@
 import { site } from "@/lib/site";
 
 // Sends email through Resend (resend.com). Needs RESEND_API_KEY and EMAIL_FROM,
-// e.g. EMAIL_FROM="Dotwisee <charts@arkionlabs.in>" on a domain verified in Resend.
+// e.g. EMAIL_FROM="Dotwisee <charts@dotwisee.com>" on a domain verified in Resend.
 
 export type Mail = { to: string; subject: string; html: string; text: string; headers?: Record<string, string> };
 

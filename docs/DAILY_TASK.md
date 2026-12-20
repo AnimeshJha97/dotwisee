@@ -18,20 +18,27 @@ on its own, and when in doubt it should skip a day rather than publish something
     monthly or quarterly series), otherwise last year (the newest full year most annual datasets have). Anything
     older is an automatic rejection, even if it is the newest the dataset offers: pick another dataset or topic.
     `npm run check` fails such a post.
-  - `kind: "history"`: how something changed over a long span ("India's electricity use, 1985–2025"). Old years
+  - `kind: "history"`: how something changed over a long span ("World electricity use, 1985–2025"). Old years
     are the point here, but the series must still run to the newest year available.
   - Set `dataYear:` to the year the headline numbers are for, and put that year in the title of a current post.
+- **No country in the spotlight** (Animesh, 20 Dec 2026): the site is for everyone. Titles, summaries and the first
+  sentence talk about the world, never one nation. Charts show a broad set of countries (20–30) so most readers find
+  their own, and set `highlight: []` (or highlight only the leader when the story is about the leader). Don't add a
+  country to a chart just to compare against it.
 - One post per run. Never edit or rename a published post (except to fix a broken build).
 - Follow `docs/POSTING.md` for the file format and chart blocks. It wins if this file and it ever disagree.
 
 ## 1. Pick today's topic
 
-1. Read every file in `content/posts/` (title, tags, date). Don't repeat a topic from
-   the last 60 days. Revisiting an older topic with newer data is fine (say "updated for <year>").
-2. Rotate the pillars so no tag leads two days running: `money`, `careers`, `tech`, `countries`, `india`.
-3. Pick a question a US/UK reader would click on, where India makes an interesting comparison point:
-   "Which countries…", "How much…", "Ranked: …". India must be in the data.
-4. Prefer topics tied to the week's news or season when a dataset supports it.
+1. Take the first unticked topic in `docs/TOPICS.md` (the planned queue). Do its **Check** first if it has one; if
+   the check fails, or the data turns out too old for its kind, add `(skipped <date>: <reason>)` to its line and take
+   the next one. When you publish, tick it (`- [x]`) and add `→ <slug>` in the same commit as the post.
+2. Read every file in `content/posts/` (title, tags, date). Don't repeat a topic from the last 60 days. Revisiting
+   an older topic with newer data is fine (say "updated for <year>").
+3. A news story this week can jump the queue when an open dataset supports it; otherwise follow the order.
+   If the queue is empty, pick a question readers anywhere would click on ("Which countries…", "How much…",
+   "Ranked: …") and add it to the end of the queue as ticked.
+4. Tags: the first tag is the topic label. Pillars: `money`, `careers`, `tech`, `countries`. Don't use `india`.
 
 ## 2. Get the data (code only)
 
@@ -46,7 +53,7 @@ on its own, and when in doubt it should skip a day rather than publish something
 3. Use the latest year with data for most countries, and say which year. For a current post that year must be this
    year or last year (see §0); if the dataset stops earlier, it is the wrong dataset for today. When a few countries
    lack the newest year, drop or swap them rather than falling back to an older year. Round in code.
-4. Sanity-check: India's value and the top value should be plausible. If anything looks wrong (a unit off by
+4. Sanity-check: the top values and the world total or average should be plausible. If anything looks wrong (a unit off by
    1000, a country far off the rest), check the dataset's units and notes; if still unsure, choose another topic.
 
 ## 3. Write the post
@@ -54,10 +61,10 @@ on its own, and when in doubt it should skip a day rather than publish something
 1. `content/posts/<slug>.md`, `date:` = today's date (UTC), `region: "global"` unless the topic is aimed at one
    region. Add `sources:` with the dataset URLs.
 2. Body, in this order (see `docs/POSTING.md` §3):
-   - Two sentences with the finding and its number, India's rank and value.
+   - Two sentences with the finding and its number (the leader, the spread, or the world figure).
    - 1 to 3 `chart` blocks, built from `chart.json` (copy the values exactly; a small script that prints the YAML is
-     best). The first chart is the headline chart: usually a ranked `bar` of 15–30 countries including India.
-     A second chart can show India vs the US/UK/world over time (`line`).
+     best). The first chart is the headline chart: usually a ranked `bar` of 20–30 countries with
+     `highlight: []`. A second chart can show the world or the regions over time (`line`).
    - 3–5 bullet takeaways, each with a number from the data.
    - `## How we made this`: source, year, filters, calculations, licence.
 3. Plain, friendly English for a general reader. No hype, no claims the data doesn't show, no investment, medical
@@ -68,10 +75,10 @@ on its own, and when in doubt it should skip a day rather than publish something
 Visual Capitalist is our direct competitor. Their posts win clicks with a big image that shows up in Google
 results, Google Discover and social shares, and makes people ask "is my country on this?". Every Dotwisee post
 gets one automatically at `/posts/<slug>/opengraph-image` (1200×675): the title, the top of the ranking with
-flags and values, India's rank, a "2025 DATA" badge from `dataYear`, and the source. It is built from the
+flags and values, a "2025 DATA" badge from `dataYear`, and the source. It is built from the
 **first chart**, so make that chart earn the click:
 
-- The first chart should be a ranked `bar` of countries (the image shows the top 8 plus India with its rank).
+- The first chart should be a ranked `bar` of countries (the image shows the top of the ranking).
   Use country names exactly as in `src/lib/countries.ts` (e.g. "United States", "South Korea") so flags appear.
 - Give it a short, plain `title` (it is printed on the image) and a `subtitle` with the unit.
 - Write the post title as the question the image answers: "Ranked: …", "Which countries …", "… by country (2026)".
@@ -94,11 +101,13 @@ Current mode: **auto-publish straight to `main`** (Animesh chose this on 19 Dec 
 go live). This is his standing permission for the daily task to push to `main`.
 
 1. Make sure your work is on top of the latest `main` (`git fetch origin main` and rebase onto it).
-2. Commit the post and its `data/<slug>/` folder in one commit: `Daily post: <post title>`.
+2. Commit the post, its `data/<slug>/` folder and the ticked line in `docs/TOPICS.md` in one commit:
+   `Daily post: <post title>`.
 3. Run `npm run check -- <slug>` and `npm run build` once more, then `git push origin HEAD:main`.
    Vercel deploys it within a few minutes.
 4. Never force-push `main`. If the push is rejected, fetch, rebase, re-run the checks and push again.
-5. Only touch your own post's files (`content/posts/<slug>.md`, `data/<slug>/`). If something else in the repo
+5. Only touch your own post's files (`content/posts/<slug>.md`, `data/<slug>/`) and your topic's line in
+   `docs/TOPICS.md`. If something else in the repo
    needs fixing, don't change it: say so in the report.
 
 (To switch back to approval mode: open a pull request into `main` titled `Daily post: <post title>` instead of

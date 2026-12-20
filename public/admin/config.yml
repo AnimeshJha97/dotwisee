@@ -7,7 +7,7 @@ backend:
   repo: AnimeshJha97/dotwisee
   branch: main
   # GitHub sign-in goes through the site's own small OAuth helper (src/app/api/auth and /api/callback).
-  base_url: https://dotwisee.arkionlabs.in
+  base_url: https://dotwisee.com
   auth_endpoint: api/auth
   commit_messages:
     create: "CMS: add post {{slug}}"
@@ -21,8 +21,8 @@ backend:
 local_backend: true
 
 # No editorial workflow: Publish goes live. Use the "Draft" switch to keep a post hidden.
-site_url: https://dotwisee.arkionlabs.in
-display_url: https://dotwisee.arkionlabs.in
+site_url: https://dotwisee.com
+display_url: https://dotwisee.com
 logo_url: /icon.svg
 
 media_folder: public/images/posts

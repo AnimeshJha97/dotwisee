@@ -119,5 +119,5 @@ pushing, and assign it to `AnimeshJha97`.)
 
 ## 6. Finish
 
-End with a short report: the post title, the post URL (`https://dotwisee.arkionlabs.in/posts/<slug>`), the main number, and anything that went wrong or was
+End with a short report: the post title, the post URL (`https://dotwisee.com/posts/<slug>`), the main number, and anything that went wrong or was
 skipped.

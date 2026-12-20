@@ -6,7 +6,7 @@ export const site = {
   tagline: "Find your dot.",
   description:
     "Daily data stories in charts: how countries compare on money, work, tech, climate and life, for readers everywhere.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://dotwisee.vercel.app").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://dotwisee.com").replace(/\/$/, ""),
   // Default byline. A post can override it with `author:` in its frontmatter.
   author: process.env.NEXT_PUBLIC_AUTHOR_NAME || "Dotwisee Editors",
   // Shown on Contact, Privacy and Corrections. Leave empty to show a placeholder.

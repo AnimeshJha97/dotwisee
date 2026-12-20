@@ -13,7 +13,7 @@ import json
 import time
 import urllib.request
 
-UA = {"User-Agent": "Mozilla/5.0 (dotwisee data scripts; +https://dotwisee.arkionlabs.in)"}
+UA = {"User-Agent": "Mozilla/5.0 (dotwisee data scripts; +https://dotwisee.com)"}
 
 
 def fetch(url, tries=4):

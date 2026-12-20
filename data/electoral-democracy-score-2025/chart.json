@@ -1,0 +1,217 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "France",
+   0.87
+  ],
+  [
+   "Germany",
+   0.83
+  ],
+  [
+   "Japan",
+   0.82
+  ],
+  [
+   "South Korea",
+   0.82
+  ],
+  [
+   "Brazil",
+   0.78
+  ],
+  [
+   "United Kingdom",
+   0.77
+  ],
+  [
+   "Italy",
+   0.75
+  ],
+  [
+   "United States",
+   0.74
+  ],
+  [
+   "South Africa",
+   0.74
+  ],
+  [
+   "Colombia",
+   0.68
+  ],
+  [
+   "Kenya",
+   0.56
+  ],
+  [
+   "Nigeria",
+   0.51
+  ],
+  [
+   "Mexico",
+   0.47
+  ],
+  [
+   "Indonesia",
+   0.46
+  ],
+  [
+   "Thailand",
+   0.42
+  ],
+  [
+   "Philippines",
+   0.39
+  ],
+  [
+   "India",
+   0.38
+  ],
+  [
+   "Tanzania",
+   0.37
+  ],
+  [
+   "Democratic Republic of Congo",
+   0.31
+  ],
+  [
+   "Pakistan",
+   0.3
+  ],
+  [
+   "Turkey",
+   0.29
+  ],
+  [
+   "Ethiopia",
+   0.26
+  ],
+  [
+   "Bangladesh",
+   0.2
+  ],
+  [
+   "Egypt",
+   0.19
+  ],
+  [
+   "Russia",
+   0.17
+  ],
+  [
+   "Iran",
+   0.16
+  ],
+  [
+   "Vietnam",
+   0.15
+  ],
+  [
+   "Sudan",
+   0.13
+  ],
+  [
+   "Myanmar",
+   0.08
+  ],
+  [
+   "China",
+   0.07
+  ]
+ ],
+ "facts": {
+  "top": [
+   "France",
+   0.87
+  ],
+  "second": [
+   "Germany",
+   0.83
+  ],
+  "third": [
+   "Japan",
+   0.82
+  ],
+  "lowest": [
+   "China",
+   0.07
+  ],
+  "second_lowest": [
+   "Myanmar",
+   0.08
+  ],
+  "top_any": [
+   [
+    "Denmark",
+    0.91
+   ],
+   [
+    "Norway",
+    0.89
+   ],
+   [
+    "Belgium",
+    0.89
+   ],
+   [
+    "Sweden",
+    0.89
+   ],
+   [
+    "Estonia",
+    0.89
+   ]
+  ],
+  "bottom_any": [
+   [
+    "Eritrea",
+    0.07
+   ],
+   [
+    "Qatar",
+    0.03
+   ],
+   [
+    "Saudi Arabia",
+    0.02
+   ]
+  ],
+  "n_countries": 174,
+  "avg": 0.49,
+  "pop_avg": 0.38,
+  "fell_most_10y": [
+   [
+    "Myanmar",
+    -0.29
+   ],
+   [
+    "Indonesia",
+    -0.19
+   ],
+   [
+    "India",
+    -0.17
+   ]
+  ],
+  "rose_most_10y": [
+   [
+    "Egypt",
+    0.03
+   ],
+   [
+    "South Korea",
+    0.11
+   ],
+   [
+    "Thailand",
+    0.26
+   ]
+  ],
+  "n_over_half": 12,
+  "usa_10y_ago": 0.9,
+  "usa": 0.74
+ }
+}

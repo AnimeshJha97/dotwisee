@@ -1,0 +1,238 @@
+{
+ "year": 2026,
+ "latest_day": "2026-11-05",
+ "bar": [
+  [
+   "GPT-6 Astra",
+   940.0
+  ],
+  [
+   "Grok 4",
+   500.0
+  ],
+  [
+   "GPT-4.5",
+   380.0
+  ],
+  [
+   "Grok 3",
+   350.0
+  ],
+  [
+   "GPT-5",
+   66.0
+  ],
+  [
+   "Llama 4 Behemoth",
+   51.8
+  ],
+  [
+   "Gemini 1.0 Ultra",
+   50.0
+  ],
+  [
+   "Composer 2.5",
+   38.7
+  ],
+  [
+   "Llama 3.1-405B",
+   38.0
+  ],
+  [
+   "Claude 3.7 Sonnet",
+   33.5
+  ],
+  [
+   "Grok-2",
+   29.6
+  ],
+  [
+   "Claude 3.5 Sonnet",
+   27.0
+  ],
+  [
+   "Doubao-pro",
+   25.1
+  ],
+  [
+   "MAI-Base-2",
+   24.0
+  ],
+  [
+   "Composer 2",
+   23.2
+  ],
+  [
+   "GPT-4",
+   21.0
+  ],
+  [
+   "Kimi K3",
+   20.0
+  ],
+  [
+   "Nemotron-4 340B",
+   18.0
+  ],
+  [
+   "Qwen3-Max",
+   15.1
+  ],
+  [
+   "Mistral Large 4",
+   12.4
+  ],
+  [
+   "Inkling",
+   11.0
+  ],
+  [
+   "Pangu Ultra",
+   10.7
+  ],
+  [
+   "Aramco Metabrain AI",
+   10.5
+  ],
+  [
+   "LongCat-2.0",
+   10.1
+  ],
+  [
+   "Inflection-2",
+   10.0
+  ],
+  [
+   "DeepSeek-V4-Pro",
+   9.7
+  ],
+  [
+   "Reka Core",
+   8.4
+  ],
+  [
+   "Inflection-2.5",
+   8.0
+  ],
+  [
+   "Llama-3.1-Nemotron-70B-Instruct",
+   7.9
+  ],
+  [
+   "Llama 3-70B",
+   7.9
+  ]
+ ],
+ "released": {
+  "GPT-6 Astra": 2026,
+  "Grok 4": 2025,
+  "GPT-4.5": 2025,
+  "Grok 3": 2025,
+  "GPT-5": 2025,
+  "Llama 4 Behemoth": 2025,
+  "Gemini 1.0 Ultra": 2023,
+  "Composer 2.5": 2026,
+  "Llama 3.1-405B": 2024,
+  "Claude 3.7 Sonnet": 2025,
+  "Grok-2": 2024,
+  "Claude 3.5 Sonnet": 2024,
+  "Doubao-pro": 2024,
+  "MAI-Base-2": 2026,
+  "Composer 2": 2026,
+  "GPT-4": 2023,
+  "Kimi K3": 2026,
+  "Nemotron-4 340B": 2024,
+  "Qwen3-Max": 2025,
+  "Mistral Large 4": 2026,
+  "Inkling": 2026,
+  "Pangu Ultra": 2025,
+  "Aramco Metabrain AI": 2024,
+  "LongCat-2.0": 2026,
+  "Inflection-2": 2023,
+  "DeepSeek-V4-Pro": 2026,
+  "Reka Core": 2024,
+  "Inflection-2.5": 2024,
+  "Llama-3.1-Nemotron-70B-Instruct": 2024,
+  "Llama 3-70B": 2024
+ },
+ "column": [
+  [
+   "2018",
+   0
+  ],
+  [
+   "2019",
+   1
+  ],
+  [
+   "2020",
+   2
+  ],
+  [
+   "2021",
+   8
+  ],
+  [
+   "2022",
+   21
+  ],
+  [
+   "2023",
+   27
+  ],
+  [
+   "2024",
+   39
+  ],
+  [
+   "2025",
+   37
+  ],
+  [
+   "2026",
+   27
+  ]
+ ],
+ "facts": {
+  "n_models": 548,
+  "top": [
+   "GPT-6 Astra",
+   940.0
+  ],
+  "second": [
+   "Grok 4",
+   500.0
+  ],
+  "third": [
+   "GPT-4.5",
+   380.0
+  ],
+  "best_2010": [
+   "RNN LM",
+   5.396e+16
+  ],
+  "best_last": [
+   "GPT-6 Astra",
+   9.4e+26
+  ],
+  "growth_x_per_year": 4.4,
+  "growth_total_orders": 10.2,
+  "top_vs_2010_x": "1.7e+10",
+  "n_over_1e25": 26,
+  "n_over_1e23": 162,
+  "gpt3": [
+   [
+    "GPT-3 175B (davinci)",
+    "2020-05-28",
+    3.14e+23
+   ]
+  ],
+  "gpt4": [
+   [
+    "GPT-4 (Mar 2023)",
+    "2023-03-15",
+    2.1e+25
+   ]
+  ]
+ }
+}

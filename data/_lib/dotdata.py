@@ -48,7 +48,7 @@ def owid(slug, time_col="year"):
     for r in rows:
         t = r[time_col]
         t = int(t) if time_col == "year" else t
-        codes[r["entity"]] = r["code"]
+        codes[r["entity"]] = r.get("code", "")
         for c in cols:
             v = r[c]
             if v not in ("", None):

@@ -1,0 +1,227 @@
+{
+ "year": 2020,
+ "years_used": [
+  2020
+ ],
+ "bar": [
+  [
+   "Russia",
+   69.8
+  ],
+  [
+   "United States",
+   60.9
+  ],
+  [
+   "South Korea",
+   58.3
+  ],
+  [
+   "Japan",
+   47.2
+  ],
+  [
+   "France",
+   31.9
+  ],
+  [
+   "Spain",
+   31.3
+  ],
+  [
+   "United Kingdom",
+   31.1
+  ],
+  [
+   "Germany",
+   30.4
+  ],
+  [
+   "Philippines",
+   29.7
+  ],
+  [
+   "Colombia",
+   26.4
+  ],
+  [
+   "Iran",
+   24.4
+  ],
+  [
+   "Mexico",
+   22.9
+  ],
+  [
+   "Thailand",
+   17.2
+  ],
+  [
+   "Italy",
+   15.9
+  ],
+  [
+   "Egypt",
+   15.0
+  ],
+  [
+   "Myanmar",
+   13.9
+  ],
+  [
+   "Argentina",
+   13.8
+  ],
+  [
+   "Brazil",
+   11.2
+  ],
+  [
+   "Turkey",
+   10.8
+  ],
+  [
+   "China",
+   8.7
+  ],
+  [
+   "Kenya",
+   8.4
+  ],
+  [
+   "Indonesia",
+   8.1
+  ],
+  [
+   "India",
+   7.9
+  ],
+  [
+   "Vietnam",
+   7.4
+  ],
+  [
+   "Sudan",
+   6.6
+  ],
+  [
+   "Pakistan",
+   5.9
+  ],
+  [
+   "South Africa",
+   5.4
+  ],
+  [
+   "Bangladesh",
+   3.5
+  ],
+  [
+   "Democratic Republic of Congo",
+   1.2
+  ],
+  [
+   "Tanzania",
+   0.9
+  ]
+ ],
+ "line": {
+  "x": [
+   1970,
+   1975,
+   1980,
+   1985,
+   1990,
+   1995,
+   2000,
+   2005,
+   2010,
+   2015,
+   2020
+  ],
+  "series": [
+   {
+    "name": "World",
+    "values": [
+     3.6,
+     4.8,
+     6.1,
+     7.4,
+     9.1,
+     10.5,
+     12.7,
+     13.5,
+     14.6,
+     15.2,
+     15.8
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "top": [
+   "Russia",
+   69.8
+  ],
+  "second": [
+   "United States",
+   60.9
+  ],
+  "third": [
+   "South Korea",
+   58.3
+  ],
+  "lowest": [
+   "Tanzania",
+   0.9
+  ],
+  "second_lowest": [
+   "Democratic Republic of Congo",
+   1.2
+  ],
+  "top_any": [
+   [
+    "Russia",
+    69.8,
+    2020
+   ],
+   [
+    "United States",
+    60.9,
+    2020
+   ],
+   [
+    "South Korea",
+    58.3,
+    2020
+   ]
+  ],
+  "bottom_any": [
+   [
+    "Mozambique",
+    0.5,
+    2020
+   ],
+   [
+    "Guatemala",
+    0.4,
+    2020
+   ],
+   [
+    "Malawi",
+    0.2,
+    2020
+   ]
+  ],
+  "n_countries": 146,
+  "median30": 13.9,
+  "top_over_lowest": 77.6,
+  "world": 15.8,
+  "world_first": 3.6,
+  "world_years": [
+   1970,
+   2020
+  ],
+  "n_latest_year": 30
+ }
+}

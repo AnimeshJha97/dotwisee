@@ -1,0 +1,311 @@
+{
+ "year": 2024,
+ "bar": [
+  [
+   "Myanmar",
+   43.4
+  ],
+  [
+   "France",
+   33.6
+  ],
+  [
+   "Bangladesh",
+   32.0
+  ],
+  [
+   "Turkey",
+   31.1
+  ],
+  [
+   "Indonesia",
+   31.0
+  ],
+  [
+   "Russia",
+   27.0
+  ],
+  [
+   "Egypt",
+   25.0
+  ],
+  [
+   "South Africa",
+   23.7
+  ],
+  [
+   "China",
+   22.8
+  ],
+  [
+   "India",
+   22.6
+  ],
+  [
+   "Italy",
+   22.4
+  ],
+  [
+   "Germany",
+   22.0
+  ],
+  [
+   "Vietnam",
+   21.1
+  ],
+  [
+   "Philippines",
+   19.9
+  ],
+  [
+   "South Korea",
+   18.6
+  ],
+  [
+   "Pakistan",
+   17.9
+  ],
+  [
+   "Thailand",
+   17.8
+  ],
+  [
+   "Japan",
+   17.5
+  ],
+  [
+   "United States",
+   15.8
+  ],
+  [
+   "Mexico",
+   15.7
+  ],
+  [
+   "United Kingdom",
+   12.8
+  ],
+  [
+   "Democratic Republic of Congo",
+   12.3
+  ],
+  [
+   "Brazil",
+   11.9
+  ],
+  [
+   "Iran",
+   11.9
+  ],
+  [
+   "Kenya",
+   9.6
+  ],
+  [
+   "Colombia",
+   8.0
+  ],
+  [
+   "Tanzania",
+   7.7
+  ],
+  [
+   "Uganda",
+   7.5
+  ],
+  [
+   "Ethiopia",
+   5.2
+  ],
+  [
+   "Nigeria",
+   3.1
+  ]
+ ],
+ "line": {
+  "x": [
+   2000,
+   2005,
+   2007,
+   2010,
+   2015,
+   2020,
+   2022,
+   2023,
+   2024
+  ],
+  "series": [
+   {
+    "name": "World",
+    "values": [
+     34.8,
+     30.9,
+     29.5,
+     27.5,
+     24.5,
+     22.0,
+     21.1,
+     20.7,
+     20.3
+    ]
+   },
+   {
+    "name": "Africa",
+    "values": [
+     19.1,
+     16.7,
+     15.9,
+     14.9,
+     13.4,
+     12.1,
+     11.7,
+     11.5,
+     11.4
+    ]
+   },
+   {
+    "name": "Asia",
+    "values": [
+     38.1,
+     34.0,
+     32.5,
+     30.4,
+     27.3,
+     24.7,
+     23.8,
+     23.3,
+     22.9
+    ]
+   },
+   {
+    "name": "Europe",
+    "values": [
+     37.0,
+     33.8,
+     32.7,
+     31.0,
+     28.5,
+     26.4,
+     25.6,
+     25.2,
+     24.8
+    ]
+   },
+   {
+    "name": "North America",
+    "values": [
+     32.9,
+     27.6,
+     25.8,
+     23.3,
+     19.7,
+     16.9,
+     15.8,
+     15.4,
+     14.9
+    ]
+   },
+   {
+    "name": "South America",
+    "values": [
+     25.4,
+     22.0,
+     20.8,
+     19.2,
+     16.8,
+     14.8,
+     14.0,
+     13.7,
+     13.4
+    ]
+   },
+   {
+    "name": "Oceania",
+    "values": [
+     30.5,
+     26.9,
+     25.7,
+     24.0,
+     21.4,
+     19.3,
+     18.6,
+     18.2,
+     17.8
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "world": 20.3,
+  "world_first": 34.8,
+  "first": 2000,
+  "top": [
+   "Myanmar",
+   43.4
+  ],
+  "second": [
+   "France",
+   33.6
+  ],
+  "third": [
+   "Bangladesh",
+   32.0
+  ],
+  "lowest": [
+   "Nigeria",
+   3.1
+  ],
+  "second_lowest": [
+   "Ethiopia",
+   5.2
+  ],
+  "top_any": [
+   [
+    "East Timor",
+    48.8
+   ],
+   [
+    "Lebanon",
+    46.9
+   ],
+   [
+    "Myanmar",
+    43.4
+   ]
+  ],
+  "bottom_any": [
+   [
+    "Panama",
+    4.8
+   ],
+   [
+    "Ghana",
+    3.3
+   ],
+   [
+    "Nigeria",
+    3.1
+   ]
+  ],
+  "n_over_world": 13,
+  "n_countries": 167,
+  "regions_now": {
+   "World": 20.3,
+   "Africa": 11.4,
+   "Asia": 22.9,
+   "Europe": 24.8,
+   "North America": 14.9,
+   "South America": 13.4,
+   "Oceania": 17.8
+  },
+  "regions_first": {
+   "World": 34.8,
+   "Africa": 19.1,
+   "Asia": 38.1,
+   "Europe": 37.0,
+   "North America": 32.9,
+   "South America": 25.4,
+   "Oceania": 30.5
+  }
+ }
+}

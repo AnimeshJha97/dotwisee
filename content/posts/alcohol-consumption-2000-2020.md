@@ -1,0 +1,80 @@
+---
+title: "How Much Alcohol People Drink, by Country, 2000 to 2020"
+date: "2026-12-20"
+summary: "The average adult drank 4.9 litres of pure alcohol in 2020. Germany drank the most of the 30 most populous countries (11.8 litres)."
+tags: ["people", "countries"]
+region: "global"
+kind: "history"
+dataYear: 2020
+sources: ["https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol", "https://www.who.int/data/gho/data/themes/global-information-system-on-alcohol-and-health"]
+---
+The average person aged 15 and over drank 4.9 litres of pure alcohol in 2020, about the same as the
+5.1 litres of 2000. Among the 30 most populous countries, Germany (11.8 litres),
+Tanzania (11.0) and United Kingdom (10.7) drank the most.
+
+```chart
+type: bar
+title: "Alcohol drunk per person, 2020"
+subtitle: "Litres of pure alcohol per person aged 15+, the 30 most populous countries"
+suffix: " L"
+decimals: 1
+highlight: []
+source: "WHO via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol"
+data:
+  - ["Germany", 11.8]
+  - ["Tanzania", 11.0]
+  - ["United Kingdom", 10.7]
+  - ["Russia", 10.5]
+  - ["France", 10.3]
+  - ["United States", 9.9]
+  - ["Spain", 9.2]
+  - ["Vietnam", 8.0]
+  - ["Thailand", 8.0]
+  - ["South Korea", 7.8]
+  - ["Brazil", 7.7]
+  - ["South Africa", 7.1]
+  - ["Italy", 7.0]
+  - ["Japan", 6.4]
+  - ["Philippines", 5.7]
+  - ["Mexico", 4.8]
+  - ["China", 4.6]
+  - ["Colombia", 4.2]
+  - ["India", 4.1]
+  - ["Nigeria", 3.8]
+  - ["Ethiopia", 3.1]
+  - ["Kenya", 2.5]
+  - ["Democratic Republic of Congo", 1.9]
+  - ["Myanmar", 1.9]
+  - ["Turkey", 1.7]
+  - ["Iran", 0.5]
+  - ["Indonesia", 0.1]
+  - ["Pakistan", 0.1]
+  - ["Bangladesh", 0.1]
+  - ["Egypt", 0.1]
+```
+
+```chart
+type: line
+title: "Alcohol drunk per person worldwide, 2000–2020"
+subtitle: "Litres of pure alcohol per person aged 15+"
+decimals: 1
+source: "WHO via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol"
+x: [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+series:
+  - name: "World"
+    values: [5.1, 5.1, 5.0, 5.0, 5.0, 5.0, 5.1, 5.2, 5.4, 5.5, 5.7, 5.9, 5.9, 6.0, 5.9, 5.9, 5.8, 5.6, 5.4, 5.4, 4.9]
+```
+
+- 11.8 litres of pure alcohol is roughly 472 half-litre beers at 5% a year, or about 9 a week.
+- Of all countries, Romania (16.8 litres), Georgia (14.4) and Latvia (12.9) drank the most.
+- In Egypt, Bangladesh, Pakistan and Indonesia, recorded drinking is about 0.1 litres per person.
+- 15 of these 30 countries drink more than the world average.
+
+## How we made this
+
+We used WHO estimates of total alcohol consumption per person aged 15 and over, in litres of pure alcohol, as published
+by Our World in Data (downloaded 20 December 2026). The estimate adds recorded sales, home-made and smuggled alcohol and
+alcohol bought by tourists. 2020 is the latest year WHO has published for most countries; 2020 was affected by pandemic
+closures of bars and restaurants. We picked the 30 countries with the largest populations in 2020. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/alcohol-consumption-2000-2020/`.

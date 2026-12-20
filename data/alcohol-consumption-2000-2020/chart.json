@@ -1,0 +1,239 @@
+{
+ "year": 2020,
+ "bar": [
+  [
+   "Germany",
+   11.8
+  ],
+  [
+   "Tanzania",
+   11.0
+  ],
+  [
+   "United Kingdom",
+   10.7
+  ],
+  [
+   "Russia",
+   10.5
+  ],
+  [
+   "France",
+   10.3
+  ],
+  [
+   "United States",
+   9.9
+  ],
+  [
+   "Spain",
+   9.2
+  ],
+  [
+   "Vietnam",
+   8.0
+  ],
+  [
+   "Thailand",
+   8.0
+  ],
+  [
+   "South Korea",
+   7.8
+  ],
+  [
+   "Brazil",
+   7.7
+  ],
+  [
+   "South Africa",
+   7.1
+  ],
+  [
+   "Italy",
+   7.0
+  ],
+  [
+   "Japan",
+   6.4
+  ],
+  [
+   "Philippines",
+   5.7
+  ],
+  [
+   "Mexico",
+   4.8
+  ],
+  [
+   "China",
+   4.6
+  ],
+  [
+   "Colombia",
+   4.2
+  ],
+  [
+   "India",
+   4.1
+  ],
+  [
+   "Nigeria",
+   3.8
+  ],
+  [
+   "Ethiopia",
+   3.1
+  ],
+  [
+   "Kenya",
+   2.5
+  ],
+  [
+   "Democratic Republic of Congo",
+   1.9
+  ],
+  [
+   "Myanmar",
+   1.9
+  ],
+  [
+   "Turkey",
+   1.7
+  ],
+  [
+   "Iran",
+   0.5
+  ],
+  [
+   "Indonesia",
+   0.1
+  ],
+  [
+   "Pakistan",
+   0.1
+  ],
+  [
+   "Bangladesh",
+   0.1
+  ],
+  [
+   "Egypt",
+   0.1
+  ]
+ ],
+ "line": {
+  "x": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "series": [
+   {
+    "name": "World",
+    "values": [
+     5.1,
+     5.1,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.1,
+     5.2,
+     5.4,
+     5.5,
+     5.7,
+     5.9,
+     5.9,
+     6.0,
+     5.9,
+     5.9,
+     5.8,
+     5.6,
+     5.4,
+     5.4,
+     4.9
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "world": 4.9,
+  "world_first": 5.1,
+  "first": 2000,
+  "top": [
+   "Germany",
+   11.8
+  ],
+  "second": [
+   "Tanzania",
+   11.0
+  ],
+  "third": [
+   "United Kingdom",
+   10.7
+  ],
+  "lowest": [
+   "Egypt",
+   0.1
+  ],
+  "second_lowest": [
+   "Bangladesh",
+   0.1
+  ],
+  "top_any": [
+   [
+    "Romania",
+    16.8
+   ],
+   [
+    "Georgia",
+    14.4
+   ],
+   [
+    "Latvia",
+    12.9
+   ]
+  ],
+  "bottom_any": [
+   [
+    "Mauritania",
+    0.0
+   ],
+   [
+    "Saudi Arabia",
+    0.0
+   ],
+   [
+    "Somalia",
+    0.0
+   ]
+  ],
+  "n_over_world": 15,
+  "n_countries": 185,
+  "regions_now": {
+   "World": 4.9
+  },
+  "regions_first": {
+   "World": 5.1
+  }
+ }
+}

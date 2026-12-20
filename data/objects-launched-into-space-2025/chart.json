@@ -1,0 +1,147 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "United States",
+   3708
+  ],
+  [
+   "China",
+   374
+  ],
+  [
+   "Russia",
+   89
+  ],
+  [
+   "Italy",
+   30
+  ],
+  [
+   "Japan",
+   30
+  ],
+  [
+   "France",
+   25
+  ],
+  [
+   "South Korea",
+   22
+  ],
+  [
+   "Germany",
+   20
+  ],
+  [
+   "Turkey",
+   20
+  ],
+  [
+   "Finland",
+   17
+  ],
+  [
+   "Spain",
+   17
+  ],
+  [
+   "Luxembourg",
+   14
+  ],
+  [
+   "United Arab Emirates",
+   13
+  ],
+  [
+   "Australia",
+   12
+  ],
+  [
+   "Taiwan",
+   10
+  ],
+  [
+   "United Kingdom",
+   10
+  ],
+  [
+   "Israel",
+   9
+  ],
+  [
+   "Poland",
+   8
+  ],
+  [
+   "India",
+   7
+  ],
+  [
+   "Canada",
+   6
+  ],
+  [
+   "Greece",
+   5
+  ],
+  [
+   "Rwanda",
+   5
+  ],
+  [
+   "Iran",
+   4
+  ],
+  [
+   "Uruguay",
+   4
+  ],
+  [
+   "Czechia",
+   3
+  ],
+  [
+   "Norway",
+   3
+  ],
+  [
+   "Pakistan",
+   3
+  ],
+  [
+   "Singapore",
+   3
+  ],
+  [
+   "Belarus",
+   2
+  ],
+  [
+   "Bulgaria",
+   2
+  ]
+ ],
+ "facts": {
+  "world": 4510,
+  "world_prev": 2849,
+  "world_2020": 1274,
+  "world_2015": 222,
+  "top": [
+   "United States",
+   3708
+  ],
+  "second": [
+   "China",
+   374
+  ],
+  "third": [
+   "Russia",
+   89
+  ],
+  "top_share_pct": 82,
+  "n_countries": 47,
+  "n_one": 12,
+  "rest_excl_top": 802
+ }
+}

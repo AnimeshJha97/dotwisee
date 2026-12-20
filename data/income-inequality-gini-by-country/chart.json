@@ -1,0 +1,198 @@
+{
+ "year": 2025,
+ "years_used": [
+  2018,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "bar": [
+  [
+   "Colombia",
+   54.4
+  ],
+  [
+   "South Africa",
+   54.1
+  ],
+  [
+   "Brazil",
+   50.3
+  ],
+  [
+   "Democratic Republic of Congo",
+   44.7
+  ],
+  [
+   "Turkey",
+   43.7
+  ],
+  [
+   "Mexico",
+   42.6
+  ],
+  [
+   "United States",
+   41.8
+  ],
+  [
+   "Tanzania",
+   40.5
+  ],
+  [
+   "Kenya",
+   38.5
+  ],
+  [
+   "Uganda",
+   38.2
+  ],
+  [
+   "Russia",
+   36.1
+  ],
+  [
+   "Vietnam",
+   36.1
+  ],
+  [
+   "China",
+   36.0
+  ],
+  [
+   "Iran",
+   35.9
+  ],
+  [
+   "Philippines",
+   35.2
+  ],
+  [
+   "Indonesia",
+   34.4
+  ],
+  [
+   "Italy",
+   34.3
+  ],
+  [
+   "Nigeria",
+   33.9
+  ],
+  [
+   "Germany",
+   33.7
+  ],
+  [
+   "Pakistan",
+   33.5
+  ],
+  [
+   "Spain",
+   33.4
+  ],
+  [
+   "Thailand",
+   33.3
+  ],
+  [
+   "South Korea",
+   32.9
+  ],
+  [
+   "United Kingdom",
+   32.4
+  ],
+  [
+   "Japan",
+   32.3
+  ],
+  [
+   "France",
+   31.8
+  ],
+  [
+   "Ethiopia",
+   31.1
+  ],
+  [
+   "Bangladesh",
+   30.9
+  ],
+  [
+   "Egypt",
+   28.5
+  ],
+  [
+   "India",
+   23.0
+  ]
+ ],
+ "line": null,
+ "facts": {
+  "top": [
+   "Colombia",
+   54.4
+  ],
+  "second": [
+   "South Africa",
+   54.1
+  ],
+  "third": [
+   "Brazil",
+   50.3
+  ],
+  "lowest": [
+   "India",
+   23.0
+  ],
+  "second_lowest": [
+   "Egypt",
+   28.5
+  ],
+  "top_any": [
+   [
+    "Colombia",
+    54.4,
+    2024
+   ],
+   [
+    "South Africa",
+    54.1,
+    2022
+   ],
+   [
+    "Zambia",
+    51.5,
+    2022
+   ]
+  ],
+  "bottom_any": [
+   [
+    "Belarus",
+    24.4,
+    2020
+   ],
+   [
+    "Slovakia",
+    23.8,
+    2023
+   ],
+   [
+    "India",
+    23.0,
+    2023
+   ]
+  ],
+  "n_countries": 133,
+  "median30": 34.4,
+  "top_over_lowest": 2.4,
+  "world": null,
+  "world_first": null,
+  "world_years": null,
+  "n_latest_year": 1
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "Singapore",
+   563
+  ],
+  [
+   "Macao",
+   549
+  ],
+  [
+   "Taiwan",
+   546
+  ],
+  [
+   "Japan",
+   525
+  ],
+  [
+   "South Korea",
+   522
+  ],
+  [
+   "Hong Kong",
+   522
+  ],
+  [
+   "Estonia",
+   508
+  ],
+  [
+   "Switzerland",
+   499
+  ],
+  [
+   "United Kingdom",
+   488
+  ],
+  [
+   "Canada",
+   485
+  ],
+  [
+   "Poland",
+   484
+  ],
+  [
+   "Netherlands",
+   483
+  ],
+  [
+   "Ireland",
+   480
+  ],
+  [
+   "Belgium",
+   480
+  ],
+  [
+   "New Zealand",
+   480
+  ],
+  [
+   "Australia",
+   478
+  ],
+  [
+   "Austria",
+   477
+  ],
+  [
+   "Czechia",
+   477
+  ],
+  [
+   "Denmark",
+   471
+  ],
+  [
+   "Lithuania",
+   470
+  ],
+  [
+   "Slovakia",
+   469
+  ],
+  [
+   "Finland",
+   469
+  ],
+  [
+   "Italy",
+   468
+  ],
+  [
+   "Sweden",
+   464
+  ],
+  [
+   "Germany",
+   464
+  ],
+  [
+   "United States",
+   463
+  ],
+  [
+   "Turkey",
+   462
+  ],
+  [
+   "Latvia",
+   460
+  ],
+  [
+   "Portugal",
+   460
+  ],
+  [
+   "Slovenia",
+   460
+  ]
+ ],
+ "read": [
+  [
+   "Singapore",
+   535
+  ],
+  [
+   "Taiwan",
+   508
+  ],
+  [
+   "Japan",
+   503
+  ],
+  [
+   "Macao",
+   501
+  ],
+  [
+   "South Korea",
+   501
+  ],
+  [
+   "Ireland",
+   500
+  ],
+  [
+   "Estonia",
+   499
+  ],
+  [
+   "New Zealand",
+   497
+  ],
+  [
+   "United Kingdom",
+   494
+  ],
+  [
+   "Australia",
+   491
+  ],
+  [
+   "Canada",
+   490
+  ],
+  [
+   "United States",
+   490
+  ],
+  [
+   "Poland",
+   482
+  ],
+  [
+   "Hong Kong",
+   480
+  ],
+  [
+   "Finland",
+   474
+  ]
+ ],
+ "line": {
+  "x": [
+   2000,
+   2003,
+   2006,
+   2009,
+   2012,
+   2015,
+   2018,
+   2022,
+   2025
+  ],
+  "series": [
+   {
+    "name": "Maths, OECD average",
+    "values": [
+     null,
+     499,
+     490,
+     492,
+     488,
+     485,
+     487,
+     472,
+     463
+    ]
+   },
+   {
+    "name": "Reading, OECD average",
+    "values": [
+     493,
+     494,
+     485,
+     490,
+     492,
+     489,
+     485,
+     476,
+     461
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "n_countries": 86,
+  "top": [
+   "Singapore",
+   563
+  ],
+  "second": [
+   "Macao",
+   549
+  ],
+  "third": [
+   "Taiwan",
+   546
+  ],
+  "last": [
+   "Rwanda",
+   312
+  ],
+  "oecd_m": 463,
+  "oecd_m_2018": 487,
+  "oecd_m_2012": 488,
+  "oecd_r": 461,
+  "oecd_r_2018": 485,
+  "read_top": [
+   [
+    "Singapore",
+    535
+   ],
+   [
+    "Taiwan",
+    508
+   ],
+   [
+    "Japan",
+    503
+   ]
+  ],
+  "n_east_asia_top6": 6,
+  "oecd_years": [
+   2000,
+   2003,
+   2006,
+   2009,
+   2012,
+   2015,
+   2018,
+   2022,
+   2025
+  ]
+ }
+}

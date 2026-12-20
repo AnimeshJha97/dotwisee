@@ -32,7 +32,8 @@ on its own, and when in doubt it should skip a day rather than publish something
 
 1. Take the first unticked topic in `docs/TOPICS.md` (the planned queue). Do its **Check** first if it has one; if
    the check fails, or the data turns out too old for its kind, add `(skipped <date>: <reason>)` to its line and take
-   the next one. When you publish, tick it (`- [x]`) and add `→ <slug>` in the same commit as the post.
+   the next one. Pass over lines already marked `(skipped …)` unless you can see the reason no longer holds (for
+   example, the newer data is now out). When you publish, tick it (`- [x]`) and add `→ <slug>` in the same commit as the post.
 2. Read every file in `content/posts/` (title, tags, date). Don't repeat a topic from the last 60 days. Revisiting
    an older topic with newer data is fine (say "updated for <year>").
 3. A news story this week can jump the queue when an open dataset supports it; otherwise follow the order.

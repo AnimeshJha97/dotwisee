@@ -1,0 +1,240 @@
+{
+ "year": 2023,
+ "bar": [
+  [
+   "United States",
+   13473
+  ],
+  [
+   "Germany",
+   8306
+  ],
+  [
+   "France",
+   6719
+  ],
+  [
+   "United Kingdom",
+   6365
+  ],
+  [
+   "Japan",
+   5365
+  ],
+  [
+   "Italy",
+   4866
+  ],
+  [
+   "South Korea",
+   4798
+  ],
+  [
+   "Russia",
+   3204
+  ],
+  [
+   "Brazil",
+   2070
+  ],
+  [
+   "Turkey",
+   1769
+  ],
+  [
+   "Colombia",
+   1709
+  ],
+  [
+   "China",
+   1487
+  ],
+  [
+   "Mexico",
+   1368
+  ],
+  [
+   "South Africa",
+   1354
+  ],
+  [
+   "Thailand",
+   1067
+  ],
+  [
+   "Iran",
+   1064
+  ],
+  [
+   "Egypt",
+   905
+  ],
+  [
+   "Vietnam",
+   690
+  ],
+  [
+   "Philippines",
+   560
+  ],
+  [
+   "Indonesia",
+   417
+  ],
+  [
+   "India",
+   346
+  ],
+  [
+   "Myanmar",
+   283
+  ],
+  [
+   "Kenya",
+   274
+  ],
+  [
+   "Nigeria",
+   260
+  ],
+  [
+   "Bangladesh",
+   199
+  ],
+  [
+   "Pakistan",
+   152
+  ],
+  [
+   "Tanzania",
+   119
+  ],
+  [
+   "Ethiopia",
+   86
+  ],
+  [
+   "Democratic Republic of Congo",
+   58
+  ],
+  [
+   "Sudan",
+   28
+  ]
+ ],
+ "line": {
+  "x": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "series": [
+   {
+    "name": "World",
+    "values": [
+     593,
+     633,
+     671,
+     711,
+     749,
+     792,
+     848,
+     896,
+     945,
+     1002,
+     1025,
+     1069,
+     1112,
+     1157,
+     1199,
+     1241,
+     1282,
+     1320,
+     1372,
+     1444,
+     1566,
+     1683,
+     1803,
+     1891
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "world": 1891,
+  "world_first": 593,
+  "first": 2000,
+  "top": [
+   "United States",
+   13473
+  ],
+  "second": [
+   "Germany",
+   8306
+  ],
+  "third": [
+   "France",
+   6719
+  ],
+  "lowest": [
+   "Sudan",
+   28
+  ],
+  "second_lowest": [
+   "Democratic Republic of Congo",
+   58
+  ],
+  "top_any": [
+   [
+    "United States",
+    13473
+   ],
+   [
+    "Switzerland",
+    10602
+   ],
+   [
+    "Monaco",
+    9797
+   ]
+  ],
+  "bottom_any": [
+   [
+    "Democratic Republic of Congo",
+    58
+   ],
+   [
+    "Somalia",
+    52
+   ],
+   [
+    "Sudan",
+    28
+   ]
+  ],
+  "n_over_world": 9,
+  "n_countries": 192,
+  "top_over_lowest": 481
+ }
+}

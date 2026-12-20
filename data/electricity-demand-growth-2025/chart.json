@@ -1,0 +1,200 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "Pakistan",
+   11.4
+  ],
+  [
+   "China",
+   4.9
+  ],
+  [
+   "Kazakhstan",
+   4.3
+  ],
+  [
+   "Egypt",
+   3.5
+  ],
+  [
+   "Canada",
+   3.4
+  ],
+  [
+   "Turkey",
+   3.4
+  ],
+  [
+   "United States",
+   3.0
+  ],
+  [
+   "India",
+   2.4
+  ],
+  [
+   "Vietnam",
+   2.1
+  ],
+  [
+   "Australia",
+   1.7
+  ],
+  [
+   "Spain",
+   1.6
+  ],
+  [
+   "Malaysia",
+   1.5
+  ],
+  [
+   "Japan",
+   1.3
+  ],
+  [
+   "United Kingdom",
+   1.3
+  ],
+  [
+   "France",
+   1.0
+  ],
+  [
+   "Brazil",
+   0.6
+  ],
+  [
+   "Iran",
+   0.6
+  ],
+  [
+   "Mexico",
+   0.5
+  ],
+  [
+   "Argentina",
+   0.5
+  ],
+  [
+   "Poland",
+   0.1
+  ],
+  [
+   "South Korea",
+   -0.1
+  ],
+  [
+   "Taiwan",
+   -0.1
+  ],
+  [
+   "Germany",
+   -0.4
+  ],
+  [
+   "Norway",
+   -0.7
+  ],
+  [
+   "Philippines",
+   -0.8
+  ],
+  [
+   "Sweden",
+   -1.2
+  ],
+  [
+   "Russia",
+   -1.4
+  ],
+  [
+   "Italy",
+   -2.2
+  ],
+  [
+   "Thailand",
+   -2.9
+  ],
+  [
+   "South Africa",
+   -3.8
+  ]
+ ],
+ "column": [
+  [
+   "2015",
+   255
+  ],
+  [
+   "2016",
+   692
+  ],
+  [
+   "2017",
+   747
+  ],
+  [
+   "2018",
+   1023
+  ],
+  [
+   "2019",
+   368
+  ],
+  [
+   "2020",
+   -109
+  ],
+  [
+   "2021",
+   1536
+  ],
+  [
+   "2022",
+   659
+  ],
+  [
+   "2023",
+   748
+  ],
+  [
+   "2024",
+   1265
+  ],
+  [
+   "2025",
+   842
+  ]
+ ],
+ "facts": {
+  "world": 31772,
+  "world_growth": 2.7,
+  "world_add_twh": 842,
+  "world_growth_prev": 4.3,
+  "avg_growth_2015_2024": 2.7,
+  "top": [
+   "Pakistan",
+   11.4
+  ],
+  "second": [
+   "China",
+   4.9
+  ],
+  "third": [
+   "Kazakhstan",
+   4.3
+  ],
+  "lowest": [
+   "South Africa",
+   -3.8
+  ],
+  "n_fall": 10,
+  "china": 4.9,
+  "usa": 3.0,
+  "china_add": 494,
+  "usa_add": 131,
+  "eu": 0.5
+ }
+}

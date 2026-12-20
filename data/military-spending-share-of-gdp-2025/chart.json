@@ -1,0 +1,149 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "Ukraine",
+   39.6
+  ],
+  [
+   "Algeria",
+   8.8
+  ],
+  [
+   "Israel",
+   7.8
+  ],
+  [
+   "Russia",
+   7.5
+  ],
+  [
+   "Saudi Arabia",
+   6.5
+  ],
+  [
+   "Azerbaijan",
+   6.5
+  ],
+  [
+   "Armenia",
+   6.1
+  ],
+  [
+   "Oman",
+   5.7
+  ],
+  [
+   "Kuwait",
+   4.7
+  ],
+  [
+   "Jordan",
+   4.6
+  ],
+  [
+   "Poland",
+   4.5
+  ],
+  [
+   "Mali",
+   3.9
+  ],
+  [
+   "Latvia",
+   3.6
+  ],
+  [
+   "Morocco",
+   3.5
+  ],
+  [
+   "South Sudan",
+   3.4
+  ],
+  [
+   "Estonia",
+   3.4
+  ],
+  [
+   "Burkina Faso",
+   3.3
+  ],
+  [
+   "Norway",
+   3.3
+  ],
+  [
+   "Denmark",
+   3.3
+  ],
+  [
+   "Burundi",
+   3.2
+  ],
+  [
+   "Colombia",
+   3.2
+  ],
+  [
+   "Chad",
+   3.2
+  ],
+  [
+   "United States",
+   3.1
+  ],
+  [
+   "Botswana",
+   3.1
+  ],
+  [
+   "Bahrain",
+   3.1
+  ],
+  [
+   "Lithuania",
+   3.1
+  ],
+  [
+   "Singapore",
+   3.0
+  ],
+  [
+   "Greece",
+   3.0
+  ],
+  [
+   "Kyrgyzstan",
+   2.9
+  ],
+  [
+   "Pakistan",
+   2.9
+  ]
+ ],
+ "facts": {
+  "top": [
+   "Ukraine",
+   39.6
+  ],
+  "second": [
+   "Algeria",
+   8.8
+  ],
+  "third": [
+   "Israel",
+   7.8
+  ],
+  "n_countries": 141,
+  "n_over_2": 62,
+  "n_over_3_5": 14,
+  "n_over_5": 8,
+  "usa": 3.1,
+  "china": 1.7,
+  "russia": 7.5,
+  "germany": 2.3,
+  "world": null,
+  "median": 1.7
+ }
+}

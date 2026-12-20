@@ -1,0 +1,211 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "United States",
+   439
+  ],
+  [
+   "China",
+   298
+  ],
+  [
+   "Russia",
+   124
+  ],
+  [
+   "Germany",
+   96
+  ],
+  [
+   "United Kingdom",
+   81
+  ],
+  [
+   "Japan",
+   71
+  ],
+  [
+   "India",
+   69
+  ],
+  [
+   "France",
+   40
+  ],
+  [
+   "Canada",
+   36
+  ],
+  [
+   "Ukraine",
+   31
+  ],
+  [
+   "Poland",
+   29
+  ],
+  [
+   "Italy",
+   26
+  ],
+  [
+   "South Africa",
+   23
+  ],
+  [
+   "Iran",
+   23
+  ],
+  [
+   "Mexico",
+   22
+  ],
+  [
+   "South Korea",
+   21
+  ],
+  [
+   "Australia",
+   20
+  ],
+  [
+   "Brazil",
+   19
+  ],
+  [
+   "Saudi Arabia",
+   19
+  ],
+  [
+   "Indonesia",
+   18
+  ],
+  [
+   "Spain",
+   16
+  ],
+  [
+   "Kazakhstan",
+   15
+  ],
+  [
+   "Turkey",
+   13
+  ],
+  [
+   "Belgium",
+   13
+  ],
+  [
+   "Netherlands",
+   12
+  ],
+  [
+   "Czechia",
+   12
+  ],
+  [
+   "Taiwan",
+   10
+  ],
+  [
+   "Argentina",
+   9
+  ],
+  [
+   "Romania",
+   9
+  ],
+  [
+   "Thailand",
+   8
+  ]
+ ],
+ "line": {
+  "x": [
+   1850,
+   1875,
+   1900,
+   1925,
+   1950,
+   1975,
+   2000,
+   2025
+  ],
+  "series": [
+   {
+    "name": "United States",
+    "values": [
+     0,
+     2,
+     11,
+     44,
+     92,
+     177,
+     302,
+     439
+    ]
+   },
+   {
+    "name": "China",
+    "values": [
+     0,
+     0,
+     0,
+     1,
+     2,
+     16,
+     75,
+     298
+    ]
+   },
+   {
+    "name": "Russia",
+    "values": [
+     0,
+     0,
+     0,
+     2,
+     7,
+     33,
+     83,
+     124
+    ]
+   },
+   {
+    "name": "Germany",
+    "values": [
+     0,
+     2,
+     6,
+     17,
+     29,
+     51,
+     77,
+     96
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "world_bn": 1887,
+  "top": [
+   "United States",
+   439
+  ],
+  "second": [
+   "China",
+   298
+  ],
+  "third": [
+   "Russia",
+   124
+  ],
+  "top_share": 23,
+  "second_share": 16,
+  "top10_share": 68,
+  "half_emitted_since": 1996,
+  "eu": 303
+ }
+}

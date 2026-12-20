@@ -1,0 +1,175 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "United States",
+   929.2
+  ],
+  [
+   "China",
+   335.0
+  ],
+  [
+   "Russia",
+   158.2
+  ],
+  [
+   "Germany",
+   106.7
+  ],
+  [
+   "India",
+   93.3
+  ],
+  [
+   "United Kingdom",
+   88.0
+  ],
+  [
+   "Saudi Arabia",
+   81.5
+  ],
+  [
+   "Ukraine",
+   77.6
+  ],
+  [
+   "France",
+   64.5
+  ],
+  [
+   "Japan",
+   59.5
+  ],
+  [
+   "South Korea",
+   48.8
+  ],
+  [
+   "Italy",
+   45.4
+  ],
+  [
+   "Israel",
+   43.7
+  ],
+  [
+   "Poland",
+   42.5
+  ],
+  [
+   "Spain",
+   37.7
+  ],
+  [
+   "Canada",
+   37.5
+  ],
+  [
+   "Australia",
+   35.3
+  ],
+  [
+   "Netherlands",
+   27.0
+  ],
+  [
+   "Turkey",
+   26.8
+  ],
+  [
+   "Algeria",
+   24.1
+  ],
+  [
+   "Brazil",
+   23.6
+  ],
+  [
+   "Taiwan",
+   17.3
+  ],
+  [
+   "Singapore",
+   16.9
+  ],
+  [
+   "Norway",
+   16.1
+  ],
+  [
+   "Indonesia",
+   15.3
+  ],
+  [
+   "Sweden",
+   15.0
+  ],
+  [
+   "Denmark",
+   14.1
+  ],
+  [
+   "Mexico",
+   13.8
+  ],
+  [
+   "Colombia",
+   13.7
+  ],
+  [
+   "Belgium",
+   13.6
+  ]
+ ],
+ "line": {
+  "x": [
+   1990,
+   1995,
+   2000,
+   2005,
+   2010,
+   2015,
+   2020,
+   2025
+  ],
+  "series": [
+   {
+    "name": "World",
+    "values": [
+     1674,
+     1252,
+     1271,
+     1641,
+     2016,
+     1961,
+     2210,
+     2771
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "world_bn": 2771,
+  "world_from": "World",
+  "top": [
+   "United States",
+   929.2
+  ],
+  "second": [
+   "China",
+   335.0
+  ],
+  "third": [
+   "Russia",
+   158.2
+  ],
+  "top_share": 34,
+  "top10_share": 72,
+  "world_change_pct": 2.9,
+  "world_vs_1990_pct": 66,
+  "n_countries": 150,
+  "top_vs_next9": 0.87,
+  "ukraine_rank": 8
+ }
+}

@@ -1,0 +1,85 @@
+---
+title: "Electric Cars' Share of New Car Sales, by Country (2025)"
+date: "2026-12-20"
+summary: "A quarter of new cars sold worldwide in 2025 were electric (25.0%), up from 4.4% in 2020. Norway leads at 97.0%, and China passed half."
+tags: ["tech", "climate"]
+region: "global"
+kind: "current"
+dataYear: 2025
+sources: ["https://ourworldindata.org/grapher/electric-car-sales-share", "https://www.iea.org/reports/global-ev-outlook-2025"]
+---
+
+One in four new cars sold in the world in 2025 was electric: 25.0%, up from 4.4% in 2020. Norway
+leads by far at 97.0%, followed by Denmark (71.0%) and Nepal (68.0%).
+
+```chart
+type: bar
+title: "Share of new cars that are electric, 2025"
+subtitle: "Battery-electric and plug-in hybrid, % of new car sales, top 30"
+suffix: "%"
+source: "IEA via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/electric-car-sales-share"
+data:
+  - ["Norway", 97.0]
+  - ["Denmark", 71.0]
+  - ["Nepal", 68.0]
+  - ["Iceland", 62.0]
+  - ["Sweden", 61.0]
+  - ["Netherlands", 58.0]
+  - ["Finland", 57.0]
+  - ["China", 53.0]
+  - ["Belgium", 44.0]
+  - ["Vietnam", 40.0]
+  - ["Portugal", 38.0]
+  - ["Singapore", 37.0]
+  - ["Laos", 36.0]
+  - ["Luxembourg", 35.0]
+  - ["United Kingdom", 35.0]
+  - ["Ireland", 34.0]
+  - ["Switzerland", 34.0]
+  - ["Austria", 31.0]
+  - ["Germany", 30.0]
+  - ["France", 26.0]
+  - ["Thailand", 23.0]
+  - ["Turkey", 22.0]
+  - ["Israel", 21.0]
+  - ["Spain", 20.0]
+  - ["Latvia", 19.0]
+  - ["Lithuania", 18.0]
+  - ["Costa Rica", 17.0]
+  - ["Estonia", 17.0]
+  - ["Australia", 15.0]
+  - ["Cyprus", 15.0]
+```
+
+- 8 countries now sell more electric cars than petrol and diesel ones.
+- China, the world's biggest car market, reached 53.0%.
+- In the United States the share was 10.0%, the same as in 2024.
+- Number 30 on the list, Cyprus, is at 15.0%.
+
+```chart
+type: line
+title: "Electric share of new car sales, 2015–2025"
+subtitle: "%"
+suffix: "%"
+decimals: 1
+source: "IEA via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/electric-car-sales-share"
+x: [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+series:
+  - name: "China"
+    values: [1.1, 1.5, 2.4, 4.7, 5.0, 5.7, 16.0, 29.0, 38.0, 48.0, 53.0]
+  - name: "European Union"
+    values: [0.8, 1.1, 1.5, 1.9, 2.9, 10.0, 18.0, 21.0, 22.0, 21.0, 27.0]
+  - name: "World"
+    values: [0.7, 1.0, 1.4, 2.4, 2.7, 4.4, 9.3, 15.0, 18.0, 21.0, 25.0]
+  - name: "United States"
+    values: [0.7, 1.0, 1.3, 2.3, 2.1, 2.3, 4.7, 7.7, 9.7, 10.0, 10.0]
+```
+
+## How we made this
+
+The data is from the International Energy Agency's Global EV Outlook, as published by Our World in Data (downloaded
+20 December 2026). "Electric" means battery-electric plus plug-in hybrid cars, as a share of all new passenger cars sold.
+The IEA covers 59 countries for 2025; we show the top 30. The IEA's data is used under its terms for
+attribution. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/electric-car-share-2025/`.

@@ -1,0 +1,196 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "Finland",
+   7.76
+  ],
+  [
+   "Iceland",
+   7.54
+  ],
+  [
+   "Denmark",
+   7.54
+  ],
+  [
+   "Costa Rica",
+   7.44
+  ],
+  [
+   "Sweden",
+   7.26
+  ],
+  [
+   "Norway",
+   7.24
+  ],
+  [
+   "Netherlands",
+   7.22
+  ],
+  [
+   "Israel",
+   7.19
+  ],
+  [
+   "Luxembourg",
+   7.06
+  ],
+  [
+   "Switzerland",
+   7.02
+  ],
+  [
+   "New Zealand",
+   7.0
+  ],
+  [
+   "Mexico",
+   6.97
+  ],
+  [
+   "Ireland",
+   6.93
+  ],
+  [
+   "Belgium",
+   6.93
+  ],
+  [
+   "Australia",
+   6.92
+  ],
+  [
+   "Germany",
+   6.88
+  ],
+  [
+   "Slovenia",
+   6.87
+  ],
+  [
+   "Austria",
+   6.85
+  ],
+  [
+   "Czechia",
+   6.82
+  ],
+  [
+   "United Arab Emirates",
+   6.82
+  ],
+  [
+   "Saudi Arabia",
+   6.82
+  ],
+  [
+   "United States",
+   6.82
+  ],
+  [
+   "Poland",
+   6.77
+  ],
+  [
+   "Canada",
+   6.74
+  ],
+  [
+   "Taiwan",
+   6.71
+  ],
+  [
+   "Belize",
+   6.71
+  ],
+  [
+   "Lithuania",
+   6.7
+  ],
+  [
+   "United Kingdom",
+   6.69
+  ],
+  [
+   "Serbia",
+   6.69
+  ],
+  [
+   "Uruguay",
+   6.64
+  ]
+ ],
+ "bottom": [
+  [
+   "Tanzania",
+   3.9
+  ],
+  [
+   "Egypt",
+   3.86
+  ],
+  [
+   "Democratic Republic of Congo",
+   3.76
+  ],
+  [
+   "Lebanon",
+   3.72
+  ],
+  [
+   "Yemen",
+   3.53
+  ],
+  [
+   "Botswana",
+   3.46
+  ],
+  [
+   "Zimbabwe",
+   3.35
+  ],
+  [
+   "Malawi",
+   3.28
+  ],
+  [
+   "Sierra Leone",
+   3.25
+  ],
+  [
+   "Afghanistan",
+   1.45
+  ]
+ ],
+ "facts": {
+  "n_countries": 146,
+  "top": [
+   "Finland",
+   7.76
+  ],
+  "second": [
+   "Iceland",
+   7.54
+  ],
+  "third": [
+   "Denmark",
+   7.54
+  ],
+  "number30": [
+   "Uruguay",
+   6.64
+  ],
+  "lowest": [
+   "Afghanistan",
+   1.45
+  ],
+  "n_nordic_top10": 5,
+  "top_streak_prev": [
+   "Finland"
+  ],
+  "usa_rank": 22,
+  "median": 5.94
+ }
+}

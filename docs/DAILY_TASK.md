@@ -49,6 +49,10 @@ on its own, and when in doubt it should skip a day rather than publish something
    `api.worldbank.org` is allowed but its own firewall currently answers cloud servers with HTTP 502; for World
    Bank indicators use OWID's copies (OWID republishes most WDI series, credited "World Bank via OWID"), and
    cite both. If a host is refused, use another source or another topic; don't try to work around it.
+   Shared helpers live in `data/_lib/`: `dotdata.py` has `owid(slug)` (OWID grapher CSVs; it sends a browser-like
+   User-Agent, without which OWID answers 403), `imf(indicator)` and `imf_largest(year)` (IMF DataMapper), country names
+   for IMF codes, and `owid_population(year)`; `worldcup.py` reads openfootball's World Cup results. Any existing
+   `data/<slug>/fetch.py` is a working example.
 2. Run it and save the output as `data/<slug>/chart.json`. Commit both files with the post so anyone can re-run it.
 3. Use the latest year with data for most countries, and say which year. For a current post that year must be this
    year or last year (see §0); if the dataset stops earlier, it is the wrong dataset for today. When a few countries

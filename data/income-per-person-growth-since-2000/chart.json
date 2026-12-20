@@ -1,0 +1,188 @@
+{
+ "year": 2026,
+ "bar": [
+  [
+   "China",
+   549
+  ],
+  [
+   "India",
+   256
+  ],
+  [
+   "Taiwan",
+   174
+  ],
+  [
+   "Poland",
+   161
+  ],
+  [
+   "Turkey",
+   152
+  ],
+  [
+   "Indonesia",
+   152
+  ],
+  [
+   "Ireland",
+   134
+  ],
+  [
+   "South Korea",
+   119
+  ],
+  [
+   "Russia",
+   116
+  ],
+  [
+   "Singapore",
+   112
+  ],
+  [
+   "Israel",
+   49
+  ],
+  [
+   "Brazil",
+   46
+  ],
+  [
+   "United States",
+   43
+  ],
+  [
+   "Australia",
+   35
+  ],
+  [
+   "Sweden",
+   35
+  ],
+  [
+   "Germany",
+   28
+  ],
+  [
+   "Netherlands",
+   28
+  ],
+  [
+   "Switzerland",
+   27
+  ],
+  [
+   "Belgium",
+   27
+  ],
+  [
+   "United Kingdom",
+   26
+  ],
+  [
+   "Spain",
+   25
+  ],
+  [
+   "Norway",
+   25
+  ],
+  [
+   "Japan",
+   23
+  ],
+  [
+   "Saudi Arabia",
+   23
+  ],
+  [
+   "Canada",
+   22
+  ],
+  [
+   "Argentina",
+   21
+  ],
+  [
+   "France",
+   20
+  ],
+  [
+   "Mexico",
+   8
+  ],
+  [
+   "Italy",
+   7
+  ],
+  [
+   "United Arab Emirates",
+   -30
+  ]
+ ],
+ "facts": {
+  "top": [
+   "China",
+   549
+  ],
+  "second": [
+   "India",
+   256
+  ],
+  "third": [
+   "Taiwan",
+   174
+  ],
+  "fourth": [
+   "Poland",
+   161
+  ],
+  "lowest": [
+   "United Arab Emirates",
+   -30
+  ],
+  "second_lowest": [
+   "Italy",
+   7
+  ],
+  "n_doubled": 10,
+  "n_below_20": 3,
+  "n_fell": 1,
+  "usa": 43,
+  "pop_growth_pct": {
+   "United States": 21,
+   "China": 11,
+   "Germany": 2,
+   "Japan": -3,
+   "United Kingdom": 19,
+   "India": 40,
+   "France": 14,
+   "Russia": -2,
+   "Italy": 3,
+   "Brazil": 23,
+   "Canada": 35,
+   "South Korea": 10,
+   "Mexico": 35,
+   "Australia": 47,
+   "Spain": 23,
+   "Turkey": 34,
+   "Indonesia": 39,
+   "Netherlands": 14,
+   "Saudi Arabia": 102,
+   "Switzerland": 27,
+   "Poland": -5,
+   "Taiwan": 4,
+   "Belgium": 17,
+   "Argentina": 30,
+   "Israel": 64,
+   "Sweden": 21,
+   "Ireland": 45,
+   "Singapore": 52,
+   "United Arab Emirates": 265,
+   "Norway": 26
+  },
+  "world_real_gdp_growth_pct": 142
+ }
+}

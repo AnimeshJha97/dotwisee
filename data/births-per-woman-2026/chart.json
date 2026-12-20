@@ -1,0 +1,155 @@
+{
+ "year": 2026,
+ "bar": [
+  [
+   "Democratic Republic of Congo",
+   5.8
+  ],
+  [
+   "Tanzania",
+   4.41
+  ],
+  [
+   "Nigeria",
+   4.21
+  ],
+  [
+   "Sudan",
+   4.13
+  ],
+  [
+   "Uganda",
+   3.97
+  ],
+  [
+   "Ethiopia",
+   3.72
+  ],
+  [
+   "Pakistan",
+   3.44
+  ],
+  [
+   "Kenya",
+   3.07
+  ],
+  [
+   "Egypt",
+   2.68
+  ],
+  [
+   "South Africa",
+   2.17
+  ],
+  [
+   "Bangladesh",
+   2.09
+  ],
+  [
+   "Indonesia",
+   2.08
+  ],
+  [
+   "Myanmar",
+   2.06
+  ],
+  [
+   "India",
+   1.93
+  ],
+  [
+   "Philippines",
+   1.86
+  ],
+  [
+   "Vietnam",
+   1.86
+  ],
+  [
+   "Mexico",
+   1.85
+  ],
+  [
+   "Iran",
+   1.66
+  ],
+  [
+   "France",
+   1.64
+  ],
+  [
+   "United States",
+   1.63
+  ],
+  [
+   "Turkey",
+   1.62
+  ],
+  [
+   "Colombia",
+   1.61
+  ],
+  [
+   "Brazil",
+   1.59
+  ],
+  [
+   "United Kingdom",
+   1.53
+  ],
+  [
+   "Russia",
+   1.47
+  ],
+  [
+   "Germany",
+   1.46
+  ],
+  [
+   "Japan",
+   1.23
+  ],
+  [
+   "Italy",
+   1.22
+  ],
+  [
+   "Thailand",
+   1.19
+  ],
+  [
+   "China",
+   1.03
+  ]
+ ],
+ "facts": {
+  "world": 2.23,
+  "top": [
+   "Democratic Republic of Congo",
+   5.8
+  ],
+  "second": [
+   "Tanzania",
+   4.41
+  ],
+  "lowest": [
+   "China",
+   1.03
+  ],
+  "second_lowest": [
+   "Thailand",
+   1.19
+  ],
+  "n_big_below_replacement": 20,
+  "share_world_pop_below_replacement": 72,
+  "lowest_anywhere": [
+   "Hong Kong",
+   0.75
+  ],
+  "highest_anywhere": [
+   "Chad",
+   5.84
+  ],
+  "last_estimate_year": 2023
+ }
+}

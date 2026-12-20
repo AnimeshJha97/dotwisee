@@ -16,32 +16,32 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 
 ## Queue (top first)
 
-- [ ] 21. Is 2026 among the hottest years on record? (current, 2026 (to Nov)). Source: Copernicus ERA5 via OWID.
-- [ ] 1. Ranked: the world's biggest economies in 2026 (current, 2026). Source: IMF WEO, GDP in US$ (NGDPD).
-- [ ] 13. Which countries build the most powerful AI models? (current, 2025). Source: Epoch AI via OWID.
-- [ ] 59. Military spending by country (2025) (current, 2025). Source: SIPRI via OWID.
-- [ ] 69. Every World Cup winner, 1930 to 2026 (history, 1930-2026). Source: openfootball (CC0) on GitHub.
-- [ ] 4. Where prices are rising fastest: inflation by country (2026) (current, 2026). Source: IMF WEO (PCPIPCH).
-- [ ] 23. The biggest CO2 emitters (2025) (current, 2025). Source: Global Carbon Project via OWID.
-- [ ] 64. The happiest countries in the world (current, 2025). Source: World Happiness Report via OWID.
-- [ ] 33. Countries whose population is shrinking (2026) (current, 2026 (UN estimate)). Source: UN WPP via OWID.
-- [ ] 30. Electric cars' share of new car sales (2025) (current, 2025). Source: IEA via OWID.
-- [ ] 2. The richest countries by income per person (2026) (current, 2026). Source: IMF WEO (NGDPDPC).
-- [ ] 61. Deaths in armed conflicts, 1946 to 2026 (history, 1946-2026). Source: UCDP via OWID.
-- [ ] 16. Share of people online, by country (2025) (current, 2025). Source: ITU / World Bank via OWID.
-- [ ] 26. Solar's share of electricity, by country (2025) (current, 2025). Source: Ember via OWID energy-data.
-- [ ] 6. Which governments owe the most? Debt by country (2026) (current, 2026). Source: IMF WEO (GGXWDG_NGDP).
+- [x] 21. Is 2026 among the hottest years on record? (current, 2026 (to Nov)). Source: Copernicus ERA5 via OWID. → hottest-years-2026
+- [x] 1. Ranked: the world's biggest economies in 2026 (current, 2026). Source: IMF WEO, GDP in US$ (NGDPD). → biggest-economies-2026
+- [x] 13. Which countries build the most powerful AI models? (current, 2025). Source: Epoch AI via OWID. → ai-models-by-country-2025
+- [x] 59. Military spending by country (2025) (current, 2025). Source: SIPRI via OWID. → military-spending-by-country-2025
+- [x] 69. Every World Cup winner, 1930 to 2026 (history, 1930-2026). Source: openfootball (CC0) on GitHub. → world-cup-winners-1930-2026
+- [x] 4. Where prices are rising fastest: inflation by country (2026) (current, 2026). Source: IMF WEO (PCPIPCH). → inflation-by-country-2026
+- [x] 23. The biggest CO2 emitters (2025) (current, 2025). Source: Global Carbon Project via OWID. → biggest-co2-emitters-2025
+- [x] 64. The happiest countries in the world (current, 2025). Source: World Happiness Report via OWID. → happiest-countries-2025
+- [x] 33. Countries whose population is shrinking (2026) (current, 2026 (UN estimate)). Source: UN WPP via OWID. → shrinking-populations-2026
+- [x] 30. Electric cars' share of new car sales (2025) (current, 2025). Source: IEA via OWID. → electric-car-share-2025
+- [x] 2. The richest countries by income per person (2026) (current, 2026). Source: IMF WEO (NGDPDPC). → richest-countries-gdp-per-person-2026
+- [x] 61. Deaths in armed conflicts, 1946 to 2026 (history, 1946-2026). Source: UCDP via OWID. → conflict-deaths-1946-2025
+- [ ] 16. Share of people online, by country (2025) (current, 2025). Source: ITU / World Bank via OWID. (skipped 2026-12-20: only 17 countries have 2025 data so far; retry once ITU's 2025 round is on OWID, or post it as a history piece to 2024)
+- [x] 26. Solar's share of electricity, by country (2025) (current, 2025). Source: Ember via OWID energy-data. → solar-share-of-electricity-2025
+- [x] 6. Which governments owe the most? Debt by country (2026) (current, 2026). Source: IMF WEO (GGXWDG_NGDP). → government-debt-by-country-2026
 - [ ] 31. Area burned by wildfires in 2026, by country (current, 2026). Source: GWIS via OWID.
 - [ ] 62. How many people live in democracies? (2025) (current, 2025). Source: V-Dem via OWID.
-- [ ] 34. Births per woman, by country (2026) (current, 2026 (UN estimate)). Source: UN WPP via OWID.
+- [x] 34. Births per woman, by country (2026) (current, 2026 (UN estimate)). Source: UN WPP via OWID. → births-per-woman-2026
 - [ ] 43. Measles is back: cases worldwide, 1980 to 2026 (history, 1980-2026). Source: WHO via OWID.
-- [ ] 8. The biggest economies in 2031: the IMF forecast (current, 2031 forecast). Source: IMF WEO (NGDPD).
-- [ ] 3. The richest countries once prices are counted (PPP, 2026) (current, 2026). Source: IMF WEO (PPPPC).
-- [ ] 5. Unemployment rate by country (2026) (current, 2026). Source: IMF WEO (LUR).
-- [ ] 7. The biggest budget deficits in 2026 (current, 2026). Source: IMF WEO (GGXCNL_NGDP).
-- [ ] 9. How the world's economic map shifted, 1980 to 2026 (history, 1980-2026). Source: IMF WEO, share of world GDP (PPPSH).
-- [ ] 10. Trade surpluses and deficits by country (2026) (current, 2026). Source: IMF WEO (BCA_NGDPD).
-- [ ] 11. Where incomes per person grew most since 2000 (history, 2000-2026). Source: IMF WEO (NGDPRPC_PCH).
+- [x] 8. The biggest economies in 2031: the IMF forecast (current, 2031 forecast). Source: IMF WEO (NGDPD). → biggest-economies-2031
+- [x] 3. The richest countries once prices are counted (PPP, 2026) (current, 2026). Source: IMF WEO (PPPPC). → richest-countries-ppp-2026
+- [x] 5. Unemployment rate by country (2026) (current, 2026). Source: IMF WEO (LUR). → unemployment-rate-by-country-2026
+- [x] 7. The biggest budget deficits in 2026 (current, 2026). Source: IMF WEO (GGXCNL_NGDP). → budget-deficits-2026
+- [x] 9. How the world's economic map shifted, 1980 to 2026 (history, 1980-2026). Source: IMF WEO, share of world GDP (PPPSH). → world-economic-map-1980-2026
+- [x] 10. Trade surpluses and deficits by country (2026) (current, 2026). Source: IMF WEO (BCA_NGDPD). → trade-surpluses-deficits-2026
+- [x] 11. Where incomes per person grew most since 2000 (history, 2000-2026). Source: IMF WEO (NGDPRPC_PCH). → income-per-person-growth-since-2000
 - [ ] 12. Where extreme poverty is falling fastest (2025) (current, 2025). Source: World Bank PIP via OWID.
 - [ ] 14. Private investment in AI by country (2025) (current, 2025). Source: Stanford AI Index via OWID. **Check:** confirm the AI Index data may be republished.
 - [ ] 15. How fast AI training compute has grown since 2010 (history, 2010-2026). Source: Epoch AI via OWID.
@@ -49,18 +49,18 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [ ] 18. Electricity demand growth in 2025, the AI data-centre year (current, 2025). Source: Ember via OWID energy-data.
 - [ ] 19. Objects launched into space, by country (2025) (current, 2025). Source: UNOOSA via OWID.
 - [ ] 20. Everything humans have put in orbit, 1957 to 2025 (history, 1957-2025). Source: UNOOSA via OWID.
-- [ ] 22. The countries that warmed the most since 1950 (history, 1950-2026). Source: Copernicus ERA5 via OWID.
-- [ ] 24. CO2 per person, by country (2025) (current, 2025). Source: Global Carbon Project via OWID.
-- [ ] 25. Who has emitted the most CO2 in history, 1750 to 2025 (history, 1750-2025). Source: Global Carbon Project via OWID.
-- [ ] 27. Wind and solar vs coal: the world's electricity mix, 2000 to 2025 (history, 2000-2025). Source: Ember via OWID energy-data.
-- [ ] 28. The countries still running on coal power (2025) (current, 2025). Source: Ember via OWID energy-data.
-- [ ] 29. Nuclear power's share of electricity, by country (2025) (current, 2025). Source: Ember via OWID energy-data.
+- [x] 22. The countries that warmed the most since 1950 (history, 1950-2026). Source: Copernicus ERA5 via OWID. → countries-warmed-most-since-1950
+- [x] 24. CO2 per person, by country (2025) (current, 2025). Source: Global Carbon Project via OWID. → co2-per-person-2025
+- [x] 25. Who has emitted the most CO2 in history, 1750 to 2025 (history, 1750-2025). Source: Global Carbon Project via OWID. → cumulative-co2-emissions-1750-2025
+- [x] 27. Wind and solar vs coal: the world's electricity mix, 2000 to 2025 (history, 2000-2025). Source: Ember via OWID energy-data. → world-electricity-mix-2000-2025
+- [x] 28. The countries still running on coal power (2025) (current, 2025). Source: Ember via OWID energy-data. → coal-power-share-2025
+- [x] 29. Nuclear power's share of electricity, by country (2025) (current, 2025). Source: Ember via OWID energy-data. → nuclear-power-share-2025
 - [ ] 32. The world's top oil producers, 1965 to 2024 (history, 1965-2024). Source: Energy Institute via OWID energy-data.
-- [ ] 35. The great fall in births per woman, 1950 to 2026 (history, 1950-2026). Source: UN WPP via OWID.
+- [x] 35. The great fall in births per woman, 1950 to 2026 (history, 1950-2026). Source: UN WPP via OWID. → births-per-woman-1950-2026
 - [ ] 36. World population by region, 1950 to 2100 (history, 1950-2100). Source: UN WPP via OWID.
 - [ ] 37. The most and least urban countries (2025) (current, 2025). Source: UN via OWID.
 - [ ] 38. Life expectancy by country, 1950 to 2023 (history, 1950-2023). Source: UN WPP via OWID.
-- [ ] 39. The fastest-growing populations (2026) (current, 2026 (UN estimate)). Source: UN WPP via OWID.
+- [x] 39. The fastest-growing populations (2026) (current, 2026 (UN estimate)). Source: UN WPP via OWID. → fastest-growing-populations-2026
 - [ ] 40. Where the world's refugees come from (2025) (current, 2025). Source: UNHCR via OWID.
 - [ ] 41. The countries hosting the most refugees (2025) (current, 2025). Source: UNHCR via OWID. **Check:** confirm OWID's host-country series runs to 2025.
 - [ ] 42. The most crowded countries: people per km2 (2025) (current, 2025). Source: UN WPP via OWID. **Check:** confirm the latest year is an estimate, not a projection.
@@ -79,14 +79,14 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [ ] 56. Years in school, 1870 to today (history, 1870-2020s). Source: Barro-Lee / UNDP via OWID.
 - [ ] 57. Share of adults with a university degree (history, 1970-2020s). Source: Wittgenstein Centre via OWID.
 - [ ] 58. Unemployment then and now: 1990 vs 2026 (history, 1990-2026). Source: IMF WEO (LUR).
-- [ ] 60. Military spending as a share of GDP (2025) (current, 2025). Source: SIPRI via OWID.
+- [x] 60. Military spending as a share of GDP (2025) (current, 2025). Source: SIPRI via OWID. → military-spending-share-of-gdp-2025
 - [ ] 63. Electoral democracy score, by country (2025) (current, 2025). Source: V-Dem via OWID.
 - [ ] 65. Homicide rates, by country (history, 1990-2024). Source: UNODC via OWID.
 - [ ] 66. Income inequality (Gini), by country (history, 1980-2025). Source: World Bank PIP via OWID.
 - [ ] 67. International tourist arrivals, 1995 to 2024 (history, 1995-2024). Source: UN Tourism via OWID.
 - [ ] 68. Where the world's migrants live (history, 1990-2024). Source: UN DESA. **Check:** confirm OWID series name and year.
-- [ ] 70. World Cup 2026 in numbers: goals per match vs every past tournament (history, 1930-2026). Source: openfootball (CC0) on GitHub.
-- [ ] 71. Most World Cup goals by country, all time (history, 1930-2026). Source: openfootball (CC0) on GitHub.
+- [x] 70. World Cup 2026 in numbers: goals per match vs every past tournament (history, 1930-2026). Source: openfootball (CC0) on GitHub. → world-cup-goals-per-match-1930-2026
+- [x] 71. Most World Cup goals by country, all time (history, 1930-2026). Source: openfootball (CC0) on GitHub. → most-world-cup-goals-by-country
 - [ ] 72. Gold price: 50 years of highs (history, 1975-2026). Source: to find. **Check:** need an open gold price series (top search of 2026).
 - [ ] 73. Silver price: 50 years of highs (history, 1975-2026). Source: to find. **Check:** need an open silver price series.
 - [ ] 74. The great coffee and cocoa price spike (history, 1990-2026). Source: IMF commodity prices. **Check:** confirm IMF commodity data is reachable on an allowed host.

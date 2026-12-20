@@ -1,0 +1,101 @@
+---
+title: "How the World's Economic Map Shifted, 1980 to 2026"
+date: "2026-12-20"
+summary: "In 1980 rich economies made 65.0% of world output, at purchasing power parity. In 2026 it is 39.1%, and China alone makes 19.9%."
+tags: ["money", "countries"]
+region: "global"
+kind: "history"
+dataYear: 2026
+sources: ["https://www.imf.org/external/datamapper/PPPSH@WEO"]
+---
+
+In 1980 the world's advanced economies produced 65.0% of global output, measured at purchasing power parity.
+By 2026 their share has fallen to 39.1%, and China, which made just 2.1% in 1980, is now
+the largest single economy on this measure at 19.9%.
+
+```chart
+type: bar
+title: "Share of world GDP, 2026"
+subtitle: "% of world GDP at purchasing power parity, top 20 countries, IMF estimates"
+suffix: "%"
+decimals: 1
+source: "IMF, World Economic Outlook"
+sourceUrl: "https://www.imf.org/external/datamapper/PPPSH@WEO"
+data:
+  - ["China", 19.9]
+  - ["United States", 14.6]
+  - ["India", 8.6]
+  - ["Russia", 3.4]
+  - ["Japan", 3.3]
+  - ["Germany", 2.9]
+  - ["Indonesia", 2.4]
+  - ["Brazil", 2.3]
+  - ["United Kingdom", 2.1]
+  - ["France", 2.1]
+  - ["Turkey", 1.8]
+  - ["Italy", 1.7]
+  - ["South Korea", 1.6]
+  - ["Mexico", 1.6]
+  - ["Spain", 1.3]
+  - ["Canada", 1.3]
+  - ["Saudi Arabia", 1.2]
+  - ["Egypt", 1.2]
+  - ["Nigeria", 1.1]
+  - ["Taiwan", 1.1]
+```
+
+- Emerging and developing economies overtook the rich world in 2009, and now produce
+  60.9% of world output.
+- China passed the United States in 2016 on this measure. The US share has fallen from
+  21.6% in 1980 to 14.6%.
+- The European Union's share has halved, from 27.4% to 13.8%, and Japan's has gone from
+  7.9% to 3.3%.
+- The top three, China, the United States and India, together make 43.0% of world output.
+
+```chart
+type: line
+title: "Share of world GDP, 1980–2026"
+subtitle: "% of world GDP at purchasing power parity"
+suffix: "%"
+decimals: 1
+source: "IMF, World Economic Outlook"
+sourceUrl: "https://www.imf.org/external/datamapper/PPPSH@WEO"
+x: [1980, 1982, 1984, 1986, 1988, 1990, 1992, 1994, 1996, 1998, 2000, 2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026]
+series:
+  - name: "China"
+    values: [2.1, 2.3, 2.7, 3.2, 3.6, 3.6, 4.0, 4.9, 5.6, 6.2, 6.7, 7.5, 8.3, 9.5, 11.0, 12.8, 14.0, 15.2, 16.3, 17.2, 18.4, 18.6, 19.3, 19.9]
+  - name: "United States"
+    values: [21.6, 21.1, 22.1, 22.3, 22.2, 21.7, 19.7, 20.1, 19.9, 20.4, 20.4, 19.9, 19.5, 18.9, 17.8, 17.1, 16.5, 16.2, 15.9, 15.6, 15.3, 14.9, 14.8, 14.6]
+  - name: "European Union"
+    values: [27.4, 27.0, 26.3, 25.8, 25.4, 25.0, 22.7, 22.3, 22.3, 22.0, 21.6, 21.3, 20.3, 19.5, 18.8, 17.6, 16.6, 15.8, 15.5, 15.2, 15.2, 15.0, 14.3, 13.8]
+  - name: "India"
+    values: [2.7, 2.9, 3.0, 3.1, 3.3, 3.4, 3.2, 3.4, 3.7, 3.8, 3.9, 4.1, 4.3, 4.6, 4.7, 5.3, 5.5, 5.8, 6.4, 6.8, 6.8, 7.3, 7.9, 8.6]
+  - name: "Japan"
+    values: [7.9, 8.3, 8.4, 8.5, 8.7, 8.9, 8.2, 7.8, 7.7, 7.2, 6.8, 6.5, 6.1, 5.8, 5.4, 5.0, 4.8, 4.6, 4.4, 4.1, 3.9, 3.6, 3.4, 3.3]
+```
+
+```chart
+type: line
+title: "Rich vs emerging economies, 1980–2026"
+subtitle: "% of world GDP at purchasing power parity"
+suffix: "%"
+decimals: 1
+source: "IMF, World Economic Outlook"
+sourceUrl: "https://www.imf.org/external/datamapper/PPPSH@WEO"
+x: [1980, 1982, 1984, 1986, 1988, 1990, 1992, 1994, 1996, 1998, 2000, 2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026]
+series:
+  - name: "Advanced economies"
+    values: [65.0, 64.8, 65.3, 65.4, 65.5, 65.0, 59.4, 59.5, 59.1, 58.8, 58.3, 57.2, 55.2, 53.2, 50.7, 48.4, 46.4, 45.0, 44.0, 42.8, 42.1, 41.3, 40.0, 39.1]
+  - name: "Emerging and developing economies"
+    values: [35.0, 35.3, 34.7, 34.6, 34.5, 35.0, 40.6, 40.5, 40.9, 41.2, 41.7, 42.8, 44.8, 46.8, 49.3, 51.6, 53.6, 55.0, 56.0, 57.2, 57.9, 58.7, 60.0, 60.9]
+```
+
+## How we made this
+
+We used the IMF's GDP based on purchasing power parity as a share of the world total (`PPPSH`) from the World Economic
+Outlook, downloaded from the IMF DataMapper API on 20 December 2026. Purchasing power parity values each country's
+output at the same prices, so it gives a bigger weight to countries where things are cheap than a plain dollar
+comparison does. The IMF's history is for today's borders, so "Russia" and "Germany" in 1980 are estimates for those
+territories. The 2026 values are IMF estimates.
+
+The code is in `data/world-economic-map-1980-2026/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.

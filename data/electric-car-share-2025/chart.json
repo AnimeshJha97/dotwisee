@@ -1,0 +1,242 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "Norway",
+   97.0
+  ],
+  [
+   "Denmark",
+   71.0
+  ],
+  [
+   "Nepal",
+   68.0
+  ],
+  [
+   "Iceland",
+   62.0
+  ],
+  [
+   "Sweden",
+   61.0
+  ],
+  [
+   "Netherlands",
+   58.0
+  ],
+  [
+   "Finland",
+   57.0
+  ],
+  [
+   "China",
+   53.0
+  ],
+  [
+   "Belgium",
+   44.0
+  ],
+  [
+   "Vietnam",
+   40.0
+  ],
+  [
+   "Portugal",
+   38.0
+  ],
+  [
+   "Singapore",
+   37.0
+  ],
+  [
+   "Laos",
+   36.0
+  ],
+  [
+   "Luxembourg",
+   35.0
+  ],
+  [
+   "United Kingdom",
+   35.0
+  ],
+  [
+   "Ireland",
+   34.0
+  ],
+  [
+   "Switzerland",
+   34.0
+  ],
+  [
+   "Austria",
+   31.0
+  ],
+  [
+   "Germany",
+   30.0
+  ],
+  [
+   "France",
+   26.0
+  ],
+  [
+   "Thailand",
+   23.0
+  ],
+  [
+   "Turkey",
+   22.0
+  ],
+  [
+   "Israel",
+   21.0
+  ],
+  [
+   "Spain",
+   20.0
+  ],
+  [
+   "Latvia",
+   19.0
+  ],
+  [
+   "Lithuania",
+   18.0
+  ],
+  [
+   "Costa Rica",
+   17.0
+  ],
+  [
+   "Estonia",
+   17.0
+  ],
+  [
+   "Australia",
+   15.0
+  ],
+  [
+   "Cyprus",
+   15.0
+  ]
+ ],
+ "line": {
+  "x": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "series": [
+   {
+    "name": "China",
+    "values": [
+     1.1,
+     1.5,
+     2.4,
+     4.7,
+     5.0,
+     5.7,
+     16.0,
+     29.0,
+     38.0,
+     48.0,
+     53.0
+    ]
+   },
+   {
+    "name": "European Union",
+    "values": [
+     0.8,
+     1.1,
+     1.5,
+     1.9,
+     2.9,
+     10.0,
+     18.0,
+     21.0,
+     22.0,
+     21.0,
+     27.0
+    ]
+   },
+   {
+    "name": "World",
+    "values": [
+     0.7,
+     1.0,
+     1.4,
+     2.4,
+     2.7,
+     4.4,
+     9.3,
+     15.0,
+     18.0,
+     21.0,
+     25.0
+    ]
+   },
+   {
+    "name": "United States",
+    "values": [
+     0.7,
+     1.0,
+     1.3,
+     2.3,
+     2.1,
+     2.3,
+     4.7,
+     7.7,
+     9.7,
+     10.0,
+     10.0
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "top": [
+   "Norway",
+   97.0
+  ],
+  "second": [
+   "Denmark",
+   71.0
+  ],
+  "third": [
+   "Nepal",
+   68.0
+  ],
+  "number30": [
+   "Cyprus",
+   15.0
+  ],
+  "n_countries": 59,
+  "world": 25.0,
+  "world_2020": 4.4,
+  "china": 53.0,
+  "usa": 10.0,
+  "n_over_50": 8,
+  "line_entities": [
+   "China",
+   "European Union (27)",
+   "World",
+   "United States"
+  ],
+  "all_entities": [
+   "Europe",
+   "European Union (27)",
+   "Rest of World",
+   "World"
+  ]
+ }
+}

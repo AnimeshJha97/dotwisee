@@ -1,0 +1,149 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "United Arab Emirates",
+   20.7
+  ],
+  [
+   "Saudi Arabia",
+   18.5
+  ],
+  [
+   "Kazakhstan",
+   14.9
+  ],
+  [
+   "United States",
+   14.5
+  ],
+  [
+   "Australia",
+   14.0
+  ],
+  [
+   "Canada",
+   13.6
+  ],
+  [
+   "Russia",
+   12.3
+  ],
+  [
+   "South Korea",
+   11.2
+  ],
+  [
+   "Taiwan",
+   10.8
+  ],
+  [
+   "Iran",
+   9.3
+  ],
+  [
+   "China",
+   8.8
+  ],
+  [
+   "Malaysia",
+   8.5
+  ],
+  [
+   "Japan",
+   7.8
+  ],
+  [
+   "Poland",
+   7.4
+  ],
+  [
+   "South Africa",
+   7.1
+  ],
+  [
+   "Germany",
+   6.8
+  ],
+  [
+   "Turkey",
+   5.5
+  ],
+  [
+   "Iraq",
+   5.4
+  ],
+  [
+   "Italy",
+   5.0
+  ],
+  [
+   "United Kingdom",
+   4.6
+  ],
+  [
+   "Spain",
+   4.4
+  ],
+  [
+   "France",
+   3.8
+  ],
+  [
+   "Vietnam",
+   3.7
+  ],
+  [
+   "Mexico",
+   3.6
+  ],
+  [
+   "Thailand",
+   3.6
+  ],
+  [
+   "Indonesia",
+   2.9
+  ],
+  [
+   "Brazil",
+   2.3
+  ],
+  [
+   "India",
+   2.2
+  ],
+  [
+   "Egypt",
+   2.1
+  ],
+  [
+   "Pakistan",
+   0.8
+  ]
+ ],
+ "facts": {
+  "world": 4.7,
+  "top": [
+   "United Arab Emirates",
+   20.7
+  ],
+  "second": [
+   "Saudi Arabia",
+   18.5
+  ],
+  "third": [
+   "Kazakhstan",
+   14.9
+  ],
+  "lowest": [
+   "Pakistan",
+   0.8
+  ],
+  "n_over_world": 19,
+  "top_over_lowest": 26,
+  "usa": 14.5,
+  "china": 8.8,
+  "eu": 5.4
+ }
+}

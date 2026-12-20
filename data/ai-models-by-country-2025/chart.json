@@ -1,0 +1,171 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "United States",
+   221
+  ],
+  [
+   "China",
+   194
+  ],
+  [
+   "France",
+   20
+  ],
+  [
+   "South Korea",
+   18
+  ],
+  [
+   "United Arab Emirates",
+   8
+  ],
+  [
+   "United Kingdom",
+   8
+  ],
+  [
+   "Canada",
+   7
+  ],
+  [
+   "Hong Kong",
+   7
+  ],
+  [
+   "Germany",
+   4
+  ],
+  [
+   "Israel",
+   4
+  ],
+  [
+   "Japan",
+   4
+  ],
+  [
+   "Russia",
+   4
+  ],
+  [
+   "Finland",
+   2
+  ],
+  [
+   "Saudi Arabia",
+   2
+  ],
+  [
+   "Singapore",
+   2
+  ],
+  [
+   "Switzerland",
+   2
+  ],
+  [
+   "Australia",
+   1
+  ],
+  [
+   "Bulgaria",
+   1
+  ],
+  [
+   "Poland",
+   1
+  ],
+  [
+   "Ukraine",
+   1
+  ]
+ ],
+ "line": {
+  "x": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "series": [
+   {
+    "name": "United States",
+    "values": [
+     0,
+     2,
+     4,
+     27,
+     74,
+     155,
+     221
+    ]
+   },
+   {
+    "name": "China",
+    "values": [
+     0,
+     0,
+     3,
+     5,
+     53,
+     112,
+     194
+    ]
+   },
+   {
+    "name": "France",
+    "values": [
+     0,
+     0,
+     0,
+     2,
+     7,
+     17,
+     20
+    ]
+   },
+   {
+    "name": "South Korea",
+    "values": [
+     0,
+     0,
+     3,
+     3,
+     11,
+     14,
+     18
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "n_countries": 20,
+  "top": [
+   "United States",
+   221
+  ],
+  "second": [
+   "China",
+   194
+  ],
+  "third": [
+   "France",
+   20
+  ],
+  "total_by_country": 511,
+  "top_share": 43,
+  "top2_share": 81,
+  "world": null,
+  "top_prev": 155,
+  "second_prev": 112,
+  "entities_other": [
+   "All large-scale AI systems",
+   "Multinational"
+  ]
+ }
+}

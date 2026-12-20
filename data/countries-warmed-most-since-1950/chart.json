@@ -1,0 +1,148 @@
+{
+ "year": 2025,
+ "bar": [
+  [
+   "Saudi Arabia",
+   2.8
+  ],
+  [
+   "South Sudan",
+   2.8
+  ],
+  [
+   "Algeria",
+   2.6
+  ],
+  [
+   "Iran",
+   2.5
+  ],
+  [
+   "Ukraine",
+   2.5
+  ],
+  [
+   "Iraq",
+   2.5
+  ],
+  [
+   "Tunisia",
+   2.5
+  ],
+  [
+   "Kazakhstan",
+   2.4
+  ],
+  [
+   "Russia",
+   2.3
+  ],
+  [
+   "Morocco",
+   2.3
+  ],
+  [
+   "Yemen",
+   2.3
+  ],
+  [
+   "Niger",
+   2.3
+  ],
+  [
+   "Afghanistan",
+   2.3
+  ],
+  [
+   "Uzbekistan",
+   2.3
+  ],
+  [
+   "Mali",
+   2.2
+  ],
+  [
+   "North Korea",
+   2.2
+  ],
+  [
+   "Poland",
+   2.1
+  ],
+  [
+   "Jordan",
+   2.1
+  ],
+  [
+   "Guatemala",
+   2.1
+  ],
+  [
+   "Ethiopia",
+   2.1
+  ],
+  [
+   "Czechia",
+   2.1
+  ],
+  [
+   "Uganda",
+   2.0
+  ],
+  [
+   "Romania",
+   2.0
+  ],
+  [
+   "Turkey",
+   2.0
+  ],
+  [
+   "United Arab Emirates",
+   2.0
+  ],
+  [
+   "Syria",
+   2.0
+  ],
+  [
+   "Chad",
+   2.0
+  ],
+  [
+   "Sudan",
+   2.0
+  ],
+  [
+   "Spain",
+   2.0
+  ],
+  [
+   "Germany",
+   2.0
+  ]
+ ],
+ "facts": {
+  "world": 1.1,
+  "n_countries": 93,
+  "top": [
+   "Saudi Arabia",
+   2.8
+  ],
+  "second": [
+   "South Sudan",
+   2.8
+  ],
+  "third": [
+   "Algeria",
+   2.6
+  ],
+  "least": [
+   "Australia",
+   0.5
+  ],
+  "n_over_world": 84,
+  "n_over_1_5": 58,
+  "n_europe_top30": null
+ }
+}

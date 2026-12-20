@@ -1,6 +1,6 @@
 # Editing posts in Decap CMS
 
-The editor is at **https://dotwisee.arkionlabs.in/admin**. It reads and writes the same files as everything else:
+The editor is at **https://dotwisee.com/admin**. It reads and writes the same files as everything else:
 `content/posts/<slug>.md`, in the format of [POSTING.md](POSTING.md).
 
 - **Publish** commits the post straight to `main`. Vercel rebuilds and the post is live in about a minute,
@@ -15,8 +15,8 @@ The editor is at **https://dotwisee.arkionlabs.in/admin**. It reads and writes t
 
 1. **Create a GitHub OAuth App**: GitHub → Settings → Developer settings → OAuth Apps → New OAuth App.
    - Application name: `Dotwisee CMS`
-   - Homepage URL: `https://dotwisee.arkionlabs.in`
-   - Authorization callback URL: `https://dotwisee.arkionlabs.in/api/callback`
+   - Homepage URL: `https://dotwisee.com`
+   - Authorization callback URL: `https://dotwisee.com/api/callback`
    - Click **Register**, then **Generate a new client secret**.
 2. **Add two environment variables in Vercel** (Project → Settings → Environment Variables, Production):
    - `GITHUB_OAUTH_CLIENT_ID` = the app's Client ID

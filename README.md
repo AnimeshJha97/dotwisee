@@ -1,11 +1,11 @@
 # Dotwisee
 
 Daily data stories in charts: how countries compare, with India always in the picture.
-Next.js site, deployed on Vercel at dotwisee.vercel.app.
+Next.js site, deployed on Vercel at dotwisee.com.
 
 ## Adding a post
 
-**Easiest:** open [/admin](https://dotwisee.arkionlabs.in/admin) (Decap CMS), write, and press Publish. It commits to
+**Easiest:** open [/admin](https://dotwisee.com/admin) (Decap CMS), write, and press Publish. It commits to
 `main` and the site rebuilds in about a minute. Setup and details: [docs/CMS.md](docs/CMS.md).
 
 **By hand or from the daily task:** Create `content/posts/<slug>.md` and commit it to `main`. The full format, including charts, is in
@@ -39,7 +39,7 @@ Run `npm run check` before committing. Add `draft: true` to keep a post hidden u
 
 | Variable | What it does |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Full site address once you have a custom domain (default `https://dotwisee.vercel.app`) |
+| `NEXT_PUBLIC_SITE_URL` | Full site address (default `https://dotwisee.com`) |
 | `NEXT_PUBLIC_AUTHOR_NAME` | Byline on posts and in article markup (default "Dotwisee Editors") |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Shown on Contact, Privacy, Corrections |
 | `NEXT_PUBLIC_ADSENSE_CLIENT` | `ca-pub-...` from AdSense. Turns on the AdSense script and `/ads.txt` |

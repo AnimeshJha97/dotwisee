@@ -75,9 +75,9 @@ indexes are created automatically.
 ### 2. Resend (free email sending)
 
 1. Sign up at resend.com.
-2. **Domains → Add domain** → `arkionlabs.in` (or a subdomain such as `mail.arkionlabs.in`).
+2. **Domains → Add domain** → `dotwisee.com` (or a subdomain such as `mail.dotwisee.com`).
    Add the DNS records it shows (SPF, DKIM, and the suggested DMARC record) at the place
-   that manages arkionlabs.in DNS, then click Verify.
+   that manages dotwisee.com DNS, then click Verify.
 3. **API Keys → Create** with "Sending access", copy it.
 
 ### 3. Vercel environment variables
@@ -90,9 +90,9 @@ Project → Settings → Environment Variables (Production and Preview):
 | `ADMIN_PASSWORD` | a long password for /stats |
 | `CRON_SECRET` | a long random string (32+ characters). Vercel sends it with the daily cron call; also used to salt visitor codes and sign the stats login |
 | `RESEND_API_KEY` | from step 2 |
-| `EMAIL_FROM` | `Dotwisee <charts@arkionlabs.in>` (any address on the verified domain) |
+| `EMAIL_FROM` | `Dotwisee <charts@dotwisee.com>` (any address on the verified domain) |
 
-Also make sure `NEXT_PUBLIC_SITE_URL` is the live address (e.g. `https://dotwisee.arkionlabs.in`):
+Also make sure `NEXT_PUBLIC_SITE_URL` is the live address (e.g. `https://dotwisee.com`):
 links in emails use it.
 
 Then **redeploy** (Deployments → ⋯ → Redeploy). The subscribe boxes and heart buttons

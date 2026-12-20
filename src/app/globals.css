@@ -361,3 +361,7 @@ body {
 .dw-feature .dw-chart { margin: 1.25rem 0 0; padding: 0; border: 0; box-shadow: none; background: none; }
 .dw-feature .dw-chart .dw-title { font-size: 1.05rem; font-family: var(--font-inter); font-weight: 600; }
 .dw-lead-chart .dw-chart { margin: 1.75rem 0 0; }
+
+/* ---------- owner stats page (/stats) ---------- */
+.dw-stats-hit.is-active { fill: rgb(0 0 0 / 0.04); }
+.dw-stats li[data-tip].is-active { background: var(--dw-surface-2); border-radius: 4px; }

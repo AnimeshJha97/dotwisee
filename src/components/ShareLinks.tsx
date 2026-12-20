@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackEvent } from "@/lib/track-client";
 
 export function ShareLinks({ url, title }: { url: string; title: string }) {
   const [copied, setCopied] = useState(false);
@@ -18,7 +19,7 @@ export function ShareLinks({ url, title }: { url: string; title: string }) {
     <div className="flex flex-wrap items-center gap-2">
       <span className="mr-1 text-sm font-medium">Share</span>
       {links.map((l) => (
-        <a key={l.name} href={l.href} target="_blank" rel="noopener noreferrer" className={btn}>
+        <a key={l.name} href={l.href} target="_blank" rel="noopener noreferrer" className={btn} data-track="share" onClick={() => trackEvent("share", l.name)}>
           {l.name}
         </a>
       ))}
@@ -28,6 +29,7 @@ export function ShareLinks({ url, title }: { url: string; title: string }) {
         onClick={async () => {
           try {
             await navigator.clipboard.writeText(url);
+            trackEvent("copy_link");
             setCopied(true);
             setTimeout(() => setCopied(false), 2000);
           } catch {

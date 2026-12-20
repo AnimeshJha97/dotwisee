@@ -3,7 +3,7 @@
 // and Google can read the numbers. A small client script adds hover tooltips.
 // See docs/POSTING.md for the format.
 import { load as loadYaml } from "js-yaml";
-import { flagUrl } from "./countries.ts";
+import { flagUrl, shortName } from "./countries.ts";
 
 export type ChartType = "bar" | "column" | "line" | "dot";
 
@@ -243,12 +243,28 @@ function renderBar(spec: ChartSpec): string {
       const left = ((Math.min(d.value, 0) - lo) / span) * 100;
       const width = (Math.abs(d.value) / span) * 100;
       const tip = `${d.label}: ${formatValue(spec, d.value)}`;
-      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label">${flag(d.label)}${esc(d.label)}</span><span class="dw-track">${
+      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label" title="${esc(d.label)}">${flag(d.label)}${esc(d.label)}</span><span class="dw-track">${
         lo < 0 ? `<span class="dw-zero" style="left:${pct(zero)}"></span>` : ""
       }<span class="dw-fill${d.value < 0 ? " is-neg" : ""}" style="left:${pct(left)};width:${pct(width)}"></span></span><span class="dw-val">${esc(formatValue(spec, d.value))}</span></div>`;
     })
     .join("");
-  return `<div class="dw-plot dw-bars" role="img" aria-label="${ariaLabel(spec)}">${rows}</div>`;
+  return `<div class="dw-plot dw-bars" role="img" aria-label="${ariaLabel(spec)}" style="${labelWidth(spec)}">${rows}</div>`;
+}
+
+/**
+ * Width of the label column in bar and dot charts, sized to the longest name so country names
+ * show in full ("United Kingdom", not "United..."). Very long names wrap onto a second line.
+ */
+function labelWidth(spec: ChartSpec): string {
+  const longest = Math.max(4, ...spec.data.map((d) => d.label.length));
+  const hasFlag = spec.data.some((d) => flagUrl(d.label));
+  return `--dw-lw:calc(${Math.min(longest, 18)}ch + ${hasFlag ? "1.75rem" : "0.25rem"})`;
+}
+
+/** Room on the left for the y-axis numbers, so "15,000 kWh" isn't cut off. */
+function axisWidth(spec: ChartSpec, ticks: number[]): string {
+  const longest = Math.max(3, ...ticks.map((t) => formatValue(spec, t).length));
+  return `--dw-ax:calc(${longest}ch * 0.62 + 0.6rem)`;
 }
 
 function renderDot(spec: ChartSpec): string {
@@ -261,13 +277,13 @@ function renderDot(spec: ChartSpec): string {
     .map((d) => {
       const hl = spec.highlight.includes(d.label);
       const tip = `${d.label}: ${formatValue(spec, d.value)}`;
-      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label">${flag(d.label)}${esc(d.label)}</span><span class="dw-track dw-dottrack">${grid}<span class="dw-stem" style="width:${pct(pos(d.value))}"></span><span class="dw-dot" style="left:${pct(pos(d.value))}"></span></span><span class="dw-val">${esc(formatValue(spec, d.value))}</span></div>`;
+      return `<div class="dw-row${hl ? " is-hl" : ""}" data-tip="${esc(tip)}"><span class="dw-label" title="${esc(d.label)}">${flag(d.label)}${esc(d.label)}</span><span class="dw-track dw-dottrack">${grid}<span class="dw-stem" style="width:${pct(pos(d.value))}"></span><span class="dw-dot" style="left:${pct(pos(d.value))}"></span></span><span class="dw-val">${esc(formatValue(spec, d.value))}</span></div>`;
     })
     .join("");
   const axis = `<div class="dw-row dw-axisrow" aria-hidden="true"><span class="dw-label"></span><span class="dw-track">${ticks
     .map((t) => `<span class="dw-tick" style="left:${pct(pos(t))}">${esc(formatValue(spec, t))}</span>`)
     .join("")}</span><span class="dw-val"></span></div>`;
-  return `<div class="dw-plot dw-bars dw-dots" role="img" aria-label="${ariaLabel(spec)}">${rows}${axis}</div>`;
+  return `<div class="dw-plot dw-bars dw-dots" role="img" aria-label="${ariaLabel(spec)}" style="${labelWidth(spec)}">${rows}${axis}</div>`;
 }
 
 function renderColumn(spec: ChartSpec): string {
@@ -292,8 +308,8 @@ function renderColumn(spec: ChartSpec): string {
       }</span></div>`;
     })
     .join("");
-  const labels = spec.data.map((d) => `<span class="dw-clabel">${esc(d.label)}</span>`).join("");
-  return `<div class="dw-plot dw-columns" role="img" aria-label="${ariaLabel(spec)}" style="--n:${spec.data.length}"><div class="dw-area">${grid}<div class="dw-cols">${cols}</div></div><div class="dw-clabels" aria-hidden="true">${labels}</div></div>`;
+  const labels = spec.data.map((d) => `<span class="dw-clabel" title="${esc(d.label)}">${esc(shortName(d.label))}</span>`).join("");
+  return `<div class="dw-plot dw-columns" role="img" aria-label="${ariaLabel(spec)}" style="--n:${spec.data.length};${axisWidth(spec, ticks)}"><div class="dw-area">${grid}<div class="dw-cols">${cols}</div></div><div class="dw-clabels" aria-hidden="true">${labels}</div></div>`;
 }
 
 const CAT = 8;
@@ -363,7 +379,7 @@ function renderLine(spec: ChartSpec): string {
       ? ends
           .map(
             (e) =>
-              `<span class="dw-endlabel ${cls(e.si, e.s)}" style="top:${pct(e.top)}">${esc(e.s.name)}</span>`,
+              `<span class="dw-endlabel ${cls(e.si, e.s)}" style="top:${pct(e.top)}" title="${esc(e.s.name)}">${esc(shortName(e.s.name))}</span>`,
           )
           .join("")
       : "";
@@ -400,7 +416,7 @@ function renderLine(spec: ChartSpec): string {
           .join("")}</div>`
       : "";
 
-  return `${legend}<div class="dw-plot dw-linechart${endLabels ? " has-ends" : ""}" role="img" aria-label="${ariaLabel(spec)}"><div class="dw-area">${grid}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${paths}</svg>${endDots}${endLabels}${hits}</div><div class="dw-xaxis" aria-hidden="true">${xl}</div></div>`;
+  return `${legend}<div class="dw-plot dw-linechart${endLabels ? " has-ends" : ""}" role="img" aria-label="${ariaLabel(spec)}" style="${axisWidth(spec, ticks)}"><div class="dw-area">${grid}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${paths}</svg>${endDots}${endLabels}${hits}</div><div class="dw-xaxis" aria-hidden="true">${xl}</div></div>`;
 }
 
 export function renderChart(spec: ChartSpec): string {

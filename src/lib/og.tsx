@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { formatValue, type ChartSpec } from "./chart";
-import { countryCode } from "./countries";
+import { countryCode, shortName } from "./countries";
 
 export const OG_SIZE = { width: 1200, height: 675 };
 
@@ -132,7 +132,7 @@ function ChartRows({ chart }: { chart: ChartSpec }) {
                   whiteSpace: "nowrap",
                 }}
               >
-                {r.label.length > 15 ? r.label.replace("United States", "USA").replace("United Kingdom", "UK").replace("United Arab Emirates", "UAE") : r.label}
+                {r.label.length > 12 ? shortName(r.label) : r.label}
               </div>
               <div style={{ display: "flex", flex: 1, height: 22, marginRight: 12 }}>
                 <div

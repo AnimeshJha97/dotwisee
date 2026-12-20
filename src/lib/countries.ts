@@ -305,3 +305,29 @@ export function flagUrl(label: string): string | undefined {
   const c = countryCode(label);
   return c ? `/flags/${c}.svg` : undefined;
 }
+
+// Common short forms for long country names, used where space is tight (column and line labels).
+const SHORT: Record<string, string> = {
+  "united states": "US",
+  "united states of america": "US",
+  "united kingdom": "UK",
+  "united arab emirates": "UAE",
+  "democratic republic of the congo": "DR Congo",
+  "democratic republic of congo": "DR Congo",
+  "central african republic": "CAR",
+  "bosnia and herzegovina": "Bosnia",
+  "trinidad and tobago": "Trinidad",
+  "papua new guinea": "PNG",
+  "dominican republic": "Dominican Rep.",
+  "czech republic": "Czechia",
+  "south korea": "S. Korea",
+  "north korea": "N. Korea",
+  "saudi arabia": "Saudi Arabia",
+  "new zealand": "NZ",
+  "south africa": "S. Africa",
+};
+
+/** A short label for tight spaces: "United States" -> "US". Other labels come back unchanged. */
+export function shortName(label: string): string {
+  return SHORT[label.trim().toLowerCase()] ?? label;
+}

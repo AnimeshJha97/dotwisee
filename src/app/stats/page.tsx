@@ -95,7 +95,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/stats">) {
       <div className="card mx-auto max-w-xl p-8">
         <h1 className="font-serif text-2xl font-bold">Stats</h1>
         <p className="mt-3 text-zinc-600">
-          {dbConfigured() ? "Couldn't reach MongoDB. Check MONGODB_URI and the Atlas network access list." : "Set MONGODB_URI in Vercel to start recording visits (see docs/STATS.md)."}
+          {dbConfigured() ? "Couldn't reach MongoDB. Check DB_URL / DB_PASSWORD (or MONGODB_URI) and that Atlas Network Access allows 0.0.0.0/0." : "Set DB_URL and DB_PASSWORD (or MONGODB_URI) in Vercel to start recording visits (see docs/STATS.md)."}
         </p>
       </div>
     );

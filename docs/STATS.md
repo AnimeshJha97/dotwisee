@@ -55,6 +55,12 @@ signing in to /stats turns off counting of your own visits on that browser.
 
 ### 1. MongoDB Atlas (free)
 
+The code accepts either `MONGODB_URI` (a full connection string) or `DB_URL` +
+`DB_PASSWORD`: `DB_URL` is the Atlas string with `<db_password>` left in it (or with no
+password), and the code fills in `DB_PASSWORD`, escaping special characters.
+Whichever way you create it, **Network Access in Atlas must allow `0.0.0.0/0`**,
+because Vercel functions have no fixed IP addresses.
+
 1. Vercel → your dotwisee project → **Storage** → **Create Database** → **MongoDB Atlas**
    (Marketplace) → create a free cluster (M0). Connect it to the dotwisee project for
    Production and Preview. This adds `MONGODB_URI` to the project automatically and
@@ -80,7 +86,7 @@ Project → Settings → Environment Variables (Production and Preview):
 
 | Name | Value |
 | --- | --- |
-| `MONGODB_URI` | added by step 1 |
+| `MONGODB_URI`, or `DB_URL` + `DB_PASSWORD` | from step 1 |
 | `ADMIN_PASSWORD` | a long password for /stats |
 | `CRON_SECRET` | a long random string (32+ characters). Vercel sends it with the daily cron call; also used to salt visitor codes and sign the stats login |
 | `RESEND_API_KEY` | from step 2 |

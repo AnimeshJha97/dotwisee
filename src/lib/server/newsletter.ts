@@ -26,7 +26,7 @@ async function isLive(slug: string): Promise<boolean> {
  */
 export async function sendNewPosts(opts: { dryRun?: boolean } = {}) {
   const db = await getDb();
-  if (!db) return { status: "skipped", reason: "MONGODB_URI is not set" } as const;
+  if (!db) return { status: "skipped", reason: "the database is not set up (DB_URL / MONGODB_URI)" } as const;
   if (!emailConfigured()) return { status: "skipped", reason: "RESEND_API_KEY / EMAIL_FROM are not set" } as const;
 
   const sentPosts = db.collection<SentPost>("sentPosts");

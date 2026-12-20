@@ -6,12 +6,26 @@ import { MongoClient, type Db } from "mongodb";
 
 const g = globalThis as unknown as { _dwMongo?: Promise<MongoClient>; _dwIndexes?: Promise<void> };
 
+/**
+ * The connection string: MONGODB_URI, or DB_URL with DB_PASSWORD filled in where Atlas
+ * leaves "<db_password>" (or after "user@" when the string has no password).
+ */
+export function mongoUri(): string {
+  const uri = (process.env.MONGODB_URI || process.env.DB_URL || "").trim();
+  const pw = process.env.DB_PASSWORD;
+  if (!uri || !pw) return uri;
+  const enc = encodeURIComponent(pw);
+  if (/<(db_)?password>/i.test(uri)) return uri.replace(/<(db_)?password>/gi, enc);
+  // mongodb+srv://user@host → mongodb+srv://user:password@host
+  return uri.replace(/^(mongodb(?:\+srv)?:\/\/)([^:@/]+)@/, (_m, scheme, user) => `${scheme}${user}:${enc}@`);
+}
+
 export function dbConfigured(): boolean {
-  return Boolean(process.env.MONGODB_URI);
+  return Boolean(mongoUri());
 }
 
 export async function getDb(): Promise<Db | null> {
-  const uri = process.env.MONGODB_URI;
+  const uri = mongoUri();
   if (!uri) return null;
   if (!g._dwMongo) {
     const client = new MongoClient(uri, { maxPoolSize: 5, serverSelectionTimeoutMS: 5000, appName: "dotwisee" });

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdSlot } from "@/components/AdSlot";
 import { JsonLd } from "@/components/JsonLd";
+import { LikeButton } from "@/components/LikeButton";
+import { Subscribe } from "@/components/Subscribe";
 import { PostCard, SampleBadge } from "@/components/PostCard";
 import { Sidebar } from "@/components/Sidebar";
 import { TopicChip } from "@/components/TopicChip";
@@ -110,6 +112,7 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
                 )}
                 <span aria-hidden="true">·</span>
                 <span>{post.readingMinutes} min read</span>
+                <span className="ml-auto"><LikeButton slug={post.slug} /></span>
               </p>
             </header>
 
@@ -156,7 +159,10 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
               )}
 
               <div className="dw-share mt-8 flex flex-col gap-4 border-t border-[var(--line)] pt-6">
-                <ShareLinks url={url} title={post.title} />
+                <div className="flex flex-wrap items-center gap-3">
+                  <LikeButton slug={post.slug} size="lg" />
+                  <ShareLinks url={url} title={post.title} />
+                </div>
                 <a
                   href={`https://www.google.com/preferences/favorites?q=${hostOf(site.url)}`}
                   target="_blank"
@@ -174,6 +180,10 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
                 )}
               </div>
             </div>
+          </div>
+
+          <div className="mt-8 empty:hidden">
+            <Subscribe variant="inline" />
           </div>
 
           {/* The only ad on the page outside the sidebar: after the article, never inside it. */}

@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Server routes that read post files at request time (stats, likes, new-post emails).
+  outputFileTracingIncludes: {
+    "/api/**": ["./content/posts/**/*.md"],
+    "/stats": ["./content/posts/**/*.md"],
+  },
   // Decap CMS editor: /admin serves public/admin/index.html.
   async rewrites() {
     return [{ source: "/admin", destination: "/admin/index.html" }];

@@ -40,7 +40,7 @@ export function ChartTooltip() {
       tip.style.opacity = "0";
     };
     const onMove = (e: PointerEvent) => {
-      const el = (e.target as Element | null)?.closest?.(".dw-chart [data-tip]");
+      const el = (e.target as Element | null)?.closest?.(".dw-chart [data-tip], .dw-stats [data-tip]");
       if (el) show(el, e.clientX, e.clientY);
       else if (current) hide();
     };

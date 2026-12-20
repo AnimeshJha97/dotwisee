@@ -3,6 +3,7 @@ import type { PostMeta } from "@/lib/posts";
 import { site, topics } from "@/lib/site";
 import { AdSlot } from "./AdSlot";
 import { PostLine } from "./PostCard";
+import { Subscribe } from "./Subscribe";
 
 /** Right-hand column on desktop. The ad lives here, never inside the article. */
 export function Sidebar({ latest, showAbout = false }: { latest: PostMeta[]; showAbout?: boolean }) {
@@ -21,6 +22,7 @@ export function Sidebar({ latest, showAbout = false }: { latest: PostMeta[]; sho
             </Link>
           </div>
         )}
+        <Subscribe variant="card" />
         {latest.length > 0 && (
           <div>
             <h2 className="text-xs font-semibold uppercase tracking-wider text-zinc-500">Latest charts</h2>

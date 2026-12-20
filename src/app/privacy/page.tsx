@@ -10,10 +10,11 @@ export const metadata = {
 
 export default function Privacy() {
   return (
-    <Prose title="Privacy policy" intro="Last updated 19 December 2026.">
+    <Prose title="Privacy policy" intro="Last updated 20 December 2026.">
       <p>
         {site.name} ({site.url.replace(/^https?:\/\//, "")}) is a free website. You can read everything without an
-        account, and we don&apos;t ask for your name or email to use it.
+        account, and we don&apos;t ask for your name or email to use it. Giving us your email is optional and only
+        needed for the email list.
       </p>
       <h2>What we collect</h2>
       <ul>
@@ -21,6 +22,19 @@ export default function Privacy() {
           <strong>Visit statistics.</strong> We use Vercel Web Analytics to count page views. It does not use cookies
           and does not identify individual visitors; it reports totals such as pages viewed, referring sites, country
           and device type.
+        </li>
+        <li>
+          <strong>Reading statistics.</strong> We record which pages are opened, how long a page is actively read, how
+          far down it is scrolled, the referring site, country (from the IP address, which we don&apos;t store), device
+          type, and clicks on our like and share buttons. To count unique visitors we use a code made from the IP
+          address and browser that changes every day and can&apos;t be turned back into either. We set no cookies and
+          store nothing on your device for this, and we don&apos;t use it to identify you or follow you to other sites.
+        </li>
+        <li>
+          <strong>Email list.</strong> If you subscribe, we keep your email address, when you subscribed and the page you
+          subscribed from, and use it only to email you new charts (at most once a day). We send through Resend, our
+          email provider. Every email has a one-click unsubscribe link. To have your address deleted completely, write
+          to us.
         </li>
         <li>
           <strong>Server logs.</strong> Our host, Vercel, keeps standard technical logs (such as IP address and browser

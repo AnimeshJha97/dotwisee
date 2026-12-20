@@ -5,6 +5,8 @@ import { Analytics } from "@vercel/analytics/react";
 import { Geist_Mono, Inter, Source_Serif_4 } from "next/font/google";
 import { ChartTooltip } from "@/components/ChartTooltip";
 import { Logo } from "@/components/Logo";
+import { Subscribe } from "@/components/Subscribe";
+import { Tracker } from "@/components/Tracker";
 import { site, topics } from "@/lib/site";
 import "./globals.css";
 
@@ -79,6 +81,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <p className="mt-3 max-w-sm text-zinc-600">
                 {site.tagline} Daily charts on how countries compare. Every number links to its source.
               </p>
+              <div className="mt-6 max-w-md empty:hidden">
+                <Subscribe variant="footer" />
+              </div>
             </div>
             <ul className="space-y-2 text-zinc-600">
               {topics.map((t) => (
@@ -103,6 +108,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </p>
         </footer>
         <ChartTooltip />
+        <Tracker />
         {site.adsenseClient && (
           <Script
             id="adsense"

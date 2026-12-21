@@ -125,6 +125,16 @@ collections:
         hint: >
           Optional 1200×675 share image. Leave empty: one is drawn from the first chart (title, top 8 countries with
           flags, data year), which is what Google and social feeds show.
+      - label: Illustrations
+        name: art
+        widget: select
+        multiple: true
+        max: 2
+        required: false
+        options: [none, alarm-clock, baby, ballot, bank, banknotes, battery, beer, books, brain, briefcase, bulb, burger, bus, car, cart, chart-down, chart-up, cigarette, city, coin, credit-card, dove, factory, family, fire, football, globe, globe-americas, globe-asia, graduation, heart, helmet, hospital, hourglass, house, laptop, lightning, luggage, map, microbe, money-bag, nuclear, office, oil, package, parliament, people, pill, plane, plug, receipt, robot, rock, rocket, satellite, scales, school, shield, ship, siren, smile, smog, sun, syringe, tent, thermometer, trophy, wind, wine, woman-worker, worker]
+        hint: >
+          Up to two pictures for the preview images, e.g. car for a car story. Leave empty and one is picked from
+          the title. Pick "none" for no picture.
       - label: Draft (hidden from the site)
         name: draft
         widget: boolean

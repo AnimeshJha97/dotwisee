@@ -9,7 +9,8 @@ import { TopicChip } from "./TopicChip";
  * in the article and is what Google and social sites pick up.
  */
 export function previewImage(post: PostMeta): string | undefined {
-  if (post.chart) return `/posts/${post.slug}/thumb`;
+  // ?v= changes when the thumb design changes, so browsers drop their cached copy.
+  if (post.chart) return `/posts/${post.slug}/thumb?v=3`;
   return post.image;
 }
 

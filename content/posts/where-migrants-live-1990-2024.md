@@ -1,0 +1,116 @@
+---
+title: "Ranked: Where the World's Migrants Live, 1990 to 2024"
+date: "2026-12-21"
+summary: "The world had 304.0 million international migrants in 2024, twice as many as in 1990. The United States hosts the most, 52.4 million."
+tags: ["people", "countries"]
+region: "global"
+kind: "history"
+dataYear: 2024
+sources: ["https://ourworldindata.org/grapher/migrant-stock-total", "https://ourworldindata.org/grapher/migrant-stock-share", "https://www.un.org/development/desa/pd/content/international-migrant-stock"]
+---
+About 304.0 million people lived outside their country of birth in 2024, 3.7% of everyone
+on Earth and roughly double the 153.9 million of 1990. The United States hosts the most, 52.4 million,
+followed by Germany (16.8 million) and Saudi Arabia (13.7 million).
+
+```chart
+type: bar
+title: "Countries with the most international migrants, 2024"
+subtitle: "People living in the country who were born in another country, millions"
+suffix: " million"
+decimals: 1
+highlight: []
+source: "UN DESA via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/migrant-stock-total"
+data:
+  - ["United States", 52.4]
+  - ["Germany", 16.8]
+  - ["Saudi Arabia", 13.7]
+  - ["United Kingdom", 11.8]
+  - ["France", 9.2]
+  - ["Spain", 8.9]
+  - ["Canada", 8.8]
+  - ["United Arab Emirates", 8.2]
+  - ["Australia", 8.1]
+  - ["Russia", 7.6]
+  - ["Turkey", 7.1]
+  - ["Italy", 6.6]
+  - ["Jordan", 5.3]
+  - ["Ukraine", 5.1]
+  - ["India", 4.8]
+  - ["Pakistan", 4.2]
+  - ["Iran", 3.8]
+  - ["Malaysia", 3.8]
+  - ["Japan", 3.4]
+  - ["Kuwait", 3.3]
+  - ["Thailand", 3.2]
+  - ["Colombia", 3.1]
+  - ["Hong Kong", 3.1]
+  - ["Netherlands", 3.0]
+  - ["Bangladesh", 2.9]
+```
+
+```chart
+type: line
+title: "International migrants worldwide, 1990–2024"
+subtitle: "People living outside their country of birth, millions"
+suffix: " million"
+decimals: 1
+source: "UN DESA via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/migrant-stock-total"
+x: [1990, 1995, 2000, 2005, 2010, 2015, 2020, 2024]
+series:
+  - name: "World"
+    values: [153.9, 163.2, 174.6, 192.8, 221.0, 250.0, 275.3, 304.0]
+```
+
+```chart
+type: bar
+title: "Migrants as a share of the population, 2024"
+subtitle: "Share of residents born in another country, for the 25 countries above"
+suffix: "%"
+decimals: 1
+highlight: []
+source: "UN DESA via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/migrant-stock-share"
+data:
+  - ["United Arab Emirates", 74.0]
+  - ["Kuwait", 67.3]
+  - ["Jordan", 45.7]
+  - ["Hong Kong", 41.3]
+  - ["Saudi Arabia", 40.3]
+  - ["Australia", 30.4]
+  - ["Canada", 22.2]
+  - ["Germany", 19.8]
+  - ["Spain", 18.5]
+  - ["United Kingdom", 17.1]
+  - ["Netherlands", 16.2]
+  - ["United States", 15.2]
+  - ["France", 13.8]
+  - ["Ukraine", 13.4]
+  - ["Italy", 11.0]
+  - ["Malaysia", 10.7]
+  - ["Turkey", 8.1]
+  - ["Colombia", 5.8]
+  - ["Russia", 5.3]
+  - ["Thailand", 4.4]
+  - ["Iran", 4.2]
+  - ["Japan", 2.8]
+  - ["Pakistan", 1.7]
+  - ["Bangladesh", 1.7]
+  - ["India", 0.3]
+```
+
+- The number of international migrants grew 1.98 times between 1990 and 2024, while their share of the world population rose from 2.9% to 3.7%.
+- The United States alone is home to 17.2% of the world's migrants, and the top 10 countries together host 47.8%.
+- The United States gained the most migrants since 1990 (29.1 million more), followed by Germany (9.8 million) and Saudi Arabia (9.2 million).
+- Relative to population, the Gulf stands out: 76.7% of people in Qatar and 74.0% in the United Arab Emirates were born abroad.
+
+## How we made this
+
+We used the UN Department of Economic and Social Affairs' International Migrant Stock 2024 estimates, as published by
+Our World in Data (downloaded 21 December 2026). An international migrant here is anyone living in a country other than the
+one they were born in, including refugees. The UN publishes
+estimates for 1990, 1995 and every five years to 2020, then 2024, the latest year available. The first and third charts
+show the 25 countries with the most migrants in 2024; the share is the UN's figure for migrants as a percentage of each
+country's population. We rounded in code. Our World in Data publishes this data under the CC BY 4.0 licence; we credit
+both OWID and the UN. The code is in `data/where-migrants-live-1990-2024/`.

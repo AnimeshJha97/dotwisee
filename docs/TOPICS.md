@@ -65,14 +65,14 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 41. The countries hosting the most refugees (2025) (current, 2025). Source: UNHCR via OWID. **Check:** confirm OWID's host-country series runs to 2025. → countries-hosting-most-refugees-2025
 - [ ] 42. The most crowded countries: people per km2 (2025) (current, 2025). Source: UN WPP via OWID. **Check:** confirm the latest year is an estimate, not a projection. (skipped 2026-12-20: UN WPP 2024 values for 2025 are projections, not estimates)
 - [x] 44. How far child deaths have fallen, 1950 to 2024 (history, 1950-2024). Source: UN IGME via OWID. → child-mortality-1950-2024
-- [ ] 45. Every Ebola outbreak since 1976 (history, 1976-2026). Source: WHO. **Check:** find an open, machine-readable WHO outbreak table.
+- [ ] 45. Every Ebola outbreak since 1976 (history, 1976-2026). Source: WHO. **Check:** find an open, machine-readable WHO outbreak table. (skipped 2026-12-21: no machine-readable WHO outbreak table on OWID or another allowed host)
 - [x] 46. Obesity among adults, by country (history, 1990-2024). Source: NCD-RisC / WHO via OWID. → adult-obesity-1990-2024
 - [x] 47. How smoking has fallen around the world (history, 2000-2024). Source: WHO via OWID. → smoking-rates-2000-2024
 - [x] 48. Alcohol drunk per person, by country (history, 2000-2022). Source: WHO via OWID. → alcohol-consumption-2000-2020
 - [x] 49. Healthcare spending per person, by country (history, 2000-2022). Source: WHO GHED via OWID. → healthcare-spending-per-person-2000-2023
 - [x] 50. Childhood vaccination rates, by country (2025) (current, 2025). Source: WHO / UNICEF via OWID. **Check:** confirm the 2025 round is on OWID. → childhood-vaccination-rates-2025
 - [x] 51. Women in the workforce, by country (2025) (current, 2025). Source: ILO via OWID. → women-in-the-workforce-2025
-- [ ] 52. Youth unemployment, by country (2025) (current, 2025). Source: ILO modelled estimates. **Check:** find an allowed host for ILOSTAT data.
+- [ ] 52. Youth unemployment, by country (2025) (current, 2025). Source: ILO modelled estimates. **Check:** find an allowed host for ILOSTAT data. (skipped 2026-12-21: ilostat.ilo.org, sdmx.ilo.org and rplumber.ilo.org are blocked from cloud sessions, and OWID has no youth unemployment chart)
 - [x] 53. The most productive workers: output per hour worked (history, 1950-2023). Source: Penn World Table via OWID. → labor-productivity-per-hour-1950-2023
 - [x] 54. Hours worked per year, 1950 to 2023 (history, 1950-2023). Source: Penn World Table via OWID. → hours-worked-per-year-1950-2023
 - [x] 55. Where students score best in maths and reading (PISA) (history, 2000-2022). Source: OECD PISA via OWID. → pisa-scores-2003-2025
@@ -83,8 +83,8 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 63. Electoral democracy score, by country (2025) (current, 2025). Source: V-Dem via OWID. → electoral-democracy-score-2025
 - [x] 65. Homicide rates, by country (history, 1990-2024). Source: UNODC via OWID. → homicide-rates-2000-2024
 - [x] 66. Income inequality (Gini), by country (history, 1980-2025). Source: World Bank PIP via OWID. → income-inequality-gini-by-country
-- [ ] 67. International tourist arrivals, 1995 to 2024 (history, 1995-2024). Source: UN Tourism via OWID.
-- [ ] 68. Where the world's migrants live (history, 1990-2024). Source: UN DESA. **Check:** confirm OWID series name and year.
+- [ ] 67. International tourist arrivals, 1995 to 2024 (history, 1995-2024). Source: UN Tourism via OWID. (skipped 2026-12-21: OWID's 2024 data covers only 67 countries and misses France, China, Turkey and Thailand, so a ranking would mislead)
+- [x] 68. Where the world's migrants live (history, 1990-2024). Source: UN DESA. **Check:** confirm OWID series name and year. → where-migrants-live-1990-2024
 - [x] 70. World Cup 2026 in numbers: goals per match vs every past tournament (history, 1930-2026). Source: openfootball (CC0) on GitHub. → world-cup-goals-per-match-1930-2026
 - [x] 71. Most World Cup goals by country, all time (history, 1930-2026). Source: openfootball (CC0) on GitHub. → most-world-cup-goals-by-country
 - [ ] 72. Gold price: 50 years of highs (history, 1975-2026). Source: to find. **Check:** need an open gold price series (top search of 2026).

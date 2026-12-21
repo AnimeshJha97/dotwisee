@@ -15,6 +15,7 @@ const warnings = [];
 const slugRe = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const dateRe = /^\d{4}-\d{2}-\d{2}$/;
 const titles = new Map();
+const artNames = new Set(["none", ...fs.readdirSync(path.join(process.cwd(), "src", "art")).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4))]);
 
 for (const f of files) {
   const slug = f.replace(/\.md$/, "");
@@ -34,6 +35,12 @@ for (const f of files) {
   if (data.updated !== undefined && data.updated !== "" && data.updated !== null && !dateRe.test(d(data.updated))) problems.push(`${where}: updated must be "YYYY-MM-DD"`);
   if (!data.summary) problems.push(`${where}: missing summary`);
   if (!Array.isArray(data.tags) || data.tags.length === 0) problems.push(`${where}: tags must be a non-empty list`);
+  if (data.art !== undefined && data.art !== null) {
+    const art = Array.isArray(data.art) ? data.art.map(String) : [String(data.art)];
+    const unknown = art.filter((a) => !artNames.has(a));
+    if (unknown.length) problems.push(`${where}: art ${unknown.map((a) => `"${a}"`).join(", ")} is not in src/art/ (names: ${[...artNames].join(", ")})`);
+    if (art.length > 2) warnings.push(`${where}: art lists ${art.length} pictures; only the first two are drawn`);
+  }
   if (!Array.isArray(data.sources)) problems.push(`${where}: sources must be a list (use [] only for non-data posts)`);
   // Search snippets: Google shows about 60 characters of a title and 160 of a description.
   if (data.title && String(data.title).length > 70) warnings.push(`${where}: title is ${String(data.title).length} characters; Google cuts titles after about 60`);

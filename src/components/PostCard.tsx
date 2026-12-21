@@ -10,7 +10,7 @@ import { TopicChip } from "./TopicChip";
  */
 export function previewImage(post: PostMeta): string | undefined {
   // ?v= changes when the thumb design changes, so browsers drop their cached copy.
-  if (post.chart) return `/posts/${post.slug}/thumb?v=2`;
+  if (post.chart) return `/posts/${post.slug}/thumb?v=3`;
   return post.image;
 }
 

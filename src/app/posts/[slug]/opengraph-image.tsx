@@ -2,6 +2,7 @@ import { ImageResponse } from "next/og";
 import { getAllPosts, getPost } from "@/lib/posts";
 import { site, topicOf } from "@/lib/site";
 import { OG_SIZE, PostOgImage, SiteOgImage, ogFonts } from "@/lib/og";
+import { pickArt } from "@/lib/art";
 
 export const alt = "Dotwisee chart";
 export const size = OG_SIZE;
@@ -30,6 +31,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
       dataYear={post.dataYear}
       latest={post.kind === "current"}
       source={post.chart.source}
+      art={pickArt({ art: post.art, title: post.title, chartTitle: post.chart.title, tags: post.tags })}
     />,
     opts,
   );

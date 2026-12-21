@@ -23,6 +23,8 @@ dataYear: 2026              # year the headline numbers are for; shown as a "202
 updated: "2027-01-15"       # set when the numbers are refreshed; shown under the headline
 author: "Name"              # overrides the site's default byline
 image: "/charts/my-preview.png"  # custom 1200x675 share image in public/; otherwise one is drawn from the first chart
+art: ["car", "battery"]     # illustrations on the preview images (names of files in src/art/); "none" for none.
+                            # Leave it out and one is picked from the title (a car for car stories, a plane for travel...)
 draft: true                 # hide the post until a person approves it (then delete this line)
 ---
 ```

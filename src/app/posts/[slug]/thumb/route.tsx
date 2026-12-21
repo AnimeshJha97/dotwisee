@@ -18,7 +18,8 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
   const { slug } = await params;
   const post = getPost(slug);
   if (!post?.chart) return new Response("Not found", { status: 404 });
-  return new ImageResponse(<PostThumbImage chart={post.chart} tint={topicOf(post.tags[0] ?? "").tint} />, {
+  const topic = topicOf(post.tags[0] ?? "");
+  return new ImageResponse(<PostThumbImage chart={post.chart} color={topic.color} tint={topic.tint} />, {
     ...THUMB_SIZE,
     fonts: ogFonts(),
     headers: { "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800" },

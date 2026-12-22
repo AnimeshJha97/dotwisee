@@ -87,7 +87,7 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 68. Where the world's migrants live (history, 1990-2024). Source: UN DESA. **Check:** confirm OWID series name and year. → where-migrants-live-1990-2024
 - [x] 70. World Cup 2026 in numbers: goals per match vs every past tournament (history, 1930-2026). Source: openfootball (CC0) on GitHub. → world-cup-goals-per-match-1930-2026
 - [x] 71. Most World Cup goals by country, all time (history, 1930-2026). Source: openfootball (CC0) on GitHub. → most-world-cup-goals-by-country
-- [ ] 72. Gold price: 50 years of highs (history, 1975-2026). Source: to find. **Check:** need an open gold price series (top search of 2026).
+- [x] 72. Gold price: 50 years of highs (history, 1975-2026). Source: World Bank Pink Sheet via DataHub (datasets/gold-prices). → gold-price-1976-2026
 - [ ] 73. Silver price: 50 years of highs (history, 1975-2026). Source: to find. **Check:** need an open silver price series.
 - [ ] 74. The great coffee and cocoa price spike (history, 1990-2026). Source: IMF commodity prices. **Check:** confirm IMF commodity data is reachable on an allowed host.
 - [ ] 75. World food prices, 1990 to 2026 (history, 1990-2026). Source: FAO Food Price Index. **Check:** fao.org is not an allowed host yet.

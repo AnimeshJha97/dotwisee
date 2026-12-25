@@ -91,7 +91,7 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 73. Silver price: 50 years of highs (history, 1975-2026). Source: World Bank Pink Sheet via DataHub (datasets/silver-prices). → silver-price-1976-2026
 - [ ] 74. The great coffee and cocoa price spike (history, 1990-2026). Source: IMF commodity prices. **Check:** confirm IMF commodity data is reachable on an allowed host. (skipped 2026-12-24: the IMF commodity file on DataHub is marked all rights reserved, noncommercial use only, and no open copy with coffee and cocoa was found)
 - [x] 75. World food prices, 1990 to 2026 (history, 1990-2026). Source: FAO Food Price Index via DataHub (datasets/food-price-index). → world-food-prices-1990-2026
-- [ ] 76. Meat eaten per person, by country (history, 1961-2023). Source: FAO via OWID.
+- [x] 76. Meat eaten per person, by country (history, 1961-2023). Source: FAO via OWID. → meat-per-person-1961-2024
 - [ ] 77. Who grows the most wheat per hectare (history, 1961-2023). Source: FAO via OWID.
 - [ ] 78. Winter Olympics 2026 medal table vs history (history, 1924-2026). Source: to find. **Check:** need an open medal dataset.
 - [ ] 79. Who still lives without electricity (history, 2000-2024). Source: World Bank via OWID. **Check:** make it a current post if a 2025 year exists.

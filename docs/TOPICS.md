@@ -93,6 +93,6 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 75. World food prices, 1990 to 2026 (history, 1990-2026). Source: FAO Food Price Index via DataHub (datasets/food-price-index). → world-food-prices-1990-2026
 - [x] 76. Meat eaten per person, by country (history, 1961-2023). Source: FAO via OWID. → meat-per-person-1961-2024
 - [x] 77. Who grows the most wheat per hectare (history, 1961-2023). Source: FAO via OWID. → wheat-per-hectare-1961-2024
-- [ ] 78. Winter Olympics 2026 medal table vs history (history, 1924-2026). Source: to find. **Check:** need an open medal dataset.
-- [ ] 79. Who still lives without electricity (history, 2000-2024). Source: World Bank via OWID. **Check:** make it a current post if a 2025 year exists.
+- [ ] 78. Winter Olympics 2026 medal table vs history (history, 1924-2026). Source: to find. **Check:** need an open medal dataset. (skipped 2026-12-27: no open-licence medal dataset that includes 2026 found on an allowed host)
+- [x] 79. Who still lives without electricity (history, 2000-2024). Source: World Bank via OWID. **Check:** make it a current post if a 2025 year exists. → people-without-electricity-2000-2024
 - [ ] 80. Crewed spaceflights by country, 1961 to 2026 (history, 1961-2026). Source: to find. **Check:** need an open crewed-flight dataset.

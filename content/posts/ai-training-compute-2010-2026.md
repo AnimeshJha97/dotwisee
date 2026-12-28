@@ -7,7 +7,7 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/artificial-intelligence-training-computation", "https://epoch.ai/data/ai-models"]
-related: ["ai-models-by-country-2025", "electricity-demand-growth-2025", "objects-in-space-1957-2025"]
+related: ["ai-models-by-country-2026", "electricity-demand-growth-2025", "objects-in-space-1957-2025"]
 faq:
   - q: "How fast is AI training compute growing?"
     a: "The compute used in the largest AI training runs has grown about 4.4 times a year since 2010."

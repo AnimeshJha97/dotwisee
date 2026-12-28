@@ -100,6 +100,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <li><Link href="/privacy" className="hover:text-zinc-950">Privacy</Link></li>
               <li><Link href="/contact" className="hover:text-zinc-950">Contact</Link></li>
               <li><a href="/feed.xml" className="hover:text-zinc-950">RSS</a></li>
+              <li><a href={site.linkedin} target="_blank" rel="me noopener" className="hover:text-zinc-950">LinkedIn</a></li>
             </ul>
           </div>
           <p className="mx-auto max-w-[1200px] px-5 pb-8 text-xs text-zinc-500">

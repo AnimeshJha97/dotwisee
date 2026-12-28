@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/population-growth-rate", "https://population.un.org/wpp/"]
+related: ["fastest-growing-populations-2026", "births-per-woman-2026", "world-population-by-region-1950-2100"]
+faq:
+  - q: "Which country's population is shrinking the fastest?"
+    a: "Moldova's population is shrinking the fastest in 2026, by 0.98%. Bosnia and Herzegovina (0.84%) and Lithuania (0.83%) follow."
+  - q: "How many countries have a shrinking population?"
+    a: "39 of the 160 countries with at least 1 million people are losing population in 2026. They are home to 27% of the world's people."
 ---
 
 The UN expects 39 of 160 countries with at least 1 million people to have fewer people at the

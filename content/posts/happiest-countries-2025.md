@@ -7,6 +7,14 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/happiness-cantril-ladder", "https://worldhappiness.report/"]
+related: ["human-development-index-2025", "richest-countries-gdp-per-person-2026", "hours-worked-per-year-1950-2023", "electoral-democracy-score-2025"]
+faq:
+  - q: "What is the happiest country in the world?"
+    a: "Finland is the happiest country in the world, scoring 7.76 out of 10. Iceland and Denmark follow at 7.54 each."
+  - q: "What is the least happy country in the world?"
+    a: "Afghanistan scores lowest of the 146 countries surveyed, at 1.45 out of 10."
+  - q: "How is a country's happiness measured?"
+    a: "People rate their own lives from 0 (the worst possible) to 10 (the best), and the ranking averages the 2023–2025 surveys."
 ---
 
 When people rate their lives from 0 (the worst possible) to 10 (the best), Finland comes out on top with an average
@@ -55,7 +63,7 @@ data:
 
 - 5 Nordic countries are in the top 10.
 - Costa Rica (7.44) and Mexico (6.97) are the highest-ranked countries in the Americas.
-- The United States is 22th.
+- The United States is 22nd.
 - Afghanistan scores lowest of the 146 countries, at 1.45.
 
 ```chart

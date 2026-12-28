@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/NGDP_RPCH@WEO", "https://www.imf.org/external/datamapper/LP@WEO"]
+related: ["richest-countries-gdp-per-person-2026", "fastest-growing-economies-2026", "biggest-economies-2031", "extreme-poverty-by-region-1990-2025"]
+faq:
+  - q: "Which country's income per person has grown the most since 2000?"
+    a: "China's has grown the most of today's 30 biggest economies, by 549% after inflation between 2000 and 2026. India follows with 256% and Taiwan with 174%."
+  - q: "Which big economies have grown the least per person since 2000?"
+    a: "Output per person fell 30% in the United Arab Emirates, where the population grew faster than the economy. Italy grew just 7%."
 ---
 
 Among today's 30 biggest economies, output per person after inflation has grown most in China since 2000: up

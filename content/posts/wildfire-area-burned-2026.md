@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/annual-area-burnt-by-wildfires", "https://gwis.jrc.ec.europa.eu/"]
+related: ["hottest-years-2026", "countries-warmed-most-since-1950", "wheat-per-hectare-1961-2024"]
+faq:
+  - q: "Which country had the most land burned by wildfires in 2026?"
+    a: "Australia had the most land burned in 2026, 24.77 million hectares up to 10 December. The Democratic Republic of Congo (22.65 million) and Angola (18.81 million) follow."
+  - q: "Was 2026 a bad year for wildfires?"
+    a: "Not by area. Wildfires burned 225.4 million hectares up to 10 December 2026, the smallest total since records began in 2012. The worst year was 2015."
 ---
 Satellites counted 225.4 million hectares burned by wildfires worldwide in 2026, up to 10 December. That is
 the smallest total since records began in 2012, well below the 386.5 million hectare yearly average

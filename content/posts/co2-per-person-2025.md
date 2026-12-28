@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/co-emissions-per-capita", "https://globalcarbonbudget.org/"]
+related: ["biggest-co2-emitters-2025", "cumulative-co2-emissions-1750-2025", "electricity-use-per-person-2025", "countries-warmed-most-since-1950"]
+faq:
+  - q: "Which country has the highest CO2 emissions per person?"
+    a: "Among the 30 biggest emitters, the United Arab Emirates has the highest CO2 emissions per person, at 20.7 tonnes in 2025. Saudi Arabia (18.5) and Kazakhstan (14.9) follow."
+  - q: "How much CO2 does the average person emit in a year?"
+    a: "The average person on Earth emitted 4.7 tonnes of CO2 from fossil fuels and industry in 2025."
 ---
 
 Fossil fuels and industry released 4.7 tonnes of CO2 for every person on Earth in 2025. Among the 30 countries

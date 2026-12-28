@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/electoral-democracy-index", "https://www.v-dem.net/"]
+related: ["people-living-in-democracies-2025", "happiest-countries-2025", "income-inequality-gini-by-country", "human-development-index-2025"]
+faq:
+  - q: "Which is the most democratic country in the world?"
+    a: "Denmark has the highest score on V-Dem's electoral democracy index in 2025, at 0.91 out of 1. Norway, Belgium and Sweden follow at 0.89."
+  - q: "Which countries became less democratic in the last ten years?"
+    a: "Among the 30 most populous countries, Myanmar fell the most (by 0.29), followed by Indonesia (0.19) and India (0.17). Thailand rose the most, by 0.26."
 ---
 On V-Dem's electoral democracy index, which runs from 0 to 1, France (0.87), Germany
 (0.83) and Japan (0.82) score highest among the 30 most populous countries in 2025.

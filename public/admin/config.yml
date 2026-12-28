@@ -104,6 +104,20 @@ collections:
         widget: list
         hint: Every dataset URL used, comma separated. Shown at the bottom of the post.
         default: []
+      - label: Related posts
+        name: related
+        widget: list
+        required: false
+        hint: >
+          Two to four slugs of closely related posts, comma separated, e.g. gold-price-1976-2026. Linked inside the article.
+      - label: Common questions
+        name: faq
+        widget: list
+        required: false
+        hint: Two or three questions people search for. Use only numbers that are already in the post.
+        fields:
+          - { label: Question, name: q, widget: string }
+          - { label: Answer, name: a, widget: text }
       - label: Updated on
         name: updated
         widget: datetime

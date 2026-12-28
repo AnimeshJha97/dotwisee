@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/population-growth-rate", "https://population.un.org/wpp/"]
+related: ["shrinking-populations-2026", "births-per-woman-2026", "world-population-by-region-1950-2100", "urban-population-share-2025"]
+faq:
+  - q: "Which country's population is growing the fastest?"
+    a: "The Central African Republic has the fastest-growing population in 2026, at 3.28% a year. Somalia (3.24%) and Niger (3.14%) follow."
+  - q: "How fast is the world's population growing?"
+    a: "The world's population grows 0.83% in 2026, according to UN projections. 6 countries grow 3% or more."
 ---
 
 The world's population grows 0.83% in 2026, but some countries grow far faster. The Central African Republic (3.28% a year),

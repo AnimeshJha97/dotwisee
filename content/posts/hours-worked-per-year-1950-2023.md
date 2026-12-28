@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2023
 sources: ["https://ourworldindata.org/grapher/annual-working-hours-per-worker", "https://www.rug.nl/ggdc/productivity/pwt/"]
+related: ["labor-productivity-per-hour-1950-2023", "unemployment-rate-by-country-2026", "happiest-countries-2025", "women-in-the-workforce-2025"]
+faq:
+  - q: "Which country works the longest hours?"
+    a: "Sudan works the longest hours of the 30 most populous countries, at 2,658 hours per worker in 2023. Pakistan and Colombia follow at 2,471."
+  - q: "Which country works the fewest hours?"
+    a: "Germany works the fewest hours of all countries with data, at 1,335 per worker in 2023. Denmark is next at 1,380."
 ---
 The average worker in Sudan put in 2,658 hours in 2023, the most among the 30 most populous
 countries, followed by Pakistan and Colombia (2,471). At the other end, workers in

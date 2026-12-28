@@ -9,8 +9,9 @@ import { PostCard, SampleBadge } from "@/components/PostCard";
 import { Sidebar } from "@/components/Sidebar";
 import { TopicChip } from "@/components/TopicChip";
 import { ShareLinks } from "@/components/ShareLinks";
-import { getAllPosts, getPost, getRelated } from "@/lib/posts";
-import { formatDate, site } from "@/lib/site";
+import { getAllPosts, getPicked, getPost, getRelated, questionId } from "@/lib/posts";
+import { postGraph } from "@/lib/schema";
+import { formatDate, site, topicOf } from "@/lib/site";
 
 // Only posts that exist at build time get a page; drafts and future posts 404.
 export const dynamicParams = false;
@@ -58,32 +59,29 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
   if (!post) notFound();
   const url = `${site.url}/posts/${post.slug}`;
   const author = post.author ?? site.author;
+  const picked = getPicked(post);
   const related = getRelated(post);
   const latest = getAllPosts().filter((p) => p.slug !== post.slug).slice(0, 5);
   const image = post.image ? new URL(post.image, site.url).toString() : `${url}/opengraph-image`;
 
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: post.title,
-          description: post.summary,
-          datePublished: post.date,
-          dateModified: post.updated ?? post.date,
-          image: [image],
-          author: [{ "@type": !post.author && !process.env.NEXT_PUBLIC_AUTHOR_NAME ? "Organization" : "Person", name: author, url: `${site.url}/about` }],
-          publisher: { "@type": "Organization", name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/icon.svg` } },
-          mainEntityOfPage: url,
-          keywords: post.tags.join(", "),
-          isBasedOn: post.sources,
-        }}
-      />
+      <JsonLd data={postGraph(post, image)} />
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
         <article className="min-w-0">
           <div className="card px-5 py-6 sm:px-10 sm:py-10">
             <header className="mx-auto max-w-[42rem]">
+              <nav aria-label="Breadcrumb" className="mb-3 text-sm text-zinc-500">
+                <ol className="flex flex-wrap gap-x-1.5">
+                  <li><Link href="/" className="hover:underline">Home</Link></li>
+                  {post.tags[0] && (
+                    <li>
+                      <span aria-hidden="true">› </span>
+                      <Link href={`/topics/${post.tags[0]}`} className="hover:underline">{topicOf(post.tags[0]).name}</Link>
+                    </li>
+                  )}
+                </ol>
+              </nav>
               <div className="flex flex-wrap items-center gap-2">
                 {post.tags[0] && <TopicChip tag={post.tags[0]} />}
                 {post.sample && <SampleBadge />}
@@ -121,6 +119,31 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
             )}
 
             <div className="post-body mx-auto mt-8 max-w-[42rem]" dangerouslySetInnerHTML={{ __html: post.html }} />
+
+            {post.faq.length > 0 && (
+              <section className="post-body mx-auto mt-10 max-w-[42rem]" aria-labelledby="questions">
+                <h2 id="questions">Common questions</h2>
+                {post.faq.map((f) => (
+                  <div key={f.q}>
+                    <h3 id={questionId(f.q)}>{f.q}</h3>
+                    <p className="mt-1">{f.a}</p>
+                  </div>
+                ))}
+              </section>
+            )}
+
+            {picked.length > 0 && (
+              <section className="post-body mx-auto mt-10 max-w-[42rem]" aria-labelledby="read-next">
+                <h2 id="read-next">Related charts</h2>
+                <ul>
+                  {picked.map((p) => (
+                    <li key={p.slug}>
+                      <Link href={`/posts/${p.slug}`}>{p.title}</Link>: {p.summary}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             <div className="mx-auto max-w-[42rem]">
               {post.sources.length > 0 && (

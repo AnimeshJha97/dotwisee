@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2020
 sources: ["https://ourworldindata.org/grapher/share-of-the-population-with-completed-tertiary-education", "https://dataexplorer.wittgensteincentre.org/"]
+related: ["years-in-school-1870-2020", "pisa-scores-2003-2025", "labor-productivity-per-hour-1950-2023"]
+faq:
+  - q: "Which country has the most university graduates as a share of adults?"
+    a: "Russia has the highest share of the 30 most populous countries, with 69.8% of adults aged 25–64 having completed tertiary education in 2020. The United States follows at 60.9%."
+  - q: "What percentage of the world has a degree?"
+    a: "15.8% of the world's adults aged 25–64 had completed tertiary education in 2020, up from 3.6% in 1970. That includes universities, colleges and vocational programmes after secondary school."
 ---
 15.8% of adults aged 25 to 64 had completed a university or college education in 2020, 4.4 times
 the 3.6% of 1970. Among the 30 most populous countries, the share is highest in Russia

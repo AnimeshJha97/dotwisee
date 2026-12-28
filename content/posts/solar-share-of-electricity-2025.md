@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/", "https://www.energyinst.org/statistical-review"]
+related: ["world-electricity-mix-2000-2025", "nuclear-power-share-2025", "coal-power-share-2025", "electricity-demand-growth-2025"]
+faq:
+  - q: "Which country gets the most electricity from solar?"
+    a: "Luxembourg gets the largest share of its electricity from solar, 30.5% in 2025, followed by Hungary (27.3%) and Chile (25.1%). Among the 30 biggest power producers, Spain leads at 21.8%."
+  - q: "How much of the world's electricity comes from solar?"
+    a: "Solar made 8.7% of the world's electricity in 2025, up from 1.1% in 2015."
 ---
 
 Solar panels produced 8.7% of the world's electricity in 2025, up from 6.9% in 2024 and

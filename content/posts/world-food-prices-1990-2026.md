@@ -8,6 +8,12 @@ kind: "history"
 dataYear: 2026
 art: ["cart", "burger"]
 sources: ["https://www.fao.org/worldfoodsituation/foodpricesindex/en/", "https://github.com/datasets/food-price-index"]
+related: ["inflation-by-country-2026", "meat-per-person-1961-2024", "wheat-per-hectare-1961-2024", "gold-price-1976-2026"]
+faq:
+  - q: "When were world food prices highest?"
+    a: "2022 was the most expensive year for food since 1990, with the UN's food price index averaging 144.5 points. After inflation, going back to 1961, the most expensive year was 1974."
+  - q: "Are food prices going up in 2026?"
+    a: "Yes. World food prices averaged 2.7% higher in 2026 than in 2025. Vegetable oils rose the most, up 17.3%."
 ---
 
 The world price of food averaged 130.7 points in 2026 (January to November) on the UN's food price index, where 100 is the

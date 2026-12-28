@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/PPPSH@WEO"]
+related: ["biggest-economies-2026", "biggest-economies-2031", "richest-countries-ppp-2026", "income-per-person-growth-since-2000"]
+faq:
+  - q: "When did China's economy overtake the United States?"
+    a: "China passed the United States in 2016, measured at purchasing power parity. In 2026 China makes 19.9% of world output on this measure and the United States 14.6%."
+  - q: "How much of the world economy do emerging countries produce?"
+    a: "Emerging and developing economies produce 60.9% of world output in 2026, at purchasing power parity. They overtook the rich world in 2009."
 ---
 
 In 1980 the world's advanced economies produced 65.0% of global output, measured at purchasing power parity.

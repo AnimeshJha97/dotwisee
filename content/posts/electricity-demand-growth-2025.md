@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/"]
+related: ["electricity-use-per-person-2025", "world-electricity-mix-2000-2025", "electric-car-share-2025", "people-without-electricity-2000-2024"]
+faq:
+  - q: "How much electricity does the world use?"
+    a: "The world used 31,772 terawatt-hours of electricity in 2025, 2.7% more than in 2024."
+  - q: "Which country added the most electricity demand in 2025?"
+    a: "China added the most, 494 terawatt-hours, which was 59% of the world's increase. The United States added 131 terawatt-hours."
 ---
 The world used 31,772 terawatt-hours of electricity in 2025, 2.7% more than in 2024. Among
 the 30 countries that use the most, demand grew fastest in Pakistan (11.4%), China

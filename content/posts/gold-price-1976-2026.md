@@ -8,6 +8,12 @@ kind: "history"
 dataYear: 2026
 art: ["coin", "chart-up"]
 sources: ["https://www.worldbank.org/en/research/commodity-markets", "https://github.com/datasets/gold-prices", "https://github.com/datasets/cpi-us"]
+related: ["silver-price-1976-2026", "inflation-by-country-2026", "world-food-prices-1990-2026"]
+faq:
+  - q: "What was the highest gold price ever?"
+    a: "On monthly averages, gold peaked at $5,020 an ounce in February 2026. The 2026 yearly average of $4,445 is also the highest in 50 years of data."
+  - q: "Has gold beaten inflation over 50 years?"
+    a: "Yes. Gold rose 6.1 times after inflation between 1976 and 2026. It also had long falls: its inflation-adjusted price dropped 83% between January 1980 and April 2001."
 ---
 
 An ounce of gold cost $4,445 on average in 2026 (January to November), 35.6 times the $125 of

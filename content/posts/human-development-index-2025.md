@@ -8,6 +8,14 @@ kind: "current"
 dataYear: 2025
 art: ["globe", "graduation"]
 sources: ["https://ourworldindata.org/grapher/human-development-index", "https://hdr.undp.org/data-center/human-development-index"]
+related: ["life-expectancy-1950-2023", "years-in-school-1870-2020", "richest-countries-ppp-2026", "happiest-countries-2025"]
+faq:
+  - q: "Which country has the highest Human Development Index?"
+    a: "Iceland has the highest Human Development Index, at 0.975 out of 1 in 2025. Norway (0.973) and Switzerland (0.971) follow."
+  - q: "Which country has the lowest Human Development Index?"
+    a: "South Sudan has the lowest Human Development Index of the 193 countries and territories ranked, at 0.410 in 2025. Somalia (0.416) and Mali (0.427) are next."
+  - q: "What does the Human Development Index measure?"
+    a: "The Human Development Index combines life expectancy, years of schooling and national income per person into one score from 0 to 1."
 ---
 
 Iceland has the highest Human Development Index in the world, at 0.975 out of 1, just ahead of Norway (0.973) and Switzerland (0.971).

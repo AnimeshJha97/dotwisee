@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/LUR@WEO"]
+related: ["unemployment-1990-vs-2026", "women-in-the-workforce-2025", "fastest-growing-economies-2026", "labor-productivity-per-hour-1950-2023"]
+faq:
+  - q: "Which big economy has the highest unemployment rate?"
+    a: "Spain has the highest unemployment rate of 30 large economies in 2026, at 9.8%. Sweden (8.5%) and France (8.4%) follow."
+  - q: "Which big economy has the lowest unemployment rate?"
+    a: "Thailand has the lowest unemployment rate of the 30, at 1.0% in 2026. Singapore is next at 2.1%."
 ---
 
 Of 30 large economies, Spain has the highest unemployment rate in 2026 at 9.8% of its workforce, followed by
@@ -54,7 +60,7 @@ data:
   - ["Thailand", 1.0]
 ```
 
-- 16 of the 30 have unemployment below 5%, and 0 are at 10% or more.
+- 16 of the 30 have unemployment below 5%, and none is at 10% or more.
 - In rich economies as a group the rate is 4.7%, down from 8.4% in 2010 after the financial crisis.
 - The euro area's rate is 6.3%, about half its 2013 level of 12.2%.
 - The United States is at 4.2%.

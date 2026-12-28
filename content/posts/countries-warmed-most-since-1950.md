@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/annual-temperature-anomalies", "https://climate.copernicus.eu/climate-reanalysis"]
+related: ["hottest-years-2026", "biggest-co2-emitters-2025", "cumulative-co2-emissions-1750-2025", "wildfire-area-burned-2026"]
+faq:
+  - q: "How much has the world warmed since the 1950s?"
+    a: "The world's average surface temperature was 1.1°C higher in 2016–2025 than in the 1950s. Land warms faster than the oceans, so most countries warmed more than that."
+  - q: "Which country has warmed the least?"
+    a: "Australia warmed the least of the 93 countries with 10 million or more people, by 0.5°C since the 1950s."
 ---
 
 The world's average surface temperature in the decade to 2025 was 1.1°C higher than in the 1950s. Land warms

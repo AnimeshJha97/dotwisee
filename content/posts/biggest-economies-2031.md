@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2031
 sources: ["https://www.imf.org/external/datamapper/NGDPD@WEO"]
+related: ["biggest-economies-2026", "fastest-growing-economies-2026", "world-economic-map-1980-2026", "income-per-person-growth-since-2000"]
+faq:
+  - q: "Which country will have the largest economy in 2031?"
+    a: "The IMF expects the United States to still have the largest economy in 2031, at $39.96 trillion, ahead of China at $28.55 trillion."
+  - q: "Which big economies will grow the most by 2031?"
+    a: "India is forecast to grow the most in dollar terms between 2026 and 2031, by 66%, followed by Indonesia (51%) and Vietnam (49%)."
 ---
 
 The IMF's forecasts put the world economy at $161.7 trillion in 2031, up from $128.0 trillion in

@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2024
 sources: ["https://ourworldindata.org/grapher/intentional-homicides-per-100000-people", "https://dataunodc.un.org/dp-intentional-homicide-victims"]
+related: ["conflict-deaths-1946-2025", "income-inequality-gini-by-country", "life-expectancy-1950-2023"]
+faq:
+  - q: "Which country has the highest murder rate?"
+    a: "South Africa has the highest murder rate of the 30 most populous countries with recent data, at 43.7 per 100,000 people. Counting small nations, Saint Kitts and Nevis is among the highest at 64.2."
+  - q: "Is the world's murder rate falling?"
+    a: "Yes. The world homicide rate fell from 6.9 per 100,000 people in 2000 to 5.1 in 2024."
 ---
 South Africa records 43.7 murders per 100,000 people a year, the most among the 30 most populous countries
 with recent data, followed by Mexico and Colombia (24.9). At the other end, Japan

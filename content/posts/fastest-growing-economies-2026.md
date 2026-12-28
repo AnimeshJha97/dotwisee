@@ -7,6 +7,14 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/NGDP_RPCH@WEO", "https://www.imf.org/external/datamapper/NGDPD@WEO"]
+related: ["biggest-economies-2026", "income-per-person-growth-since-2000", "biggest-economies-2031", "inflation-by-country-2026"]
+faq:
+  - q: "Which big economy is growing the fastest in 2026?"
+    a: "Taiwan is growing the fastest of the world's 30 largest economies in 2026, at 10.7%. India is second at 7%."
+  - q: "Which big economies are shrinking in 2026?"
+    a: "Three of the 30 largest economies shrink in 2026: the United Arab Emirates (-3.9%), Saudi Arabia (-3.3%) and Ireland (-1.0%)."
+  - q: "How fast is the world economy growing?"
+    a: "The IMF estimates that the world economy grows 3.1% in 2026. Only 8 of the 30 biggest economies grow faster than that."
 ---
 
 Of the world's 30 largest economies, Taiwan is set to grow the fastest in 2026, with real GDP up 10.7% according to

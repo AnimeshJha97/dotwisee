@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/artificial-intelligence-training-computation", "https://epoch.ai/data/ai-models"]
+related: ["ai-models-by-country-2025", "electricity-demand-growth-2025", "objects-in-space-1957-2025"]
+faq:
+  - q: "How fast is AI training compute growing?"
+    a: "The compute used in the largest AI training runs has grown about 4.4 times a year since 2010."
+  - q: "How much more compute do today's models use than GPT-4?"
+    a: "GPT-4 used about 21×10²⁴ operations to train in 2023. The largest run on record, GPT-6 Astra, used about 940×10²⁴."
 ---
 The largest AI training runs have grown about 4.4 times bigger every year since 2010. The top model
 in Epoch AI's records, GPT-6 Astra, used about 940×10²⁴ floating-point operations to

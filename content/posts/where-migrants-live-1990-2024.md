@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2024
 sources: ["https://ourworldindata.org/grapher/migrant-stock-total", "https://ourworldindata.org/grapher/migrant-stock-share", "https://www.un.org/development/desa/pd/content/international-migrant-stock"]
+related: ["where-refugees-come-from-2025", "countries-hosting-most-refugees-2025", "fastest-growing-populations-2026"]
+faq:
+  - q: "Which country has the most immigrants?"
+    a: "The United States has the most immigrants, 52.4 million people in 2024, or 17.2% of the world's migrants. Germany is second with 16.8 million."
+  - q: "Which country has the highest share of immigrants?"
+    a: "Qatar has one of the highest shares, with 76.7% of its people born abroad in 2024. The United Arab Emirates follows at 74.0%."
 ---
 About 304.0 million people lived outside their country of birth in 2024, 3.7% of everyone
 on Earth and roughly double the 153.9 million of 1990. The United States hosts the most, 52.4 million,

@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/cumulative-co-emissions", "https://globalcarbonbudget.org/"]
+related: ["biggest-co2-emitters-2025", "co2-per-person-2025", "countries-warmed-most-since-1950", "top-oil-producers-1965-2025"]
+faq:
+  - q: "Which country has emitted the most CO2 in history?"
+    a: "The United States has emitted the most CO2 since 1750, 439 billion tonnes or 23% of the world total. China is second with 298 billion tonnes."
+  - q: "How much CO2 have humans emitted in total?"
+    a: "Humans released 1,887 billion tonnes of CO2 from fossil fuels and cement between 1750 and 2025. Half of it was released since 1996."
 ---
 
 From 1750 to 2025, burning fossil fuels and making cement released 1,887 billion tonnes of CO2. The United

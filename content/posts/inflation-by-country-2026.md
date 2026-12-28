@@ -7,6 +7,14 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/PCPIPCH@WEO"]
+related: ["world-food-prices-1990-2026", "gold-price-1976-2026", "fastest-growing-economies-2026", "government-debt-by-country-2026"]
+faq:
+  - q: "Which country has the highest inflation in 2026?"
+    a: "Venezuela has the highest inflation in 2026, at 467.9%, followed by Iran at 78.6%. Among the 30 biggest economies, Argentina is highest at 32.5%."
+  - q: "What is the world inflation rate in 2026?"
+    a: "World inflation is 4.7% in 2026, according to the IMF, down from 8.7% in 2022."
+  - q: "Which big economy has the lowest inflation?"
+    a: "Switzerland has the lowest inflation of the 30 biggest economies in 2026, at 0.7%."
 ---
 
 Consumer prices around the world are rising 4.7% in 2026, the IMF estimates, about half the 8.7% of

@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { FeatureCard, PostCard } from "@/components/PostCard";
 import { Sidebar } from "@/components/Sidebar";
 import { getAllPosts } from "@/lib/posts";
+import { organization, authorNodes, website } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 // The lead story plus the cards beside the sidebar. Cards show a preview image and the
@@ -18,16 +19,7 @@ export default function Home() {
   const more = posts.slice(FEATURED, FEATURED + MORE);
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "WebSite",
-          name: site.name,
-          url: site.url,
-          description: site.description,
-          publisher: { "@type": "Organization", name: site.name, url: site.url, logo: `${site.url}/icon.svg` },
-        }}
-      />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [website(), organization(), ...authorNodes()] }} />
       <h1 className="sr-only">{site.name}: the world in charts</h1>
       <div className="mb-6 flex items-center gap-3 text-sm text-zinc-600">
         <span className="flex shrink-0 gap-1" aria-hidden="true">

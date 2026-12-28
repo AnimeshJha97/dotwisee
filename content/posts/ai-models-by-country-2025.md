@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/cumulative-number-of-large-scale-ai-systems-by-country", "https://epoch.ai/data/large-scale-ai-models"]
+related: ["ai-training-compute-2010-2026", "objects-launched-into-space-2025", "biggest-economies-2026", "electricity-demand-growth-2025"]
+faq:
+  - q: "Which country leads the world in building AI models?"
+    a: "The United States leads with 221 large-scale AI models released by the end of 2025. China is second with 194, and France is a distant third with 20."
+  - q: "How many countries have built a large-scale AI model?"
+    a: "Only 20 countries had built at least one large-scale AI model by the end of 2025. The United States and China made 81% of the models whose country is known."
 ---
 
 Two countries build almost all of the world's most powerful AI models. By the end of 2025, organisations in the United

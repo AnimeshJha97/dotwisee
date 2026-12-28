@@ -7,6 +7,14 @@ region: "global"
 kind: "history"
 dataYear: 2024
 sources: ["https://ourworldindata.org/grapher/share-of-adults-defined-as-obese", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/body-mass-index"]
+related: ["meat-per-person-1961-2024", "life-expectancy-1950-2023", "healthcare-spending-per-person-2000-2023", "smoking-rates-2000-2024"]
+faq:
+  - q: "Which country has the highest obesity rate in the world?"
+    a: "American Samoa has the highest adult obesity rate, at 75.8% in 2024, followed by the Cook Islands (72.4%) and Tonga (72.3%). Among the 30 most populous countries, Egypt is highest at 42.8%."
+  - q: "Which countries have the lowest obesity rates?"
+    a: "Vietnam and Ethiopia have the lowest adult obesity rates of the 30 most populous countries, at 2.5% each. Japan (5.2%) and South Korea (7.5%) are also far below the world average of 16.4%."
+  - q: "Is obesity increasing worldwide?"
+    a: "Yes. The share of adults with obesity rose from 6.1% in 1990 to 16.4% in 2024, and it went up in every year in between."
 ---
 16.4% of adults worldwide had obesity in 2024, 2.7 times the 6.1% of 1990. Among the
 30 most populous countries, the share is highest in Egypt (42.8%), United States (41.8%)

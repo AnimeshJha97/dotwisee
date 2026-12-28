@@ -372,7 +372,7 @@ export function PostOgImage({
   tint: string;
   chart: ChartSpec;
   dataYear?: number;
-  /** A current-facts post (not history): its year is the latest data. */
+  /** A current-facts post (not history). The "Latest data" badge also needs this year's data. */
   latest?: boolean;
   source?: string;
   /** Illustration names (src/art/), drawn bottom right of the headline column. */
@@ -437,7 +437,7 @@ export function PostOgImage({
           <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", marginTop: 10, height: 170 }}>
             <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8, paddingBottom: 6 }}>
             {bigYear && <div style={{ display: "flex", fontSize: 92, fontWeight: 900, color, lineHeight: 1, letterSpacing: -4 }}>{bigYear}</div>}
-            {bigYear && latest && dataYear && String(dataYear) === bigYear && (
+            {bigYear && latest && dataYear === new Date().getFullYear() && String(dataYear) === bigYear && (
               <div
                 style={{
                   display: "flex",

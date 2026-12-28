@@ -1,21 +1,21 @@
 {
- "year": 2025,
+ "asOf": "2026-12-17",
  "bar": [
   [
    "United States",
-   221
+   246
   ],
   [
    "China",
-   194
+   208
   ],
   [
    "France",
-   20
+   23
   ],
   [
    "South Korea",
-   18
+   22
   ],
   [
    "United Arab Emirates",
@@ -90,7 +90,8 @@
    2022,
    2023,
    2024,
-   2025
+   2025,
+   2026
   ],
   "series": [
    {
@@ -102,7 +103,8 @@
      27,
      74,
      155,
-     221
+     221,
+     246
     ]
    },
    {
@@ -114,7 +116,8 @@
      5,
      53,
      112,
-     194
+     194,
+     208
     ]
    },
    {
@@ -126,7 +129,8 @@
      2,
      7,
      17,
-     20
+     20,
+     23
     ]
    },
    {
@@ -138,34 +142,17 @@
      3,
      11,
      14,
-     18
+     18,
+     22
     ]
    }
   ]
  },
  "facts": {
-  "n_countries": 20,
-  "top": [
-   "United States",
-   221
-  ],
-  "second": [
-   "China",
-   194
-  ],
-  "third": [
-   "France",
-   20
-  ],
-  "total_by_country": 511,
-  "top_share": 43,
-  "top2_share": 81,
-  "world": null,
-  "top_prev": 155,
-  "second_prev": 112,
-  "entities_other": [
-   "All large-scale AI systems",
-   "Multinational"
-  ]
+  "models": 542,
+  "withCountry": 541,
+  "usOrChina": 454,
+  "usAndChina": 0,
+  "joint": 16
  }
 }

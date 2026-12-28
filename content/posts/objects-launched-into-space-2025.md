@@ -7,7 +7,7 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx"]
-related: ["objects-in-space-1957-2025", "ai-models-by-country-2025", "military-spending-by-country-2025"]
+related: ["objects-in-space-1957-2025", "ai-models-by-country-2026", "military-spending-by-country-2025"]
 faq:
   - q: "How many satellites and other objects were launched in 2025?"
     a: "4,510 objects were launched into space in 2025, up from 2,849 in 2024."

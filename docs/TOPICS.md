@@ -18,7 +18,7 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 
 - [x] 21. Is 2026 among the hottest years on record? (current, 2026 (to Nov)). Source: Copernicus ERA5 via OWID. → hottest-years-2026
 - [x] 1. Ranked: the world's biggest economies in 2026 (current, 2026). Source: IMF WEO, GDP in US$ (NGDPD). → biggest-economies-2026
-- [x] 13. Which countries build the most powerful AI models? (current, 2025). Source: Epoch AI via OWID. → ai-models-by-country-2025
+- [x] 13. Which countries build the most powerful AI models? (current, 2026). Source: Epoch AI. → ai-models-by-country-2026
 - [x] 59. Military spending by country (2025) (current, 2025). Source: SIPRI via OWID. → military-spending-by-country-2025
 - [x] 69. Every World Cup winner, 1930 to 2026 (history, 1930-2026). Source: openfootball (CC0) on GitHub. → world-cup-winners-1930-2026
 - [x] 4. Where prices are rising fastest: inflation by country (2026) (current, 2026). Source: IMF WEO (PCPIPCH). → inflation-by-country-2026

@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/military-spending-sipri", "https://www.sipri.org/databases/milex"]
+related: ["military-spending-share-of-gdp-2025", "conflict-deaths-1946-2025", "biggest-economies-2026", "budget-deficits-2026"]
+faq:
+  - q: "Which country spends the most on its military?"
+    a: "The United States spends the most on its military, $929.2 billion in 2025, or 34% of the world total. China is second with $335.0 billion and Russia third with $158.2 billion."
+  - q: "How much does the world spend on the military?"
+    a: "The world spent $2,771 billion on the military in 2025, 2.9% more than in 2024 after inflation."
 ---
 
 Countries spent $2,771 billion on their armed forces in 2025, according to SIPRI, 2.9% more than

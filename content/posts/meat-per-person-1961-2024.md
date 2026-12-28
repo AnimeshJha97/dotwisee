@@ -8,6 +8,12 @@ kind: "history"
 dataYear: 2024
 art: ["burger"]
 sources: ["https://ourworldindata.org/grapher/meat-supply-per-person", "https://ourworldindata.org/grapher/per-capita-meat-consumption-by-type-kilograms-per-year", "https://www.fao.org/faostat/en/#data/FBS"]
+related: ["world-food-prices-1990-2026", "adult-obesity-1990-2024", "wheat-per-hectare-1961-2024"]
+faq:
+  - q: "Which country eats the most meat?"
+    a: "Tonga has the most meat per person, at 160.9 kg in 2024, followed by Macao (126.0 kg) and the United States (124.4 kg)."
+  - q: "What is the most eaten meat in the world?"
+    a: "Poultry is the world's most common meat, at 17.4 kg per person in 2024. It has been in first place since 2017."
 ---
 
 The world had 44.7 kg of meat for every person in 2024, a record and almost twice the 23.0 kg of 1961. Among the 30 most

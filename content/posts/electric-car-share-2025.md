@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/electric-car-sales-share", "https://www.iea.org/reports/global-ev-outlook-2025"]
+related: ["top-oil-producers-1965-2025", "electricity-demand-growth-2025", "co2-per-person-2025", "world-electricity-mix-2000-2025"]
+faq:
+  - q: "Which country has the most electric cars as a share of sales?"
+    a: "Norway has the highest share, with electric cars making up 97.0% of new car sales in 2025. Denmark (71.0%) and Nepal (68.0%) follow."
+  - q: "What percentage of new cars are electric?"
+    a: "25.0% of new cars sold worldwide in 2025 were electric, up from 4.4% in 2020. The figure counts battery-electric cars and plug-in hybrids."
 ---
 
 One in four new cars sold in the world in 2025 was electric: 25.0%, up from 4.4% in 2020. Norway

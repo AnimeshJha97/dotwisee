@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://github.com/openfootball/worldcup.json"]
+related: ["most-world-cup-goals-by-country", "world-cup-goals-per-match-1930-2026"]
+faq:
+  - q: "Which country has won the most World Cups?"
+    a: "Brazil has won the most men's World Cups, with 5 titles. Germany and Italy have 4 each, and Argentina has 3."
+  - q: "Who won the 2026 World Cup?"
+    a: "Spain won the 2026 World Cup, beating Argentina in the final. It was Spain's second title, after 2010."
 ---
 
 Spain are world champions again after beating Argentina in the 2026 final. In 23 men's

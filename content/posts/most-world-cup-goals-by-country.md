@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://github.com/openfootball/worldcup.json"]
+related: ["world-cup-winners-1930-2026", "world-cup-goals-per-match-1930-2026"]
+faq:
+  - q: "Which country has scored the most World Cup goals?"
+    a: "Brazil has scored the most goals at men's World Cups, 247 in 119 matches. Germany is second with 243 and Argentina third with 171."
+  - q: "Which team has the best World Cup scoring rate?"
+    a: "Hungary has the best scoring rate among teams with 30 or more World Cup matches, at 2.72 goals a game."
 ---
 
 After the 2026 tournament, Brazil has scored more goals at men's World Cups than any other country: 247 in

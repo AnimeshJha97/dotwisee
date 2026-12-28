@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO"]
+related: ["budget-deficits-2026", "biggest-economies-2026", "trade-surpluses-deficits-2026", "inflation-by-country-2026"]
+faq:
+  - q: "Which country has the highest government debt?"
+    a: "Japan has the highest government debt of the 30 biggest economies, at 199% of GDP in 2026. Singapore (166%) and Italy (138%) come next."
+  - q: "Which big economy has the lowest government debt?"
+    a: "Russia has the lowest government debt of the 30 biggest economies, at 19% of GDP in 2026."
 ---
 
 Governments around the world owe debts worth 95% of global GDP in 2026, the IMF estimates, up from 60%

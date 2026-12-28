@@ -8,6 +8,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/"]
+related: ["electricity-demand-growth-2025", "people-without-electricity-2000-2024", "co2-per-person-2025", "world-electricity-mix-2000-2025"]
+faq:
+  - q: "Which country uses the most electricity per person?"
+    a: "Norway uses the most electricity per person of the 30 countries compared, at 24,490 kWh in 2025. Qatar (18,030 kWh) and Canada (16,090 kWh) follow."
+  - q: "What is the world average electricity use per person?"
+    a: "The world average was 3,860 kWh of electricity per person in 2025. 17 of the 30 countries compared use more than that."
 ---
 
 The average person in Norway used 24,490 kWh of electricity in 2025, the most of the 30 countries here and more than

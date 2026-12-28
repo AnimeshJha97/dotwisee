@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/population-regions-with-projections", "https://population.un.org/wpp/"]
+related: ["fastest-growing-populations-2026", "shrinking-populations-2026", "births-per-woman-1950-2026", "urban-population-share-2025"]
+faq:
+  - q: "What is the world population in 2026?"
+    a: "The world population is 8.3 billion in 2026, up from 2.49 billion in 1950. Asia is home to 58.6% of it."
+  - q: "When will the world population peak?"
+    a: "The UN projects that the world population will peak at 10.29 billion in 2084, then shrink slowly."
 ---
 The world has 8.3 billion people in 2026, 3.3 times the 2.49 billion of 1950.
 The UN projects the total will peak at 10.29 billion in 2084, and by 2100 more than a third of

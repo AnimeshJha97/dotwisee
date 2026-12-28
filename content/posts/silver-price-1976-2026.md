@@ -8,6 +8,12 @@ kind: "history"
 dataYear: 2026
 art: ["coin", "chart-up"]
 sources: ["https://www.worldbank.org/en/research/commodity-markets", "https://github.com/datasets/silver-prices", "https://github.com/datasets/gold-prices", "https://github.com/datasets/cpi-us"]
+related: ["gold-price-1976-2026", "inflation-by-country-2026", "world-food-prices-1990-2026"]
+faq:
+  - q: "What was the highest silver price ever?"
+    a: "On monthly averages since 1976, silver peaked at $92.1 an ounce in January 2026. After inflation, January 1980 was higher, at $168 in November 2026 dollars."
+  - q: "How many ounces of silver equal one ounce of gold?"
+    a: "One ounce of gold bought 63.9 ounces of silver on average in 2026, close to the 50-year average of 63.1."
 ---
 
 An ounce of silver cost $69.6 on average in 2026 (January to November), the highest of the past 50 years and 15.9 times the

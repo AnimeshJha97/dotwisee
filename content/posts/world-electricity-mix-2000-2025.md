@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2025
 sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/", "https://www.energyinst.org/statistical-review"]
+related: ["solar-share-of-electricity-2025", "coal-power-share-2025", "nuclear-power-share-2025", "electricity-demand-growth-2025"]
+faq:
+  - q: "What is the world's largest source of electricity?"
+    a: "Coal is the world's largest source of electricity, at 33.0% in 2025. Gas is second at 21.8% and hydropower third at 14.0%."
+  - q: "How much of the world's electricity is low-carbon?"
+    a: "Low-carbon sources, meaning renewables and nuclear, made 42.6% of the world's electricity in 2025. Fossil fuels made 57.4%."
 ---
 
 In 2025 wind and solar together made 17.3% of the world's electricity, up from 4.5% ten years earlier

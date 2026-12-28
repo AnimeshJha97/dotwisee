@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/", "https://www.energyinst.org/statistical-review"]
+related: ["world-electricity-mix-2000-2025", "solar-share-of-electricity-2025", "coal-power-share-2025", "electricity-use-per-person-2025"]
+faq:
+  - q: "Which country gets the most of its electricity from nuclear power?"
+    a: "France gets the largest share of its electricity from nuclear power, 68.8% in 2025. Slovakia is close behind at 66.4%."
+  - q: "How many countries use nuclear power?"
+    a: "30 countries in the 2025 data made electricity from nuclear power. 13 of them got a quarter or more of their electricity from it."
 ---
 
 Nuclear plants produced 8.8% of the world's electricity in 2025, about half their 16.6% share in 2000,

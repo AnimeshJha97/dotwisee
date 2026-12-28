@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://github.com/openfootball/worldcup.json"]
+related: ["world-cup-winners-1930-2026", "most-world-cup-goals-by-country"]
+faq:
+  - q: "Which World Cup had the most goals per match?"
+    a: "The 1954 World Cup had the most goals per match, 5.38. The lowest was 1990, with 2.21."
+  - q: "How many goals were scored at the 2026 World Cup?"
+    a: "The 2026 World Cup had 308 goals in 104 matches, an average of 2.96 per game."
 ---
 
 The first 48-team World Cup produced 308 goals in 104 matches in 2026, an average of 2.96

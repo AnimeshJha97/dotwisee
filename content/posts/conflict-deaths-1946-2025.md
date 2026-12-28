@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-type", "https://ucdp.uu.se/"]
+related: ["where-refugees-come-from-2025", "military-spending-by-country-2025", "homicide-rates-2000-2024", "countries-hosting-most-refugees-2025"]
+faq:
+  - q: "Where did the most people die in armed conflicts in 2025?"
+    a: "Ukraine had the most conflict deaths in 2025, at 90,345, followed by Sudan with 75,164. Together they account for 68% of the world total."
+  - q: "What was the deadliest year for armed conflict since 1946?"
+    a: "1994 was the deadliest year on record, with 823,507 deaths. It was the year of the Rwandan genocide."
 ---
 
 Around 245,000 people died in armed conflicts in 2025, up from 187,000 in 2024, according to the

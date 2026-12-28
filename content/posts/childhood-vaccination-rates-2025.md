@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/global-vaccination-coverage", "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/who-unicef-estimates-of-national-immunization-coverage"]
+related: ["measles-cases-1980-2024", "child-mortality-1950-2024", "healthcare-spending-per-person-2000-2023"]
+faq:
+  - q: "Which country has the lowest childhood vaccination rate?"
+    a: "Yemen has the lowest DTP3 vaccination rate, at 39% of one-year-olds in 2025, followed by Papua New Guinea (43%) and the Central African Republic (46%)."
+  - q: "What share of children are vaccinated against measles?"
+    a: "84% of children worldwide got their first measles dose in 2025. Stopping outbreaks takes 95%."
 ---
 85% of one-year-olds worldwide received all three doses of the diphtheria, tetanus and whooping cough
 (DTP3) vaccine in 2025. That is back near the 86% of 2019, after a dip to 81% in 2021.

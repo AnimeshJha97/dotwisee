@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/cumulative-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx"]
+related: ["objects-launched-into-space-2025", "ai-models-by-country-2025", "military-spending-by-country-2025"]
+faq:
+  - q: "How many objects have been launched into space?"
+    a: "24,865 objects were launched into space between 1957 and 2025. 64% of them went up from 2020 onwards."
+  - q: "Which country has launched the most objects into space?"
+    a: "The United States has launched the most objects into space, 15,677 since 1957. Russia follows with 3,914 and China with 1,759."
 ---
 Since Sputnik 1 in 1957, 24,865 objects have been launched into space. 15,829 of them,
 64%, went up in just the last six years, from 2020 to 2025.

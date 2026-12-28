@@ -7,6 +7,14 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/NGDPDPC@WEO", "https://www.imf.org/external/datamapper/LP@WEO"]
+related: ["richest-countries-ppp-2026", "biggest-economies-2026", "income-per-person-growth-since-2000", "income-inequality-gini-by-country"]
+faq:
+  - q: "What is the richest country in the world per person?"
+    a: "Ireland has the highest GDP per person in 2026, at $127,837, among countries with at least 1 million people. Switzerland ($124,478) and Norway ($115,188) follow."
+  - q: "What is the poorest country in the world per person?"
+    a: "Burundi has the lowest GDP per person in 2026, at $510, among countries with at least 1 million people. Yemen ($567) and Malawi ($740) are next."
+  - q: "What is the world average GDP per person?"
+    a: "The world average GDP per person is $15,889 in 2026, according to IMF estimates."
 ---
 
 Ireland has the highest GDP per person in 2026 at $127,837, just ahead of Switzerland ($124,478) and

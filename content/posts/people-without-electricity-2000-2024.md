@@ -8,6 +8,12 @@ kind: "history"
 dataYear: 2024
 art: ["bulb", "plug"]
 sources: ["https://ourworldindata.org/grapher/people-without-electricity-country", "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity", "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"]
+related: ["electricity-use-per-person-2025", "extreme-poverty-by-region-1990-2025", "world-electricity-mix-2000-2025", "human-development-index-2025"]
+faq:
+  - q: "How many people in the world have no electricity?"
+    a: "About 657 million people had no electricity at home in 2024, roughly 1 in 12 people. In 2000 it was 1.34 billion."
+  - q: "Which country has the lowest access to electricity?"
+    a: "South Sudan has the lowest access, with 5.4% of its people having electricity in 2024. Nigeria has the most people without it, 87.3 million."
 ---
 
 About 657 million people had no electricity at home in 2024, roughly 1 in 12 people in the world. In 2000 it was 1.34 billion,

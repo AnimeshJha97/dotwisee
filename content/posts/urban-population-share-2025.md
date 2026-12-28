@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/share-of-population-urban", "https://population.un.org/wup/"]
+related: ["world-population-by-region-1950-2100", "fastest-growing-populations-2026", "people-without-electricity-2000-2024"]
+faq:
+  - q: "What percentage of people live in cities?"
+    a: "57.8% of the world's people lived in cities and towns in 2025, up from 28.8% in 1950."
+  - q: "When did more people start living in cities than in the countryside?"
+    a: "The world became more urban than rural in 2007."
 ---
 57.8% of the world's people lived in cities and towns in 2025, up from 28.8% in 1950. Among the
 30 most populous countries, Japan (92.3%) and Turkey (89.5%) are the most urban,

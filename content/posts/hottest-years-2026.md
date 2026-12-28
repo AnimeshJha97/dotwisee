@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/monthly-temperature-anomalies", "https://climate.copernicus.eu/climate-reanalysis"]
+related: ["countries-warmed-most-since-1950", "wildfire-area-burned-2026", "biggest-co2-emitters-2025"]
+faq:
+  - q: "What is the hottest year on record?"
+    a: "2024 is the warmest on record for January to November, at 0.72°C above the 1991–2020 average. 2026 is second at 0.69°C."
+  - q: "How many of the 10 warmest years are recent?"
+    a: "All of them. Each of the 10 warmest January–November periods since 1940 has come since 2016."
 ---
 
 Yes. From January to November, the world's average surface temperature in 2026 was 0.69°C above the 1991–2020

@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2023
 sources: ["https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita", "https://apps.who.int/nha/database"]
+related: ["life-expectancy-1950-2023", "child-mortality-1950-2024", "childhood-vaccination-rates-2025", "human-development-index-2025"]
+faq:
+  - q: "Which country spends the most on healthcare per person?"
+    a: "The United States spends the most on healthcare per person, at $13,473 in 2023, adjusted for prices. Switzerland ($10,602) and Monaco ($9,797) follow."
+  - q: "How much does the world spend on healthcare per person?"
+    a: "The world spent an average of $1,891 per person on healthcare in 2023, up from $593 in 2000."
 ---
 Countries spent an average of $1,891 per person on healthcare in 2023, adjusted for differences in prices,
 up from $593 in 2000. Among the 30 most populous countries, the United States spent the most at

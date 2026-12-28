@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2020
 sources: ["https://ourworldindata.org/grapher/mean-years-of-schooling-long-run", "https://dataexplorer.wittgensteincentre.org/"]
+related: ["university-degree-share-1970-2020", "pisa-scores-2003-2025", "human-development-index-2025", "women-in-the-workforce-2025"]
+faq:
+  - q: "Which country has the most years of schooling?"
+    a: "Ireland and South Korea have the most schooling of the 146 countries with data, at 13.7 years per adult in 2020. Niger has the least, at 3.0."
+  - q: "How many years do people spend in school on average?"
+    a: "The average person aged 15 to 64 had 8.8 years of schooling in 2020, up from 0.5 years in 1870."
 ---
 The average person aged 15 to 64 had 8.8 years of schooling in 2020. In 1870 it was 0.5 years:
 most people never went to school at all. Among the 30 most populous countries, South Korea (13.7 years) and

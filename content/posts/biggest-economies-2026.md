@@ -7,9 +7,17 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/NGDPD@WEO"]
+related: ["biggest-economies-2031", "richest-countries-gdp-per-person-2026", "fastest-growing-economies-2026", "world-economic-map-1980-2026"]
+faq:
+  - q: "What is the largest economy in the world in 2026?"
+    a: "The United States has the largest economy in 2026, at $32.64 trillion, which is 25.5% of world GDP. China is second at $21.55 trillion."
+  - q: "How many countries have a trillion-dollar economy?"
+    a: "22 countries have economies worth more than $1 trillion in 2026, according to IMF estimates."
+  - q: "What is the total GDP of the world in 2026?"
+    a: "The IMF estimates world GDP at about $128.0 trillion in 2026. The 10 biggest economies produce 66% of it."
 ---
 
-The world's economy will produce about $128.0 trillion of goods and services in 2026, IMF estimates show. The
+The world's economy will produce about $128.0 trillion of goods and services in 2026, IMF estimates show.
 The United States is the biggest at $32.64 trillion, followed by China at $21.55 trillion; together they
 make up 42.3% of the world total.
 

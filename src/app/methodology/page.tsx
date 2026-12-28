@@ -37,8 +37,8 @@ export default function Methodology() {
       <h2>Use of AI tools</h2>
       <p>
         We use software, including AI models, to collect data, run calculations and draft text. Numbers in charts come
-        only from the datasets and the code, never from an AI model&apos;s memory. A person reviews and approves every
-        post before it is published.
+        only from the datasets and the code, never from an AI model&apos;s memory. Automatic checks
+        run on every post before it is published, and an editor reviews posts after they go live.
       </p>
       <h2>Updates</h2>
       <p>

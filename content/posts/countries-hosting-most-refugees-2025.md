@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/refugee-population-by-country-or-territory-of-asylum", "https://www.unhcr.org/refugee-statistics/"]
+related: ["where-refugees-come-from-2025", "where-migrants-live-1990-2024", "conflict-deaths-1946-2025"]
+faq:
+  - q: "Which country hosts the most refugees per person?"
+    a: "Lebanon hosts the most refugees for its size, with 91.5 per 1,000 residents in 2025. Libya (74.1) and Chad (71.5) come next."
+  - q: "How many refugees are there in the world?"
+    a: "28.4 million refugees were living in 176 host countries in 2025, down from 30.9 million in 2024."
 ---
 Germany hosted 2,655,191 refugees in 2025, more than any other country, followed by Turkey
 (2,390,414) and Uganda (1,936,719). In total 28.4 million refugees were living

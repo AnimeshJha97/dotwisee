@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/BCA_NGDPD@WEO", "https://www.imf.org/external/datamapper/BCA@WEO"]
+related: ["biggest-economies-2026", "budget-deficits-2026", "government-debt-by-country-2026"]
+faq:
+  - q: "Which country has the largest trade deficit?"
+    a: "The United States has the largest current account deficit in 2026, at $1,263 billion or 3.9% of GDP. The current account counts trade plus income flows between countries."
+  - q: "Which country has the largest trade surplus?"
+    a: "China has the largest current account surplus in dollars, $863 billion in 2026. Relative to the size of its economy, Taiwan's is the biggest of the 30 largest economies, at 22.0% of GDP."
 ---
 
 Relative to the size of its economy, Taiwan runs the biggest current account surplus of the 30 largest economies in

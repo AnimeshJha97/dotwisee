@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2024
 sources: ["https://ourworldindata.org/grapher/share-of-adults-who-smoke", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/tobacco-control"]
+related: ["alcohol-consumption-2000-2020", "life-expectancy-1950-2023", "adult-obesity-1990-2024"]
+faq:
+  - q: "Which country smokes the most?"
+    a: "East Timor has the highest rate of tobacco use, at 48.8% of adults in 2024, followed by Lebanon at 46.9%. Among the 30 most populous countries, Myanmar is highest at 43.4%."
+  - q: "Is smoking declining worldwide?"
+    a: "Yes. 20.3% of the world's adults used tobacco in 2024, down from 34.8% in 2000, and every continent has fallen."
 ---
 One adult in five (20.3%) used tobacco in 2024, down from 34.8% in 2000. Among the 30 most
 populous countries, rates are highest in Myanmar (43.4%), France (33.6%) and

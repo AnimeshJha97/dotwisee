@@ -18,7 +18,9 @@ export const site = {
   parent: { name: "Arkion Labs", url: "https://arkionlabs.in" },
   // Dotwisee's own pages elsewhere (LinkedIn, X, Pinterest...), comma separated. Listed as
   // `sameAs` in the structured data, so search engines connect them to the site.
-  profiles: urlList(process.env.NEXT_PUBLIC_SITE_PROFILES),
+  // The env var replaces this default, so include LinkedIn when you set it.
+  profiles: urlList(process.env.NEXT_PUBLIC_SITE_PROFILES || "https://www.linkedin.com/company/dotwisee"),
+  linkedin: "https://www.linkedin.com/company/dotwisee",
   // The same for the default author (e.g. their LinkedIn page).
   authorProfiles: urlList(process.env.NEXT_PUBLIC_AUTHOR_PROFILES),
   // Google AdSense: set NEXT_PUBLIC_ADSENSE_CLIENT to "ca-pub-XXXXXXXXXXXXXXXX".

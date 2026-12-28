@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2024
 sources: ["https://ourworldindata.org/grapher/reported-cases-of-measles", "https://immunizationdata.who.int/"]
+related: ["childhood-vaccination-rates-2025", "child-mortality-1950-2024", "healthcare-spending-per-person-2000-2023"]
+faq:
+  - q: "Which country has the most measles cases?"
+    a: "The Democratic Republic of Congo reported the most measles cases in 2024, 311,500. Iraq was second with 32,494."
+  - q: "Are measles cases rising?"
+    a: "Yes, compared with recent years. Reported cases rose from 123,152 in 2021 to 675,533 in 2024, though that is still 82% below 1980."
 ---
 Countries reported 675,533 measles cases to the WHO in 2024, up from a low of 123,152 in 2021.
 That is still 82% below the 3,852,242 cases of 1980, before vaccination spread

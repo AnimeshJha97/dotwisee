@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/military-expenditure-share-gdp", "https://www.sipri.org/databases/milex"]
+related: ["military-spending-by-country-2025", "conflict-deaths-1946-2025", "government-debt-by-country-2026"]
+faq:
+  - q: "Which country spends the largest share of GDP on its military?"
+    a: "Ukraine spends the largest share of GDP on its military, 39.6% in 2025. Algeria (8.8%), Israel (7.8%) and Russia (7.5%) follow."
+  - q: "How many countries spend at least 2% of GDP on defence?"
+    a: "62 of the 141 countries with data spent 2% of GDP or more on their military in 2025. The typical country spent 1.7%."
 ---
 
 Measured against the size of their economies, Ukraine spent the most on its military in 2025 by a wide margin:

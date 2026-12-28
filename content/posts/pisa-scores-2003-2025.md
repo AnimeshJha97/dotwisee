@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-mathematics-scale", "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-reading-scale", "https://www.oecd.org/en/about/programmes/pisa.html"]
+related: ["years-in-school-1870-2020", "university-degree-share-1970-2020", "human-development-index-2025"]
+faq:
+  - q: "Which country has the best PISA scores?"
+    a: "Singapore has the best PISA 2025 scores in both maths (563) and reading (535)."
+  - q: "Are PISA scores falling?"
+    a: "Yes, on average. The OECD average in maths fell 24 points since 2018, to 463. In reading it fell from 485 to 461."
 ---
 Singapore topped the PISA 2025 maths test with a score of 563, ahead of Macao (549)
 and Taiwan (546). All six of the top places went to East Asian countries and economies, and the

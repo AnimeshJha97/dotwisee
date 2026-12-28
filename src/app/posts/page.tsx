@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { PostRow } from "@/components/PostCard";
 import { getAllPosts } from "@/lib/posts";
+import { postList } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -32,10 +33,7 @@ export default function AllPostsPage() {
           "@type": "CollectionPage",
           name: `All ${site.name} charts`,
           url: `${site.url}/posts`,
-          mainEntity: {
-            "@type": "ItemList",
-            itemListElement: posts.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${site.url}/posts/${p.slug}`, name: p.title })),
-          },
+          mainEntity: postList(posts),
         }}
       />
       <header className="mb-8">

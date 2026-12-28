@@ -19,6 +19,10 @@ region: "global"            # target audience region (used by the scheduler, not
 sources: ["https://data.worldbank.org/..."]   # every dataset used
 kind: "current"             # "current" = how things stand now (must use this or last year's data) or "history"
 dataYear: 2026              # year the headline numbers are for; shown as a "2026 data" badge and on the share image
+related: ["slug-one", "slug-two"]   # 2 to 4 closely related posts, linked inside the article (§4b)
+faq:                                # 2 or 3 questions people search for, answered in one or two sentences (§4b)
+  - q: "Which country has the highest average salary?"
+    a: "Switzerland has the highest average salary, at $6,100 a month in 2026."
 # optional:
 updated: "2027-01-15"       # set when the numbers are refreshed; shown under the headline
 author: "Name"              # overrides the site's default byline
@@ -113,6 +117,22 @@ Limits: line charts take at most 8 series (4 or fewer get labels at the line end
 
 See `content/examples/chart-gallery.md` for every type (that folder is never published). The example numbers in
 this guide and the gallery are illustrative only.
+
+## 4b. Questions and related posts
+
+Both sit in the frontmatter and appear after the article text. They help people who arrive from a search, and they
+connect the posts to each other.
+
+**`faq`** (shown as "Common questions"):
+
+- Write the questions people type into Google around the topic, not a repeat of the title: the highest, the lowest,
+  whether it is rising, what a term means, the world average.
+- Answer in the first sentence, name the subject in full ("Norway uses the most electricity per person"), and give the
+  number, unit and year. The answer must make sense when read on its own.
+- Use only numbers that are already in the post's text or charts. `npm run check` rejects any other number.
+
+**`related`** (shown as "Related charts"): slugs of 2 to 4 posts a reader of this one would want next. Choose by
+subject, not only by tag. `npm run check` rejects a slug that doesn't exist.
 
 ## 5. Check before committing
 

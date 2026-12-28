@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/", "https://www.energyinst.org/statistical-review"]
+related: ["world-electricity-mix-2000-2025", "solar-share-of-electricity-2025", "nuclear-power-share-2025", "biggest-co2-emitters-2025"]
+faq:
+  - q: "Which country relies on coal the most for electricity?"
+    a: "Mongolia relies on coal the most, for 85.8% of its electricity in 2025. Among the 30 biggest power producers, South Africa is highest at 81.4%."
+  - q: "How much of the world's electricity comes from coal?"
+    a: "Coal made 33.0% of the world's electricity in 2025, down from 34.1% in 2024. It is still the biggest single source."
 ---
 
 Coal is still the world's biggest single source of electricity: it made 33.0% of all power in 2025, down from

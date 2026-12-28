@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/refugee-population-by-country-or-territory-of-origin", "https://www.unhcr.org/refugee-statistics/"]
+related: ["countries-hosting-most-refugees-2025", "conflict-deaths-1946-2025", "where-migrants-live-1990-2024"]
+faq:
+  - q: "Which country do most refugees come from?"
+    a: "Ukraine is the largest country of origin, with 5,224,131 refugees in 2025. Syria (4,865,764) and Sudan (2,820,737) follow."
+  - q: "Is the number of refugees rising?"
+    a: "Not since 2023. The number peaked at 31.4 million in 2023 and fell to 28.3 million in 2025, but that is still nearly three times the 10.2 million of 2010."
 ---
 28.3 million people were living as refugees outside their home country in 2025, according to UNHCR. 46% of
 them came from three countries: Ukraine (5,224,131), Syria (4,865,764) and

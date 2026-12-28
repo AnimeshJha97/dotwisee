@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2024
 sources: ["https://ourworldindata.org/grapher/child-mortality", "https://childmortality.org/"]
+related: ["childhood-vaccination-rates-2025", "life-expectancy-1950-2023", "births-per-woman-1950-2026", "healthcare-spending-per-person-2000-2023"]
+faq:
+  - q: "Which country has the highest child mortality rate?"
+    a: "Nigeria has the highest child mortality of the 30 most populous countries, with 11.6% of children dying before age five in 2024. Niger (11.1%) and Somalia (10.1%) are also above 10%."
+  - q: "How much has child mortality fallen since 1950?"
+    a: "Child mortality worldwide fell by 85%, from 24.7% of children in 1950 to 3.7% in 2024."
 ---
 In 1950, 24.7% of children worldwide died before their fifth birthday. By 2024 that had fallen to
 3.7%, a drop of 85%. But the gap between countries is still huge:

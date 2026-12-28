@@ -8,6 +8,12 @@ kind: "history"
 dataYear: 2024
 art: ["sun", "globe"]
 sources: ["https://ourworldindata.org/grapher/wheat-yields", "https://ourworldindata.org/grapher/wheat-production", "https://www.fao.org/faostat/en/#data/QCL"]
+related: ["meat-per-person-1961-2024", "world-food-prices-1990-2026", "wildfire-area-burned-2026"]
+faq:
+  - q: "Which country has the highest wheat yield?"
+    a: "New Zealand has the highest wheat yield of the 122 countries with data, at 10.0 tonnes per hectare in 2024. Ireland is second with 8.1."
+  - q: "Which country grows the most wheat?"
+    a: "China grows the most wheat, with a harvest of 140.1 million tonnes in 2024. India is second with 113.3 million and Russia third with 82.6 million."
 ---
 
 The world harvested 3.64 tonnes of wheat from every hectare in 2024, more than three times the 1.09 tonnes of 1961.

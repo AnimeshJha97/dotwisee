@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2023
 sources: ["https://ourworldindata.org/grapher/life-expectancy", "https://population.un.org/wpp/"]
+related: ["healthcare-spending-per-person-2000-2023", "child-mortality-1950-2024", "human-development-index-2025", "smoking-rates-2000-2024"]
+faq:
+  - q: "Which country has the highest life expectancy?"
+    a: "Monaco has the highest life expectancy, at 86.4 years in 2023. Among the 30 most populous countries, Japan leads with 84.7 years."
+  - q: "How did Covid-19 change life expectancy?"
+    a: "World life expectancy fell from 72.6 years in 2019 to 70.9 in 2021. By 2023 it had recovered to 73.2."
 ---
 Life expectancy at birth reached 73.2 years worldwide in 2023, up from 46.4 in 1950. Among the 30
 most populous countries, Japan (84.7) and South Korea (84.3) lead, and

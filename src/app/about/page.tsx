@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ContactEmail } from "@/components/ContactEmail";
+import { JsonLd } from "@/components/JsonLd";
 import { Prose } from "@/components/Prose";
+import { organization, authorNodes } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 export const metadata = {
@@ -12,6 +14,7 @@ export const metadata = {
 export default function About() {
   return (
     <Prose title={`About ${site.name}`} intro="The world, ranked and compared, so everyone can find their place in it.">
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [organization(), ...authorNodes()] }} />
       <p>
         {site.name} publishes short data stories built around one chart. Each one answers a single question, such as
         how much a software engineer earns in 25 countries or who spends the most on defence per person, and shows
@@ -30,8 +33,8 @@ export default function About() {
           Charts are drawn from the data in code, and the numbers are also shown as a table, so you can check them.
         </li>
         <li>
-          We use software, including AI tools, to gather data and draft posts. A person reviews and approves every
-          post before it goes live. Read the full <Link href="/methodology">methodology</Link>.
+          We use software, including AI tools, to gather data and draft posts. Automatic checks run on every
+          post before it goes live, and an editor reviews posts after they are published. Read the full <Link href="/methodology">methodology</Link>.
         </li>
         <li>
           When we get something wrong, we fix it and say so on our <Link href="/corrections">corrections</Link> page.

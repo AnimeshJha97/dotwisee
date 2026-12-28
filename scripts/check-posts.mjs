@@ -62,6 +62,33 @@ for (const f of files) {
       if (dy < now - 1 && dy >= year - 1) warnings.push(`${where}: uses ${dy} data, which is now out of date; refresh it with newer data`);
     }
   }
+  // Related links and questions (SEO). Every number in an answer must already be in the post, so answers
+  // can't introduce a figure that didn't come from the data. See docs/POSTING.md §4b.
+  const related = data.related ?? [];
+  if (!Array.isArray(related)) problems.push(`${where}: related must be a list of post slugs`);
+  else {
+    for (const r of related.map(String)) {
+      if (r === slug) problems.push(`${where}: related lists the post itself`);
+      else if (!fs.existsSync(path.join(dir, `${r}.md`))) problems.push(`${where}: related post "${r}" does not exist`);
+    }
+    if (isDataPost && related.length < 2) warnings.push(`${where}: list 2 to 4 related posts in related:`);
+  }
+  const faq = data.faq ?? [];
+  if (!Array.isArray(faq)) problems.push(`${where}: faq must be a list of { q, a }`);
+  else {
+    const numbers = (s) => (String(s).match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map((n) => Number(n.replace(/,/g, "")));
+    const known = new Set(numbers(`${data.title} ${data.summary} ${content}`));
+    for (const f of faq) {
+      if (!f?.q || !f?.a) {
+        problems.push(`${where}: every faq entry needs q and a`);
+        continue;
+      }
+      if (!String(f.q).trim().endsWith("?")) problems.push(`${where}: faq question should end with "?": ${f.q}`);
+      const unknown = numbers(f.a).filter((n) => !known.has(n));
+      if (unknown.length) problems.push(`${where}: faq answer to "${f.q}" uses ${unknown.join(", ")}, which is not in the post. Use only numbers from the post's text or charts`);
+    }
+    if (isDataPost && faq.length < 2) warnings.push(`${where}: answer 2 or 3 common questions in faq:`);
+  }
   if (data.image && !/^(\/|https:\/\/)/.test(String(data.image))) problems.push(`${where}: image must be a /path in public/ or an https URL`);
   if (data.title) {
     const key = String(data.title).toLowerCase().trim();

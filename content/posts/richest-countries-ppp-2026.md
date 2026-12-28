@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/PPPPC@WEO", "https://www.imf.org/external/datamapper/NGDPDPC@WEO"]
+related: ["richest-countries-gdp-per-person-2026", "world-economic-map-1980-2026", "human-development-index-2025", "labor-productivity-per-hour-1950-2023"]
+faq:
+  - q: "Which country is the richest after adjusting for prices?"
+    a: "Singapore is the richest country after adjusting for prices, at $176,927 per person in 2026. Ireland ($149,642) and Norway ($116,169) follow."
+  - q: "What does PPP mean?"
+    a: "PPP stands for purchasing power parity. It adjusts incomes for how much things cost in each country, so the same amount buys the same goods everywhere."
 ---
 
 Once you account for how much things cost in each country, Singapore is the richest country in 2026 with $176,927
@@ -58,7 +64,7 @@ data:
 - Prices matter most in poorer and cheaper places. Among the top 30, Guyana's figure is
   2.6 times its dollar income, while Israel, an expensive
   country, gets 0.8 times.
-- China, with $31,786 per person, ranks 62th of 153 countries.
+- China, with $31,786 per person, ranks 62nd of 153 countries.
 - The lowest figure is Burundi's $1,036.
 
 ## How we made this

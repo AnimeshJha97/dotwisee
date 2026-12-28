@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/female-labor-force-participation-rates", "https://ilostat.ilo.org/"]
+related: ["unemployment-rate-by-country-2026", "births-per-woman-2026", "hours-worked-per-year-1950-2023", "years-in-school-1870-2020"]
+faq:
+  - q: "Which country has the most women in the workforce?"
+    a: "Madagascar has the highest share, with 82.9% of women aged 15 and over working or looking for work in 2025. Among the 30 most populous countries, Nigeria leads at 80.7%."
+  - q: "Which country has the fewest women in the workforce?"
+    a: "Yemen has the lowest share, at 4.7% of women in 2025, followed by Afghanistan (5.1%) and Iraq (10.9%)."
 ---
 48.9% of women aged 15 and over were in the labour force in 2025, meaning they were working or looking for
 work. Among the 30 most populous countries, the share is highest in Nigeria (80.7%) and

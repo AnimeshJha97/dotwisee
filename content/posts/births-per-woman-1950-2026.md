@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/fertility-rate-with-projections", "https://population.un.org/wpp/"]
+related: ["births-per-woman-2026", "world-population-by-region-1950-2100", "shrinking-populations-2026", "child-mortality-1950-2024"]
+faq:
+  - q: "How much has the world fertility rate fallen since 1950?"
+    a: "The world fertility rate fell from 4.85 children per woman in 1950 to a projected 2.23 in 2026, less than half as many."
+  - q: "Which region has the highest fertility rate?"
+    a: "Africa has the highest fertility rate, at 3.89 children per woman in 2026, down from 6.52 in 1950. Europe has the lowest, at 1.41."
 ---
 
 The average woman in 1950 had 4.85 children. In 2026 the UN projects 2.23, less than half as many.

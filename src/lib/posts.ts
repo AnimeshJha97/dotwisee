@@ -27,6 +27,12 @@ export type PostMeta = {
   /** Year the headline numbers are for, e.g. 2025. Shown as a "2025 data" badge. */
   dataYear?: number;
   draft: boolean;
+  /** Hand-picked slugs of closely related posts, from `related:`. Linked inside the article. */
+  related: string[];
+  /** Questions readers search for, answered in one or two sentences, from `faq:`. */
+  faq: { q: string; a: string }[];
+  /** Every chart in the post, in order. */
+  charts: ChartSpec[];
   /** First chart in the post, used for the card preview. */
   chart?: ChartSpec;
   /** The first chart, rendered. Shown right under the headline and on the homepage. */
@@ -37,6 +43,11 @@ export type PostMeta = {
 };
 
 export type Post = PostMeta & { html: string };
+
+/** Anchor for a question heading, e.g. "Which country…?" → "which-country". */
+export function questionId(q: string): string {
+  return q.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
 
 export function normaliseTag(t: string): string {
   return t.trim().toLowerCase().replace(/\s+/g, "-");
@@ -107,6 +118,11 @@ function readPostFile(dir: string, file: string): Parsed {
       kind: data.kind === "current" || data.kind === "history" ? data.kind : undefined,
       dataYear: Number.isInteger(Number(data.dataYear)) && data.dataYear ? Number(data.dataYear) : undefined,
       draft: data.draft === true,
+      related: Array.isArray(data.related) ? data.related.map(String) : [],
+      faq: Array.isArray(data.faq)
+        ? data.faq.filter((f) => f?.q && f?.a).map((f) => ({ q: String(f.q), a: String(f.a) }))
+        : [],
+      charts,
       chart: charts[0],
       leadChartHtml: lead,
       sample: dir === EXAMPLES_DIR,
@@ -159,10 +175,16 @@ export function getAllTags(): string[] {
   return [...new Set(getAllPosts().flatMap((p) => p.tags))].sort();
 }
 
-/** Posts sharing the most tags with this one, then the newest. */
+/** The post's own `related:` picks, in order, leaving out any that aren't published. */
+export function getPicked(post: PostMeta): PostMeta[] {
+  const all = getAllPosts();
+  return post.related.flatMap((slug) => all.find((p) => p.slug === slug && p.slug !== post.slug) ?? []);
+}
+
+/** Posts sharing the most tags with this one, then the newest. Leaves out the ones already linked in the article. */
 export function getRelated(post: PostMeta, n = 3): PostMeta[] {
   return getAllPosts()
-    .filter((p) => p.slug !== post.slug)
+    .filter((p) => p.slug !== post.slug && !post.related.includes(p.slug))
     .map((p) => ({ p, score: p.tags.filter((t) => post.tags.includes(t)).length }))
     .sort((a, b) => b.score - a.score || (a.p.date < b.p.date ? 1 : -1))
     .slice(0, n)

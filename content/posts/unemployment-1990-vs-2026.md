@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/LUR@WEO", "https://www.imf.org/en/Publications/WEO"]
+related: ["unemployment-rate-by-country-2026", "women-in-the-workforce-2025", "hours-worked-per-year-1950-2023"]
+faq:
+  - q: "Is unemployment lower than it was in 1990?"
+    a: "In most big economies, yes. Unemployment is lower in 2026 than in 1990 in 17 of the 30 biggest economies with data, and higher in 11."
+  - q: "Where has unemployment fallen the most since 1990?"
+    a: "Ireland's unemployment rate fell the most, from 17.2% in 1990 to 5.0% in 2026. Vietnam's fell from 12.3% to 2.1%."
 ---
 Unemployment is lower in 2026 than in 1990 in 17 of the 30 biggest economies with data for both years,
 and higher in 11. The biggest fall was in Ireland, from 17.2% to 5.0%, and the

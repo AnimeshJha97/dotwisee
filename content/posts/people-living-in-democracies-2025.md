@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/people-living-in-democracies-autocracies", "https://www.v-dem.net/"]
+related: ["electoral-democracy-score-2025", "world-population-by-region-1950-2100", "conflict-deaths-1946-2025"]
+faq:
+  - q: "What percentage of the world lives in a democracy?"
+    a: "26.5% of the world's people, or 2.18 billion, lived in a democracy in 2025. 73.5% lived in an autocracy."
+  - q: "When did the share of people living in democracies peak?"
+    a: "It peaked in 2001, when 53.5% of the world's people lived in a democracy. The share is now about half of that."
 ---
 In 2025, 2.18 billion people, 26.5% of the world, lived in a democracy. Only 7.5%
 lived in a liberal democracy, down from 11.2% a year earlier, while 73.5% lived in

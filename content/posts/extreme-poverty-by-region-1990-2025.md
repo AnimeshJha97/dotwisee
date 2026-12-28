@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty", "https://pip.worldbank.org/"]
+related: ["income-inequality-gini-by-country", "income-per-person-growth-since-2000", "people-without-electricity-2000-2024", "richest-countries-gdp-per-person-2026"]
+faq:
+  - q: "How many people in the world live in extreme poverty?"
+    a: "9.9% of the world's people lived in extreme poverty in 2025, on less than $3 a day. In 1990 it was 43.4%."
+  - q: "Which region has the most extreme poverty?"
+    a: "Sub-Saharan Africa has the highest rate of extreme poverty, at 44.1% of its people in 2025. East Asia and the Pacific made the fastest progress, from 67.0% in 1990 to 1.7%."
 ---
 In 2025, 9.9% of the world's people lived in extreme poverty, on less than $3 a day. In 1990 it was
 43.4%. The fall was fastest in East Asia and the Pacific, from 67.0% to 1.7%, while

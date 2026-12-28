@@ -7,6 +7,12 @@ region: "global"
 kind: "history"
 dataYear: 2023
 sources: ["https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable", "https://www.rug.nl/ggdc/productivity/pwt/"]
+related: ["hours-worked-per-year-1950-2023", "richest-countries-ppp-2026", "university-degree-share-1970-2020", "unemployment-rate-by-country-2026"]
+faq:
+  - q: "Which country has the most productive workers?"
+    a: "Ireland has the highest output per hour worked, at $158.2 in 2023, though multinational profits inflate its figure. Norway is second at $130.1."
+  - q: "How much does an hour of work produce?"
+    a: "An hour of work produces about $17.7 in the middle of the 30 most populous countries. It ranges from $1.8 in the Democratic Republic of Congo to $83.5 in the United States."
 ---
 An hour of work in the United States produced $83.5 of goods and services in 2023, adjusted for prices, the
 most among the 30 most populous countries. Germany ($82.5) and France ($77.7) are close

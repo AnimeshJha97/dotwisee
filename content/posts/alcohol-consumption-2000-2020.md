@@ -7,6 +7,14 @@ region: "global"
 kind: "history"
 dataYear: 2020
 sources: ["https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol", "https://www.who.int/data/gho/data/themes/global-information-system-on-alcohol-and-health"]
+related: ["smoking-rates-2000-2024", "life-expectancy-1950-2023", "adult-obesity-1990-2024", "happiest-countries-2025"]
+faq:
+  - q: "Which country drinks the most alcohol?"
+    a: "Romania drank the most alcohol per person in 2020, at 16.8 litres of pure alcohol, followed by Georgia (14.4) and Latvia (12.9). Among the 30 most populous countries, Germany leads with 11.8 litres."
+  - q: "Which countries drink the least alcohol?"
+    a: "Egypt, Bangladesh, Pakistan and Indonesia have some of the lowest recorded drinking, at about 0.1 litres of pure alcohol per person a year."
+  - q: "Are people drinking less alcohol than before?"
+    a: "Slightly. The world average was 5.1 litres of pure alcohol per person in 2000 and 4.9 litres in 2020."
 ---
 The average person aged 15 and over drank 4.9 litres of pure alcohol in 2020, about the same as the
 5.1 litres of 2000. Among the 30 most populous countries, Germany (11.8 litres),

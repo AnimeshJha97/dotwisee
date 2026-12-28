@@ -7,6 +7,14 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/fertility-rate-with-projections", "https://population.un.org/wpp/"]
+related: ["births-per-woman-1950-2026", "shrinking-populations-2026", "fastest-growing-populations-2026", "women-in-the-workforce-2025"]
+faq:
+  - q: "Which country has the lowest birth rate in 2026?"
+    a: "Hong Kong has the lowest fertility rate of all places with at least 1 million people, at 0.75 children per woman. Among the 30 most populous countries, China is lowest at 1.03."
+  - q: "Which country has the highest fertility rate?"
+    a: "Chad has the highest fertility rate of countries with at least 1 million people, at 5.84 children per woman. The Democratic Republic of Congo is close behind at 5.8."
+  - q: "What fertility rate keeps a population stable?"
+    a: "About 2.1 children per woman keeps a population stable in the long run without migration. 72% of the world's people live in countries below that level."
 ---
 
 At 2026's birth rates, the average woman worldwide would have 2.23 children, the UN projects. In

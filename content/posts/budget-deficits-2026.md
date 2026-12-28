@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2026
 sources: ["https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO"]
+related: ["government-debt-by-country-2026", "trade-surpluses-deficits-2026", "biggest-economies-2026", "inflation-by-country-2026"]
+faq:
+  - q: "Which country has the largest budget deficit?"
+    a: "The United States has the largest budget deficit of the 30 biggest economies in 2026, at 8.5% of GDP. Brazil (8.1%) and China (8.0%) come next."
+  - q: "Which countries have a budget surplus in 2026?"
+    a: "Norway has the biggest surplus of the 30 biggest economies, at 13.5% of GDP. Singapore, the United Arab Emirates, Ireland, Argentina and Taiwan also run surpluses."
 ---
 
 Among the 30 biggest economies, the United States runs the largest government budget deficit in 2026, spending 8.5% of

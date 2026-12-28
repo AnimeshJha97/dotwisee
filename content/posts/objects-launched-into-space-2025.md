@@ -7,6 +7,12 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx"]
+related: ["objects-in-space-1957-2025", "ai-models-by-country-2025", "military-spending-by-country-2025"]
+faq:
+  - q: "How many satellites and other objects were launched in 2025?"
+    a: "4,510 objects were launched into space in 2025, up from 2,849 in 2024."
+  - q: "Which country launched the most objects into space in 2025?"
+    a: "The United States launched the most, 3,708 objects or 82% of the world total. China launched 374 and Russia 89."
 ---
 4,510 objects were launched into space in 2025, up from 2,849 in 2024 and 222
 in 2015. The United States accounted for 3,708 of them, 82% of the world total,
@@ -54,7 +60,7 @@ data:
 
 - 47 countries registered at least one launched object in 2025; 12 of them launched exactly one.
 - All countries other than the United States together launched 802 objects.
-- Yearly launches have grown 20.315315315315317 times since 2015, driven by large constellations of small internet satellites.
+- Yearly launches have grown about 20 times since 2015, driven by large constellations of small internet satellites.
 - Smaller countries such as Finland, Luxembourg and Rwanda appear because companies or agencies there register their own satellites.
 
 ## How we made this

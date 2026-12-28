@@ -7,11 +7,19 @@ region: "global"
 kind: "current"
 dataYear: 2025
 sources: ["https://ourworldindata.org/grapher/annual-co2-emissions-per-country", "https://globalcarbonbudget.org/"]
+related: ["co2-per-person-2025", "cumulative-co2-emissions-1750-2025", "coal-power-share-2025", "countries-warmed-most-since-1950"]
+faq:
+  - q: "Which country emits the most CO2?"
+    a: "China emits the most CO2, 12,417 million tonnes in 2025, or 32% of the world total. The United States is second with 5,036 million tonnes and India third with 3,203 million."
+  - q: "Are global CO2 emissions still rising?"
+    a: "Yes. The world emitted 39.0 billion tonnes of CO2 in 2025, 0.9% more than in 2024 and 71% more than in 1990."
+  - q: "How much of the world's CO2 comes from the top 10 emitters?"
+    a: "The 10 biggest emitters produce 69% of the world's CO2 from fossil fuels and industry. China and the United States alone produce 45%."
 ---
 
 Burning fossil fuels and making cement released 39.0 billion tonnes of CO2 in 2025, 0.9% more
 than in 2024. China emitted the most, 12,417 million tonnes (32% of the world), followed by the
-The United States (5,036Mt) and India (3,203Mt).
+United States (5,036Mt) and India (3,203Mt).
 
 ```chart
 type: bar

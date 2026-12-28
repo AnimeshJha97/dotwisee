@@ -77,6 +77,8 @@ on its own, and when in doubt it should skip a day rather than publish something
      `highlight: []`. A second chart can show the world or the regions over time (`line`).
    - 3–5 bullet takeaways, each with a number from the data.
    - `## How we made this`: source, year, filters, calculations, licence.
+   - In the frontmatter, `faq:` with 2 or 3 questions and `related:` with 2 to 4 existing posts (`docs/POSTING.md` §4b).
+     Every number in an answer must already be in the post.
 3. Plain, friendly English for a general reader. No hype, no claims the data doesn't show, no investment, medical
    or legal advice.
 

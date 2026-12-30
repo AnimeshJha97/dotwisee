@@ -15,6 +15,11 @@ const warnings = [];
 const slugRe = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const dateRe = /^\d{4}-\d{2}-\d{2}$/;
 const titles = new Map();
+// Hard rule (Animesh, 30 Dec 2026): every data post published from this date on, current or history, must run up to
+// the current year. Older posts keep the rule they were published under.
+const LATEST_RULE_FROM = "2026-12-31";
+/** Oldest acceptable data year for a post published on `day` ("YYYY-MM-DD"). January to March may still use last year. */
+const requiredYear = (day) => Number(day.slice(0, 4)) - (Number(day.slice(5, 7)) <= 3 ? 1 : 0);
 const artNames = new Set(["none", ...fs.readdirSync(path.join(process.cwd(), "src", "art")).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4))]);
 
 for (const f of files) {
@@ -50,6 +55,21 @@ for (const f of files) {
   // latest data: the publish year, or at the oldest the year before (the newest full year most sources have).
   // Older data is rejected. See docs/DAILY_TASK.md §0.
   const isDataPost = Array.isArray(data.sources) && data.sources.length > 0;
+  const published = d(data.updated || data.date);
+  if (isDataPost && dateRe.test(published) && published >= LATEST_RULE_FROM) {
+    const need = requiredYear(published);
+    const dy = Number(data.dataYear);
+    if (Number.isInteger(dy) && dy < need) problems.push(`${where}: old data: a post published on ${published} needs data up to ${need}, not ${dy}, whether it is current or history. Find a source that has ${need} (python3 data/_lib/newest.py <owid-slug>), or pick another topic`);
+    // dataYear is typed by hand, so compare it with the year the fetch script computed.
+    let computed;
+    try {
+      computed = Number(JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", slug, "chart.json"), "utf8")).year);
+    } catch {
+      computed = NaN;
+    }
+    if (!Number.isInteger(computed)) problems.push(`${where}: data/${slug}/chart.json must exist and have a "year" (the newest year in the data), so the data year can be verified`);
+    else if (computed !== dy) problems.push(`${where}: dataYear is ${dy} but the newest year in data/${slug}/chart.json is ${computed}`);
+  }
   if (isDataPost) {
     const year = Number(d(data.updated || data.date).slice(0, 4));
     const dy = Number(data.dataYear);

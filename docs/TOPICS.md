@@ -1,6 +1,6 @@
 # Topic queue
 
-80 topics planned on 20 Dec 2026 for global readers. The daily task (docs/DAILY_TASK.md §1) takes the first
+80 topics planned on 20 Dec 2026 for global readers, and #84 to #101 added on 30 Dec 2026, all checked to have 2026 data. The daily task (docs/DAILY_TASK.md §1) takes the first
 unticked topic from the top, posts it, and ticks it in the same commit with the post's slug:
 `- [x] 21. Is 2026 among the hottest years on record? (current, 2026 (to Nov)) → hottest-years-2026`.
 
@@ -9,8 +9,10 @@ about the world, charts show 20 to 30 countries, and the first chart sets `highl
 leader only). Topics marked **Check** need the noted source or licence confirmed while fetching; if the check
 fails, leave the box unticked, add `(skipped <date>: <reason>)` to the line, and take the next topic.
 
-Kind and data year are the plan; the dataset decides. If a current topic's newest year is older than last year,
-make it a history post or skip it (§0 of DAILY_TASK.md).
+Kind and data year are the plan; the dataset decides. **Every topic, current or history, must reach the current year**
+(Animesh, 30 Dec 2026; §0 of DAILY_TASK.md). If the data stops earlier, find a newer source or skip the topic; don't
+turn it into a history post that ends in an old year. The skipped topics below planned with 2024 or 2025 data stay
+skipped until this year's data is out.
 
 Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 
@@ -99,3 +101,21 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 81. Human Development Index by country (current, 2025). Source: UNDP Human Development Report via OWID. → human-development-index-2025
 - [x] 82. Women in parliament by country (current, 2025). Source: V-Dem via OWID. → women-in-parliament-2025
 - [x] 83. The most forested countries (current, 2025). Source: FAO Forest Resources Assessment 2025 via OWID. → forest-area-by-country-2025
+- [ ] 84. Interest rates around the world (current, December 2026). Source: BIS via DataHub (datasets/central-bank-policy-rates, `data/latest.csv`, CC BY 4.0). Use only central banks still reporting in the newest month.
+- [ ] 85. The cheapest and most expensive countries to live in (current, 2026). Source: IMF WEO, price level = NGDPD / PPPGDP. IMF estimate for 2026. Say it compares prices, not wages.
+- [ ] 86. How long people live, by country (current, 2026). Source: UN WPP via OWID (life-expectancy-at-birth-including-the-un-projections, projected column). UN projection: say so.
+- [ ] 87. Where war has killed the most people in 2026 (current, 2026 so far). Source: UCDP via OWID (deaths-in-armed-conflicts-by-country). **Check:** the 2026 figures cover part of the year; find which months in OWID's notes and state them, or skip.
+- [ ] 88. The oldest and youngest countries: median age (current, 2026). Source: UN WPP via OWID (median-age, projected column).
+- [ ] 89. Oil prices: the biggest highs and crashes (history, 1987-2026). Source: EIA via DataHub (datasets/oil-prices, Brent monthly, public domain).
+- [ ] 90. How much governments collect: revenue as a share of GDP (current, 2026). Source: IMF Fiscal Monitor (GGR_G01_GDP_PT).
+- [ ] 91. Where 2026 was hotter than normal, by country (current, January to November 2026). Source: Copernicus ERA5 via OWID (country-level-monthly-temperature-anomalies). Compare the same months.
+- [ ] 92. The most crowded countries: people per km2 (current, 2026). Source: UN WPP and FAO via OWID (population-density). UN projection. Replaces #42.
+- [ ] 93. Countries with the most wildfires (current, 2026 so far). Source: GWIS via OWID (annual-number-of-fires). State the last update date.
+- [ ] 94. The biggest government spenders (current, 2026). Source: IMF Fiscal Monitor (G_X_G01_GDP_PT), share of GDP.
+- [ ] 95. Countries where deaths outnumber births (current, 2026). Source: UN WPP via OWID (births-and-deaths-projected-to-2100).
+- [ ] 96. CO2 in the air, 1958 to 2026 (history, 1958-2026). Source: NOAA via DataHub (datasets/co2-ppm, public domain).
+- [ ] 97. Where one in four people is over 65 (current, 2026). Source: UN WPP via OWID (population-by-age-group-with-projections). Let the data set the headline.
+- [ ] 98. Natural gas prices, 1997 to 2026 (history, 1997-2026). Source: EIA via DataHub (datasets/natural-gas, US Henry Hub price, public domain).
+- [ ] 99. The most populous countries (current, 2026). Source: UN WPP via OWID (population-with-un-projections, projected column).
+- [ ] 100. Nuclear warheads by country (history, 1945-2026). Source: Federation of American Scientists via OWID (nuclear-warhead-stockpiles). Only 9 or 10 countries.
+- [ ] 101. The countries with the most children (current, 2026). Source: UN WPP via OWID (population-by-age-group-with-projections, under 15).

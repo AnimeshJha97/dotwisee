@@ -86,19 +86,19 @@ collections:
         name: kind
         widget: select
         options:
-          - { label: "Current facts (must use this or last year's data)", value: current }
-          - { label: "History (how something changed over time)", value: history }
+          - { label: "Current facts (must use this year's data)", value: current }
+          - { label: "History (change over time, up to this year)", value: history }
         default: current
         hint: >
-          Current-facts posts with older data are rejected. Example: in 2026, electricity use per person needs 2026
-          figures, or 2025 if no source has 2026 yet. Never 2024.
+          Both kinds must reach the current year: in 2026, the newest numbers must be for 2026. Only January to March
+          may still use last year's data.
       - label: Data year
         name: dataYear
         widget: number
         value_type: int
         min: 1900
         max: 2100
-        hint: The year the headline numbers are for. Shown as a "2025 data" badge and on the share image; put it in a current post's title.
+        hint: The year the headline numbers are for. Shown as a "2026 data" badge and on the share image; put it in a current post's title.
       - label: Sources
         name: sources
         widget: list

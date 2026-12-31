@@ -73,17 +73,17 @@ highlight: []
 source: "Copernicus ERA5, via Our World in Data"
 sourceUrl: "https://ourworldindata.org/grapher/monthly-temperature-anomalies"
 data:
-  - ["January", 0.51]
-  - ["February", 0.53]
-  - ["March", 0.53]
-  - ["April", 0.52]
+  - ["Jan", 0.51]
+  - ["Feb", 0.53]
+  - ["Mar", 0.53]
+  - ["Apr", 0.52]
   - ["May", 0.55]
-  - ["June", 0.56]
-  - ["July", 0.67]
-  - ["August", 0.84]
-  - ["September", 0.82]
-  - ["October", 0.9]
-  - ["November", 1.16]
+  - ["Jun", 0.56]
+  - ["Jul", 0.67]
+  - ["Aug", 0.84]
+  - ["Sep", 0.82]
+  - ["Oct", 0.9]
+  - ["Nov", 1.16]
 ```
 
 The year began quietly by recent standards. January and February were each only the 5th-warmest on record for their month. By the

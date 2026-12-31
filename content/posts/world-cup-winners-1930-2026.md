@@ -68,28 +68,28 @@ data:
 | Year | Champion | Runner-up | Final score |
 | --- | --- | --- | --- |
 | 1930 | Uruguay | Argentina | 4–2 |
-| 1934 | Italy | Czechoslovakia | 2–1 (after extra time) |
+| 1934 | Italy | Czechoslovakia | 2–1 (extra time) |
 | 1938 | Italy | Hungary | 4–2 |
 | 1950 | Uruguay | Brazil | Final group, no final played |
 | 1954 | Germany | Hungary | 3–2 |
 | 1958 | Brazil | Sweden | 5–2 |
 | 1962 | Brazil | Czechoslovakia | 3–1 |
-| 1966 | England | Germany | 4–2 (after extra time) |
+| 1966 | England | Germany | 4–2 (extra time) |
 | 1970 | Brazil | Italy | 4–1 |
 | 1974 | Germany | Netherlands | 2–1 |
-| 1978 | Argentina | Netherlands | 3–1 (after extra time) |
+| 1978 | Argentina | Netherlands | 3–1 (extra time) |
 | 1982 | Italy | Germany | 3–1 |
 | 1986 | Argentina | Germany | 3–2 |
 | 1990 | Germany | Argentina | 1–0 |
-| 1994 | Brazil | Italy | 0–0 (on penalties) |
+| 1994 | Brazil | Italy | 0–0 (penalties) |
 | 1998 | France | Brazil | 3–0 |
 | 2002 | Brazil | Germany | 2–0 |
-| 2006 | Italy | France | 1–1 (on penalties) |
-| 2010 | Spain | Netherlands | 1–0 (after extra time) |
-| 2014 | Germany | Argentina | 1–0 (after extra time) |
+| 2006 | Italy | France | 1–1 (penalties) |
+| 2010 | Spain | Netherlands | 1–0 (extra time) |
+| 2014 | Germany | Argentina | 1–0 (extra time) |
 | 2018 | France | Croatia | 4–2 |
-| 2022 | Argentina | France | 3–3 (on penalties) |
-| 2026 | Spain | Argentina | 1–0 (after extra time) |
+| 2022 | Argentina | France | 3–3 (penalties) |
+| 2026 | Spain | Argentina | 1–0 (extra time) |
 
 Four of the last five finals needed extra time or penalties. Before 2006 that had happened only four times in 17 tournaments.
 

@@ -108,6 +108,78 @@ data:
   - ["Russia", -8]
 ```
 
+## Half of the growth comes from three countries
+
+The world economy is forecast to gain about $33.7 trillion between 2026 and 2031. The United States supplies 21.7% of that, China 20.8% and India
+8.0%. Together that is about half of the total. No other country adds as much as 4%.
+
+So the big names matter most even when they grow slowly. The American economy is expected to add $7.3 trillion in five years, which is more than the whole
+German economy is worth today.
+
+## How much of this is real?
+
+Growth in dollars mixes three things: producing more, higher prices and exchange rates. Only the first makes a country better off. Taking out the
+other two changes the picture.
+
+```chart
+type: bar
+title: "Expected real growth, 2026 to 2031"
+subtitle: "Total growth in output after inflation, %, the 30 biggest economies of 2031"
+suffix: "%"
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+data:
+  - ["India", 39]
+  - ["Vietnam", 35]
+  - ["United Arab Emirates", 31]
+  - ["Indonesia", 29]
+  - ["Saudi Arabia", 25]
+  - ["Turkey", 21]
+  - ["China", 20]
+  - ["Israel", 20]
+  - ["Argentina", 19]
+  - ["Taiwan", 16]
+  - ["Ireland", 14]
+  - ["Singapore", 14]
+  - ["Poland", 13]
+  - ["Brazil", 12]
+  - ["South Korea", 11]
+  - ["Mexico", 11]
+  - ["United States", 10]
+  - ["Australia", 10]
+  - ["Sweden", 10]
+  - ["Canada", 9]
+  - ["Spain", 9]
+  - ["Switzerland", 8]
+  - ["United Kingdom", 7]
+  - ["Netherlands", 7]
+  - ["Belgium", 6]
+  - ["France", 5]
+  - ["Russia", 5]
+  - ["Germany", 4]
+  - ["Japan", 3]
+  - ["Italy", 3]
+```
+
+India still comes first, with output forecast to rise 39% in five years, ahead of Vietnam (35%). The big change is in Europe. The United Kingdom gains 28% in dollars but only
+7% in real terms, and Germany 15% against 4%.
+
+Russia is the odd one out. Its economy is expected to shrink 8% in dollars while producing 5% more, which points to a weaker rouble.
+Falling from 8th to 13th place says more about its currency than its output.
+
+## A bigger economy isn't a richer one
+
+India is forecast to be the third-largest economy in 2031, but with about $4,390 per person it would still be among the poorest in the top 30. Germany,
+which it overtakes, is expected to have many times that. Size decides a country's weight in the world. Output per person says more about daily life.
+
+Taiwan and South Korea are the ones to watch on that second measure. Both are forecast to reach about $60,000 per person, from around $44,000 now.
+
+## How far to trust a five-year forecast
+
+Treat the order as a reasonable guess and the exact figures as rough. The IMF updates its outlook twice a year, and wars, oil prices and currency swings have upset many earlier forecasts. The
+places closest together in the ranking are the most likely to swap.
+
 ## How we made this
 
 We used the IMF's GDP in current US dollars (`NGDPD`) from the World Economic Outlook, downloaded from the IMF DataMapper
@@ -117,3 +189,5 @@ inflation can rise in this ranking even if its real growth is slow. We ranked co
 2031 value; the rank changes compare with each country's rank in 2026.
 
 The code is in `data/biggest-economies-2031/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+Real growth chains the IMF's yearly growth forecasts (`NGDP_RPCH`) for 2027 to 2031. The code is in `data/insights/economy_imf.py`.

@@ -67,6 +67,64 @@ data:
 - China, with $31,786 per person, ranks 62nd of 153 countries.
 - The lowest figure is Burundi's $1,036.
 
+## Where does a dollar go furthest?
+
+The gap between the two measures is useful in itself. Divide a country's PPP figure by its dollar figure and you get a rough
+guide to how cheap it is. A result of 4 means that a dollar changed into local money buys about four times as much as it would in the
+United States.
+
+```chart
+type: bar
+title: "Where a dollar stretches furthest, 2026"
+subtitle: "How many times more a dollar buys than in the United States"
+suffix: "x"
+decimals: 1
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/PPPPC@WEO"
+data:
+  - ["Nigeria", 6.31]
+  - ["Egypt", 5.87]
+  - ["Iran", 5.68]
+  - ["Laos", 5.17]
+  - ["India", 4.73]
+  - ["Ethiopia", 4.42]
+  - ["Sudan", 4.32]
+  - ["Nepal", 4.3]
+  - ["Sierra Leone", 4.15]
+  - ["Pakistan", 4.01]
+  - ["Vietnam", 3.8]
+  - ["Gambia", 3.77]
+  - ["Bangladesh", 3.77]
+  - ["Indonesia", 3.7]
+  - ["Rwanda", 3.61]
+```
+
+Nigeria comes first at 6.3 times, followed by Egypt (5.9) and Iran (5.7). Low wages keep local services cheap in poorer countries, but that
+isn't the whole story. The currencies of all three have lost a lot of value, which makes everything priced in local money look cheap from outside. It
+doesn't feel cheap to people who are paid in that money.
+
+At the other end, only a handful of places are as expensive as the United States or more so. Switzerland (0.86) and Israel (0.83) cost
+the most, and Australia is level.
+
+## Who moves up when prices are counted?
+
+Egypt gains 28 places, from 102nd to 74th, and India gains 20, from 119th to 99th. Among richer countries the big winner is Taiwan, which goes from 23rd to
+6th: its people produce more than Americans once lower prices are counted. Israel makes the opposite move, from 9th to 30th.
+
+Counting prices also narrows the distance between rich and poor. In plain dollars, output per person in the top country is about 250 times
+the bottom one. At local prices it is about 171 times. The world is a little less unequal than exchange rates suggest, though the gap is
+still enormous.
+
+## Which version should you use?
+
+Use this one to compare how well people can live on what is produced at home. Use the
+[plain dollar ranking](/posts/richest-countries-gdp-per-person-2026) for anything bought across borders. A phone, a barrel of oil or a
+flight abroad costs about the same everywhere, so a cheap country gives you no advantage there.
+
+PPP figures are also less certain. They depend on price surveys that are carried out only every few years, and the numbers in between are
+estimates. A difference of a few percent between two countries doesn't mean much.
+
 ## How we made this
 
 We used the IMF's GDP per capita in current international dollars at purchasing power parity (`PPPPC`) from the World
@@ -76,3 +134,5 @@ as a US dollar buys in the United States, which is why the US figure is the same
 with at least 1 million people (IMF `LP`), 153 in all. The 2026 values are IMF estimates.
 
 The code is in `data/richest-countries-ppp-2026/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+The price comparison divides `PPPPC` by `NGDPDPC` for each of the 153 countries. The code is in `data/insights/economy_imf.py`.

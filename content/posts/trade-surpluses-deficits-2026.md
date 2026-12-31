@@ -106,6 +106,78 @@ data:
   - ["United States", -1263]
 ```
 
+## The same countries, year after year
+
+Surpluses and deficits are surprisingly stable. Eleven of the 30 biggest economies have had a surplus in every year since 2000. Two of them, the United States and
+the United Kingdom, have not had one at all.
+
+```chart
+type: bar
+title: "Years with a surplus since 2000"
+subtitle: "Number of years from 2000 to 2026 with a current account surplus"
+suffix: " yrs"
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/BCA_NGDPD@WEO"
+data:
+  - ["China", 27]
+  - ["Japan", 27]
+  - ["Russia", 27]
+  - ["South Korea", 27]
+  - ["Netherlands", 27]
+  - ["Switzerland", 27]
+  - ["Taiwan", 27]
+  - ["Sweden", 27]
+  - ["Singapore", 27]
+  - ["United Arab Emirates", 27]
+  - ["Norway", 27]
+  - ["Germany", 25]
+  - ["Israel", 22]
+  - ["Saudi Arabia", 21]
+  - ["Belgium", 19]
+  - ["Spain", 15]
+  - ["Ireland", 15]
+  - ["Italy", 14]
+  - ["Indonesia", 13]
+  - ["Argentina", 12]
+  - ["France", 9]
+  - ["Canada", 9]
+  - ["India", 4]
+  - ["Brazil", 4]
+  - ["Australia", 3]
+  - ["Poland", 3]
+  - ["Turkey", 2]
+  - ["Mexico", 1]
+  - ["United States", 0]
+  - ["United Kingdom", 0]
+```
+
+That pattern is hard to explain by trade deals or tariffs alone, since those change every few years. A current account also reflects how much a
+country saves. Where households, companies and the government together save more than is invested at home, the extra goes abroad and appears as
+a surplus. Where they save less, the country draws on money from the rest of the world.
+
+## Surpluses are getting bigger in a few places
+
+Norway's surplus has grown from 5.3% of its economy in 2016 to 20.7%. South Korea's tripled, from 6.2% to 18.8%, and Taiwan's rose from 13.1% to
+22.0%. Norway sells oil and gas, while the other two are major chip makers.
+
+Germany is the big name moving the other way. Its surplus has halved, from 8.9% to 4.5%.
+
+## One country absorbs most of it
+
+Every surplus needs a deficit somewhere else. In 2026 the United States accounts for 58% of all the deficits in the world added together. On the other
+side, China has 28% of all surpluses, South Korea 14% and Germany 8%.
+
+Outside the big economies, the swings can be far larger. Mozambique's deficit is 41% of its GDP. That can be a sign of investment rather than trouble: a
+country building a large gas or mining project imports the equipment years before it exports anything. Guyana, with the largest surplus of all at
+31.6%, is an example of what can come later.
+
+## Is a deficit bad?
+
+Not by itself. A deficit means that a country buys more than it earns abroad and covers the difference by borrowing or by selling assets. That is
+fine when the money pays for things that raise future income, and risky when it depends on lenders who could leave suddenly. A surplus isn't a prize either. It can mean that
+people at home are spending less than they could.
+
 ## How we made this
 
 The current account is a country's trade in goods and services plus income and transfers to and from abroad. We used
@@ -115,3 +187,5 @@ We show the 30 largest economies by 2026 GDP in US dollars (`NGDPD`). Across the
 should cancel out, but measurement gaps mean they do not quite.
 
 The code is in `data/trade-surpluses-deficits-2026/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+Shares of all surpluses and deficits add up every country's current account in dollars (`BCA`) for 2026. The code is in `data/insights/economy_imf.py`.

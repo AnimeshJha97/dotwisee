@@ -98,6 +98,7 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [ ] 78. Winter Olympics 2026 medal table vs history (history, 1924-2026). Source: to find. **Check:** need an open medal dataset. (skipped 2026-12-27: no open-licence medal dataset that includes 2026 found on an allowed host)
 - [x] 79. Who still lives without electricity (history, 2000-2024). Source: World Bank via OWID. **Check:** make it a current post if a 2025 year exists. → people-without-electricity-2000-2024
 - [ ] 80. Crewed spaceflights by country, 1961 to 2026 (history, 1961-2026). Source: to find. **Check:** need an open crewed-flight dataset. (skipped 2026-12-28: planet4589.org, the open source for crewed flights, is blocked from cloud sessions, and OWID's astronaut data stops in 2021)
+- [x] 84. Interest rates around the world (current, December 2026). Source: BIS via DataHub (datasets/central-bank-policy-rates). → interest-rates-by-country-2026
 - [x] 81. Human Development Index by country (current, 2025). Source: UNDP Human Development Report via OWID. → human-development-index-2025
 - [x] 82. Women in parliament by country (current, 2025). Source: V-Dem via OWID. → women-in-parliament-2025
 - [x] 83. The most forested countries (current, 2025). Source: FAO Forest Resources Assessment 2025 via OWID. → forest-area-by-country-2025

@@ -17,15 +17,23 @@ on its own, and when in doubt it should skip a day rather than publish something
   news article, or from an LLM answer. If the data can't be fetched, pick another topic.
 - Only use data that may be republished with credit (World Bank, OWID, IMF, UN, OECD, ILO, national statistics
   offices and other CC BY / open-licence sources). Note the licence in "How we made this".
-- **History or current facts, never stale facts.** Every post is one of two kinds (Animesh's rule, 19 Dec 2026):
-  - `kind: "current"`: how things stand now ("Electricity use per person", "Average salary by country"). It
-    **must use the latest data**: the current year where a source has it (IMF World Economic Outlook estimates,
-    monthly or quarterly series), otherwise last year (the newest full year most annual datasets have). Anything
-    older is an automatic rejection, even if it is the newest the dataset offers: pick another dataset or topic.
-    `npm run check` fails such a post.
-  - `kind: "history"`: how something changed over a long span ("World electricity use, 1985–2025"). Old years
-    are the point here, but the series must still run to the newest year available.
-  - Set `dataYear:` to the year the headline numbers are for, and put that year in the title of a current post.
+- **The newest data that exists, up to today.** (Animesh, 30 and 31 Dec 2026.) Every post, `current` or `history`, uses
+  the newest data published anywhere we can use, as close to today's date as it goes.
+  - **Look for this year first** (§2.0). If any usable source has this year's numbers for enough countries, use them.
+    Finding a 2025 dataset is not a reason to stop looking for a 2026 one.
+  - **If no source has this year yet, the newest year is up to date.** Use it, and name that year in the title of a
+    current post, in the first sentences and in the chart. Set `checked:` to the day you looked. In the report, say
+    which sources you tried.
+  - `kind: "current"` is how things stand now and may never be older than last year. `kind: "history"` is change over a
+    long span, and its last point is the newest year that exists.
+  - Prefer topics that have this year's data when choosing between topics (§1).
+  - **Say exactly what the number is.** A year that isn't over is "2026, January to November", never just "2026". An IMF
+    or UN figure for this year is an "estimate" or "projection": say so in the chart's subtitle and in "How we made
+    this". Never compare a part-year with a full year; compare the same months.
+  - Never relabel older data. A 2026 report built on 2025 numbers is 2025 data. If a score mixes years, say which.
+  - Set `dataYear:` to the year of the newest data. `npm run check` compares it with the `"year"` in
+    `data/<slug>/chart.json`, and fails a post whose data stops before this year without a recent `checked:` date and
+    the year in its text. Never fill in `checked:` without having looked.
 - **No country in the spotlight** (Animesh, 20 Dec 2026): the site is for everyone. Titles, summaries and the first
   sentence talk about the world, never one nation. Charts show a broad set of countries (20–30) so most readers find
   their own, and set `highlight: []` (or highlight only the leader when the story is about the leader). Don't add a
@@ -36,7 +44,7 @@ on its own, and when in doubt it should skip a day rather than publish something
 ## 1. Pick today's topic
 
 1. Take the first unticked topic in `docs/TOPICS.md` (the planned queue). Do its **Check** first if it has one; if
-   the check fails, or the data turns out too old for its kind, add `(skipped <date>: <reason>)` to its line and take
+   the check fails, or the data is too old for its kind (§0), add `(skipped <date>: <reason>)` to its line and take
    the next one. Pass over lines already marked `(skipped …)` unless you can see the reason no longer holds (for
    example, the newer data is now out). When you publish, tick it (`- [x]`) and add `→ <slug>` in the same commit as the post.
 2. Read every file in `content/posts/` (title, tags, date). Don't repeat a topic from the last 60 days. Revisiting
@@ -48,6 +56,17 @@ on its own, and when in doubt it should skip a day rather than publish something
 
 ## 2. Get the data (code only)
 
+0. **Prove the source is the newest one.** Run `python3 data/_lib/newest.py <owid-slug> [more slugs]`: it prints the
+   newest year or month in each OWID chart and how many countries have it. If it stops before this year, try, in order:
+   a monthly or year-to-date version of the same subject, the original publisher (OWID copies often lag it by months),
+   then IMF WEO or UN estimates for this year. If none has this year, the newest year you found is up to date (§0). On 30 Dec 2026 only about 120 of 3,500 OWID charts had
+   any 2026 data, so expect to look beyond the first chart. Sources known to reach the current year:
+   - IMF DataMapper (`imf()`): economy, prices, jobs, debt, government revenue and spending, population.
+   - UN population estimates and projections via OWID: births, deaths, age, life expectancy, density.
+   - Copernicus ERA5 via OWID (temperature by month and country) and GWIS via OWID (wildfires, year to date).
+   - UCDP via OWID (conflict deaths, year to date), Epoch AI (AI models).
+   - DataHub copies on `raw.githubusercontent.com/datasets/` (gold, silver, food, gas and other prices, by month).
+   - Ember monthly electricity via OWID (`electricity-mix.csv?frequency=monthly&...`), but OWID's copy stops in spring.
 1. Create `data/<slug>/fetch.py` (Python 3, standard library only) that downloads the raw data, filters it, and
    prints the exact chart rows as JSON. Hosts that work: `ourworldindata.org` (grapher CSVs, e.g.
    `https://ourworldindata.org/grapher/<chart>.csv`), `www.imf.org` (DataMapper API),
@@ -60,9 +79,9 @@ on its own, and when in doubt it should skip a day rather than publish something
    for IMF codes, and `owid_population(year)`; `worldcup.py` reads openfootball's World Cup results. Any existing
    `data/<slug>/fetch.py` is a working example.
 2. Run it and save the output as `data/<slug>/chart.json`. Commit both files with the post so anyone can re-run it.
-3. Use the latest year with data for most countries, and say which year. For a current post that year must be this
-   year or last year (see §0); if the dataset stops earlier, it is the wrong dataset for today. When a few countries
-   lack the newest year, drop or swap them rather than falling back to an older year. Round in code.
+3. Use the newest year that most countries have (§0) and say which year or months it covers. In `chart.json`, `"year"`
+   must be the newest year in the data, computed by the script (not typed). When a few countries lack that year, drop or
+   swap them rather than falling back to an older year. Round in code.
 4. Sanity-check: the top values and the world total or average should be plausible. If anything looks wrong (a unit off by
    1000, a country far off the rest), check the dataset's units and notes; if still unsure, choose another topic.
 
@@ -87,7 +106,7 @@ on its own, and when in doubt it should skip a day rather than publish something
 Visual Capitalist is our direct competitor. Their posts win clicks with a big image that shows up in Google
 results, Google Discover and social shares, and makes people ask "is my country on this?". Every Dotwisee post
 gets one automatically at `/posts/<slug>/opengraph-image` (1200×675): the title, the top of the ranking with
-flags and values, a "2025 DATA" badge from `dataYear`, and the source. It is built from the
+flags and values, a "2026 DATA" badge from `dataYear`, and the source. It is built from the
 **first chart**, so make that chart earn the click:
 
 - The first chart should be a ranked `bar` of countries (the image shows the top of the ranking).

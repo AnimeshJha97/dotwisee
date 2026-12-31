@@ -1,76 +1,79 @@
 ---
-title: "The Countries Still Running on Coal Power (2025)"
+title: "The Countries Still Running on Coal Power (2026)"
 date: "2026-12-20"
-summary: "Coal still made 33.0% of the world's electricity in 2025. South Africa (81.4%) and India (70.8%) rely on it most among big power users."
+updated: "2026-12-31"
+checked: "2026-12-31"
+summary: "Coal made 32.8% of the world's electricity in the 12 months to May 2026. South Africa (79.1%) and India (67.5%) rely on it most among big producers."
 tags: ["climate", "countries"]
 region: "global"
 kind: "current"
-dataYear: 2025
-sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/", "https://www.energyinst.org/statistical-review"]
+dataYear: 2026
+sources: ["https://ourworldindata.org/grapher/electricity-mix?frequency=monthly", "https://ember-energy.org/data/monthly-electricity-data/", "https://github.com/owid/energy-data"]
 related: ["world-electricity-mix-2000-2025", "solar-share-of-electricity-2025", "nuclear-power-share-2025", "biggest-co2-emitters-2025"]
 faq:
   - q: "Which country relies on coal the most for electricity?"
-    a: "Mongolia relies on coal the most, for 85.8% of its electricity in 2025. Among the 30 biggest power producers, South Africa is highest at 81.4%."
+    a: "Mongolia relies on coal the most, for 91.7% of its electricity in its latest 12 months of data, which end in 2026. Among the 30 biggest power producers with 2026 data, South Africa is highest at 79.1%."
   - q: "How much of the world's electricity comes from coal?"
-    a: "Coal made 33.0% of the world's electricity in 2025, down from 34.1% in 2024. It is still the biggest single source."
+    a: "Coal made 32.8% of the world's electricity in the 12 months to May 2026, down from 33.6% a year earlier. It is still the biggest single source."
 ---
 
-Coal is still the world's biggest single source of electricity: it made 33.0% of all power in 2025, down from
-34.1% in 2024. Among the 30 countries that generate the most electricity, South Africa depends on it most
-(81.4%), followed by India (70.8%) and China (54.3%).
+Coal is still the world's biggest single source of electricity: it made 32.8% of all power in the 12 months to May 2026,
+down from 33.6% in the 12 months before. Among the 30 biggest power producers with 2026 data, South Africa depends on it
+most (79.1%), followed by India (67.5%) and the Philippines (56.8%).
 
 ```chart
 type: bar
-title: "Coal share of electricity, 2025"
-subtitle: "% of electricity generated, the 30 biggest generators"
+title: "Coal share of electricity, 2026"
+subtitle: "% of electricity generated, latest 12 months, ending March to June 2026"
 suffix: "%"
 decimals: 1
 source: "Ember via Our World in Data"
-sourceUrl: "https://github.com/owid/energy-data"
+sourceUrl: "https://ourworldindata.org/grapher/electricity-mix?frequency=monthly"
 data:
-  - ["South Africa", 81.4]
-  - ["India", 70.8]
-  - ["China", 54.3]
-  - ["Kazakhstan", 54.3]
-  - ["Poland", 50.4]
-  - ["Vietnam", 48.1]
-  - ["Malaysia", 44.6]
-  - ["Australia", 42.7]
-  - ["Taiwan", 36.3]
-  - ["Turkey", 34.3]
-  - ["Japan", 32.1]
-  - ["South Korea", 31.1]
-  - ["Germany", 20.6]
-  - ["Russia", 18.4]
-  - ["Thailand", 17.8]
-  - ["United States", 16.3]
-  - ["Pakistan", 14.8]
-  - ["Netherlands", 7.1]
-  - ["Canada", 4.1]
-  - ["Mexico", 3.0]
-  - ["Brazil", 2.3]
-  - ["Argentina", 1.8]
-  - ["Italy", 1.4]
-  - ["France", 0.3]
-  - ["Spain", 0.3]
-  - ["Iran", 0.2]
-  - ["United Kingdom", 0.1]
-  - ["Egypt", 0.0]
-  - ["Sweden", 0.0]
+  - ["South Africa", 79.1]
+  - ["India", 67.5]
+  - ["Philippines", 56.8]
+  - ["China", 55.0]
+  - ["Kazakhstan", 54.4]
+  - ["Poland", 53.2]
+  - ["Australia", 48.6]
+  - ["Malaysia", 43.3]
+  - ["Bangladesh", 37.3]
+  - ["Taiwan", 34.9]
+  - ["Turkey", 32.1]
+  - ["South Korea", 31.2]
+  - ["Japan", 28.9]
+  - ["Germany", 19.4]
+  - ["Chile", 17.8]
+  - ["Russia", 17.6]
+  - ["Pakistan", 16.7]
+  - ["Thailand", 15.6]
+  - ["United States", 15.3]
+  - ["Netherlands", 6.6]
+  - ["Mexico", 6.3]
+  - ["Canada", 2.4]
+  - ["Brazil", 1.5]
+  - ["Argentina", 1.1]
+  - ["Italy", 1.1]
+  - ["France", 0.2]
+  - ["Spain", 0.1]
   - ["Norway", 0.0]
+  - ["Sweden", 0.0]
+  - ["United Kingdom", 0.0]
 ```
 
-- 10 of the 30 biggest power producers use more coal than the world average.
-- China, the world's largest electricity producer, still gets 54.3% of its power from coal; the United States
-  16.3% and the EU 9.2%.
-- The United Kingdom, where the industrial revolution ran on coal, is down to 0.1%, and 3 of the 30 round
-  to zero.
-- The highest share anywhere is Mongolia's, 85.8%.
+- Coal's share fell, but the amount did not: coal plants made 10,229 TWh, 0.6% more than a year earlier, because total
+  electricity use grew faster.
+- 10 of these 30 countries use more coal than the world average.
+- China, the world's largest electricity producer, gets 55.0% of its power from coal; the United States 15.3% and the EU
+  9.0%.
+- The United Kingdom, where the industrial revolution ran on coal, is at 0.0%, along with Norway and Sweden.
+- The highest share anywhere is Mongolia's, 91.7%.
 
 ```chart
 type: line
 title: "Coal share of the world's electricity, 2000–2025"
-subtitle: "%"
+subtitle: "%, full years"
 suffix: "%"
 decimals: 1
 source: "Ember via Our World in Data"
@@ -83,8 +86,9 @@ series:
 
 ## How we made this
 
-We used OWID's energy dataset (downloaded 20 December 2026), which combines Ember's yearly electricity data with the
-Energy Institute's Statistical Review. The share is coal-fired generation divided by all electricity generated. We took
-the 30 countries with the most generation in 2025 that have a 2025 figure. Values shown as 0.0% are below 0.05%. Ember's
-2025 numbers are partly estimates. Ember publishes its data under CC BY 4.0. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in
-`data/coal-power-share-2025/`.
+We used Ember's monthly electricity data, as published by Our World in Data and checked on 31 December 2026. A single
+month can't be compared fairly, because sun, wind, heating and cooling change with the seasons, so we added up the latest
+12 months available for each country. Those end between March and June 2026, depending on the country, and in May 2026 for
+the world. Big power producers without 2026 figures, such as Saudi Arabia, Iran, Indonesia, Vietnam and Egypt, are left out.
+The line chart uses Ember's yearly data, which has full years only, so it ends in 2025. Values shown as 0.0% are below 0.05%. Monthly figures can miss some small-scale generation, so they differ a little from yearly statistics.
+Ember publishes its data under CC BY 4.0. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/coal-power-share-2025/`.

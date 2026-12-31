@@ -1,54 +1,55 @@
 ---
-title: "Wind and Solar vs Coal: The World's Electricity, 2000 to 2025"
+title: "Wind and Solar vs Coal: The World's Electricity, 2000 to 2026"
 date: "2026-12-20"
-summary: "Wind and solar made 17.3% of the world's electricity in 2025, up from 4.5% in 2015. Coal's share fell to 33.0%, from a peak of 40.8%."
+updated: "2026-12-31"
+checked: "2026-12-31"
+summary: "Wind and solar made 18.1% of the world's electricity in the 12 months to May 2026, up from 4.5% in 2015. Coal's share is down to 32.8%."
 tags: ["climate", "tech"]
 region: "global"
 kind: "history"
-dataYear: 2025
-sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/", "https://www.energyinst.org/statistical-review"]
+dataYear: 2026
+sources: ["https://ourworldindata.org/grapher/electricity-mix?frequency=monthly", "https://ember-energy.org/data/monthly-electricity-data/", "https://github.com/owid/energy-data"]
 related: ["solar-share-of-electricity-2025", "coal-power-share-2025", "nuclear-power-share-2025", "electricity-demand-growth-2025"]
 faq:
   - q: "What is the world's largest source of electricity?"
-    a: "Coal is the world's largest source of electricity, at 33.0% in 2025. Gas is second at 21.8% and hydropower third at 14.0%."
+    a: "Coal is the world's largest source of electricity, at 32.8% in the 12 months to May 2026. Gas is second at 21.2% and hydropower third at 14.2%."
   - q: "How much of the world's electricity is low-carbon?"
-    a: "Low-carbon sources, meaning renewables and nuclear, made 42.6% of the world's electricity in 2025. Fossil fuels made 57.4%."
+    a: "Low-carbon sources, meaning renewables and nuclear, made 43.4% of the world's electricity in the 12 months to May 2026. Fossil fuels made 56.6%."
 ---
 
-In 2025 wind and solar together made 17.3% of the world's electricity, up from 4.5% ten years earlier
-and almost nothing in 2000. Coal is still the biggest source at 33.0%, but its share has fallen from a peak of
-40.8% in 2007.
+In the 12 months to May 2026 wind and solar together made 18.1% of the world's electricity, up from 16.2% a year earlier
+and 4.5% in 2015. Coal is still the biggest source at 32.8%, but its share has fallen from a peak of 40.8% in 2007.
 
 ```chart
 type: bar
-title: "Where the world's electricity came from, 2025"
-subtitle: "% of electricity generated, by source"
+title: "Where the world's electricity came from, 2026"
+subtitle: "% of electricity generated, by source, 12 months to May 2026"
 suffix: "%"
 decimals: 1
 source: "Ember via Our World in Data"
-sourceUrl: "https://github.com/owid/energy-data"
+sourceUrl: "https://ourworldindata.org/grapher/electricity-mix?frequency=monthly"
 data:
-  - ["Coal", 33.0]
-  - ["Gas", 21.8]
-  - ["Hydro", 14.0]
-  - ["Nuclear", 8.8]
-  - ["Solar", 8.7]
-  - ["Wind", 8.5]
-  - ["Oil", 2.6]
-  - ["Bioenergy and other", 2.5]
+  - ["Coal", 32.8]
+  - ["Gas", 21.2]
+  - ["Hydro", 14.2]
+  - ["Solar", 9.3]
+  - ["Wind", 8.8]
+  - ["Nuclear", 8.6]
+  - ["Oil and other fossil", 2.6]
+  - ["Bioenergy and other", 2.4]
 ```
 
-- Solar generation grew 30% in 2025 alone, and solar (2,779 TWh) now makes slightly
-  more electricity than wind (2,713 TWh).
-- Coal-fired generation fell 0.6% in 2025.
-- Low-carbon sources (renewables and nuclear) made 42.6% of the world's electricity; fossil fuels
-  57.4%, down from 64.7% in 2000.
-- The world made 31,772 TWh of electricity in 2025, about twice the 15,279 TWh of 2000.
+- Solar generation grew 24.0% in a year. At 2,888 TWh, solar now makes more electricity than wind (2,749 TWh) and nuclear
+  (2,694 TWh).
+- Coal-fired generation rose 0.6%, more slowly than total electricity, so its share fell.
+- Low-carbon sources (renewables and nuclear) made 43.4% of the world's electricity; fossil fuels 56.6%, down from 58.1%
+  a year earlier.
+- The world made 31,165 TWh of electricity in these 12 months, 3.1% more than in the 12 months before.
 
 ```chart
 type: line
 title: "The world's electricity mix, 2000–2025"
-subtitle: "% of electricity generated"
+subtitle: "% of electricity generated, full years"
 suffix: "%"
 decimals: 1
 source: "Ember via Our World in Data"
@@ -69,7 +70,9 @@ series:
 
 ## How we made this
 
-We used OWID's energy dataset (downloaded 20 December 2026), which combines Ember's yearly electricity data with the
-Energy Institute's Statistical Review. Shares are each source's generation divided by all electricity generated
-worldwide. "Bioenergy and other" covers bioenergy, geothermal and other renewables. Ember's 2025 numbers are partly
-estimates. Ember publishes its data under CC BY 4.0. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/world-electricity-mix-2000-2025/`.
+We used Ember's monthly electricity data, as published by Our World in Data and checked on 31 December 2026. World figures
+run to May 2026, so we added up the 12 months from June 2025 to May 2026; using 12 months removes seasonal swings. World
+totals include Ember's estimates for countries that have not reported yet. The line chart uses Ember's yearly data, which
+has full years only, so it ends in 2025. Monthly figures can miss some small-scale generation, so they differ a little from
+yearly statistics. "Bioenergy and other" covers bioenergy, geothermal and other renewables. Ember publishes its data under CC BY 4.0. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code
+is in `data/world-electricity-mix-2000-2025/`.

@@ -1,116 +1,121 @@
 {
- "year": 2025,
+ "year": 2026,
+ "world_to": "May 2026",
+ "ends": [
+  "March 2026",
+  "June 2026"
+ ],
  "bar": [
   [
    "South Africa",
-   81.4
+   79.1
   ],
   [
    "India",
-   70.8
+   67.5
+  ],
+  [
+   "Philippines",
+   56.8
   ],
   [
    "China",
-   54.3
+   55.0
   ],
   [
    "Kazakhstan",
-   54.3
+   54.4
   ],
   [
    "Poland",
-   50.4
-  ],
-  [
-   "Vietnam",
-   48.1
-  ],
-  [
-   "Malaysia",
-   44.6
+   53.2
   ],
   [
    "Australia",
-   42.7
+   48.6
+  ],
+  [
+   "Malaysia",
+   43.3
+  ],
+  [
+   "Bangladesh",
+   37.3
   ],
   [
    "Taiwan",
-   36.3
+   34.9
   ],
   [
    "Turkey",
-   34.3
-  ],
-  [
-   "Japan",
    32.1
   ],
   [
    "South Korea",
-   31.1
+   31.2
+  ],
+  [
+   "Japan",
+   28.9
   ],
   [
    "Germany",
-   20.6
+   19.4
   ],
   [
-   "Russia",
-   18.4
-  ],
-  [
-   "Thailand",
+   "Chile",
    17.8
   ],
   [
-   "United States",
-   16.3
+   "Russia",
+   17.6
   ],
   [
    "Pakistan",
-   14.8
+   16.7
+  ],
+  [
+   "Thailand",
+   15.6
+  ],
+  [
+   "United States",
+   15.3
   ],
   [
    "Netherlands",
-   7.1
-  ],
-  [
-   "Canada",
-   4.1
+   6.6
   ],
   [
    "Mexico",
-   3.0
+   6.3
+  ],
+  [
+   "Canada",
+   2.4
   ],
   [
    "Brazil",
-   2.3
+   1.5
   ],
   [
    "Argentina",
-   1.8
+   1.1
   ],
   [
    "Italy",
-   1.4
+   1.1
   ],
   [
    "France",
-   0.3
-  ],
-  [
-   "Spain",
-   0.3
-  ],
-  [
-   "Iran",
    0.2
   ],
   [
-   "United Kingdom",
+   "Spain",
    0.1
   ],
   [
-   "Egypt",
+   "Norway",
    0.0
   ],
   [
@@ -118,7 +123,7 @@
    0.0
   ],
   [
-   "Norway",
+   "United Kingdom",
    0.0
   ]
  ],
@@ -186,53 +191,74 @@
   ]
  },
  "facts": {
-  "world": 33.0,
-  "world_prev": 34.1,
-  "world_2015": 38.7,
-  "world_2000": 38.0,
-  "top": [
-   "South Africa",
-   81.4
-  ],
-  "second": [
-   "India",
-   70.8
-  ],
-  "third": [
-   "China",
-   54.3
-  ],
-  "lowest": [
-   "Norway",
-   0.0
-  ],
+  "world": 32.8,
+  "world_year_before": 33.6,
+  "world_twh": 10229,
+  "world_twh_change_pct": 0.6,
+  "eu": 9.0,
+  "eu_to": "June 2026",
+  "n": 30,
+  "n_countries": 75,
   "n_over_world": 10,
   "n_zero": 3,
-  "n_with_2025_data": 89,
+  "n_quarter": 21,
   "top_any": [
    [
     "Mongolia",
-    85.8
+    91.7
    ],
    [
     "South Africa",
-    81.4
+    79.1
    ],
    [
     "India",
-    70.8
+    67.5
    ],
    [
     "Serbia",
-    65.0
+    64.1
    ],
    [
     "Morocco",
-    61.5
+    58.2
+   ],
+   [
+    "Philippines",
+    56.8
    ]
   ],
-  "china": 54.3,
-  "usa": 16.3,
-  "eu": 9.2
+  "end": {
+   "South Africa": "May 2026",
+   "India": "May 2026",
+   "Philippines": "June 2026",
+   "China": "June 2026",
+   "Kazakhstan": "March 2026",
+   "Poland": "June 2026",
+   "Australia": "June 2026",
+   "Malaysia": "May 2026",
+   "Bangladesh": "May 2026",
+   "Taiwan": "May 2026",
+   "Turkey": "May 2026",
+   "South Korea": "May 2026",
+   "Japan": "March 2026",
+   "Germany": "June 2026",
+   "Chile": "April 2026",
+   "Russia": "May 2026",
+   "Pakistan": "March 2026",
+   "Thailand": "April 2026",
+   "United States": "June 2026",
+   "Netherlands": "June 2026",
+   "Mexico": "May 2026",
+   "Canada": "April 2026",
+   "Brazil": "April 2026",
+   "Argentina": "May 2026",
+   "Italy": "June 2026",
+   "France": "June 2026",
+   "Spain": "June 2026",
+   "Norway": "June 2026",
+   "Sweden": "June 2026",
+   "United Kingdom": "June 2026"
+  }
  }
 }

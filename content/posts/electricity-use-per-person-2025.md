@@ -2,6 +2,7 @@
 title: "Ranked: Electricity Use per Person in 30 Countries (2025)"
 date: "2026-12-19"
 updated: "2026-12-20"
+checked: "2026-12-31"
 summary: "Norway uses 24,490 kWh of electricity per person a year, more than six times the world average of 3,860 kWh and 148 times Nigeria's 165 kWh."
 tags: ["countries", "tech"]
 region: "global"
@@ -94,7 +95,8 @@ electricity generated in a country plus imports minus exports, divided by popula
 and services together, not only household use.
 
 We picked 30 large or regionally important economies and used 2025, the latest full year with data for all of
-them (data for 2026 will be published after the year ends). Values are rounded to the nearest kWh. The line chart shows every fourth year from 2001 to 2025.
+them, checked again on 31 December 2026. Ember's monthly data does reach 2026, but it misses some small-scale generation,
+which makes use per person look too low in some countries, so we wait for the full-year figures. Values are rounded to the nearest kWh. The line chart shows every fourth year from 2001 to 2025.
 The code that downloads the data and computes every number is in `data/electricity-use-per-person-2025/` in our repository.
 Data licence: Creative Commons BY 4.0 (Our World in Data and Ember).
 

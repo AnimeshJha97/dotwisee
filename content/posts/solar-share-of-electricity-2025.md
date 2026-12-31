@@ -1,75 +1,76 @@
 ---
-title: "Solar's Share of Electricity, by Country (2025)"
+title: "Solar's Share of Electricity, by Country (2026)"
 date: "2026-12-20"
-summary: "Solar made 8.7% of the world's electricity in 2025, up from 6.9% a year earlier. Among big power users, Spain leads at 21.8%."
+updated: "2026-12-31"
+checked: "2026-12-31"
+summary: "Solar made 9.3% of the world's electricity in the 12 months to May 2026, up from 7.7% a year earlier. Among big power producers, Chile leads at 25.6%."
 tags: ["climate", "tech"]
 region: "global"
 kind: "current"
-dataYear: 2025
-sources: ["https://github.com/owid/energy-data", "https://ember-energy.org/data/yearly-electricity-data/", "https://www.energyinst.org/statistical-review"]
+dataYear: 2026
+sources: ["https://ourworldindata.org/grapher/electricity-mix?frequency=monthly", "https://ember-energy.org/data/monthly-electricity-data/", "https://github.com/owid/energy-data"]
 related: ["world-electricity-mix-2000-2025", "nuclear-power-share-2025", "coal-power-share-2025", "electricity-demand-growth-2025"]
 faq:
   - q: "Which country gets the most electricity from solar?"
-    a: "Luxembourg gets the largest share of its electricity from solar, 30.5% in 2025, followed by Hungary (27.3%) and Chile (25.1%). Among the 30 biggest power producers, Spain leads at 21.8%."
+    a: "Luxembourg gets the largest share of its electricity from solar, 33.3% in the 12 months to mid-2026, followed by Hungary (29.5%) and Chile (25.6%). Chile leads the 30 biggest power producers with 2026 data."
   - q: "How much of the world's electricity comes from solar?"
-    a: "Solar made 8.7% of the world's electricity in 2025, up from 1.1% in 2015."
+    a: "Solar made 9.3% of the world's electricity in the 12 months to May 2026. In 2015 it made 1.1%."
 ---
 
-Solar panels produced 8.7% of the world's electricity in 2025, up from 6.9% in 2024 and
-1.1% in 2015. Among the 30 countries that generate the most power, Spain gets the biggest share from
-the sun (21.8%), just ahead of the Netherlands (21.1%) and Australia (19.6%).
+Solar panels produced 9.3% of the world's electricity in the 12 months to May 2026, up from 7.7% in the 12 months
+before. Among the 30 biggest power producers with 2026 data, Chile gets the largest share from the sun (25.6%), ahead of
+Pakistan (24.1%) and Spain (23.5%).
 
 ```chart
 type: bar
-title: "Solar share of electricity, 2025"
-subtitle: "% of electricity generated, the 30 biggest generators"
+title: "Solar share of electricity, 2026"
+subtitle: "% of electricity generated, latest 12 months, ending March to June 2026"
 suffix: "%"
 decimals: 1
 source: "Ember via Our World in Data"
-sourceUrl: "https://github.com/owid/energy-data"
+sourceUrl: "https://ourworldindata.org/grapher/electricity-mix?frequency=monthly"
 data:
-  - ["Spain", 21.8]
-  - ["Netherlands", 21.1]
-  - ["Australia", 19.6]
-  - ["Pakistan", 18.8]
-  - ["Germany", 17.9]
-  - ["Italy", 16.9]
-  - ["Brazil", 11.8]
-  - ["Poland", 11.3]
-  - ["China", 11.1]
-  - ["Turkey", 10.5]
-  - ["Japan", 9.8]
-  - ["India", 9.4]
-  - ["United States", 8.6]
-  - ["South Africa", 8.0]
-  - ["Mexico", 7.4]
-  - ["Vietnam", 7.4]
-  - ["United Kingdom", 6.6]
-  - ["South Korea", 6.1]
-  - ["France", 5.6]
-  - ["Taiwan", 5.4]
-  - ["Thailand", 5.3]
-  - ["Argentina", 3.4]
-  - ["Egypt", 3.1]
-  - ["Sweden", 2.6]
-  - ["Malaysia", 2.2]
-  - ["Canada", 1.6]
-  - ["Kazakhstan", 1.6]
-  - ["Norway", 0.3]
+  - ["Chile", 25.6]
+  - ["Pakistan", 24.1]
+  - ["Spain", 23.5]
+  - ["Australia", 22.5]
+  - ["Netherlands", 21.3]
+  - ["Germany", 19.2]
+  - ["Italy", 18.9]
+  - ["Brazil", 13.2]
+  - ["Poland", 13.0]
+  - ["India", 12.3]
+  - ["China", 12.1]
+  - ["Turkey", 10.7]
+  - ["Japan", 10.6]
+  - ["United States", 9.4]
+  - ["South Africa", 8.6]
+  - ["United Kingdom", 7.6]
+  - ["South Korea", 6.8]
+  - ["France", 6.0]
+  - ["Taiwan", 6.0]
+  - ["Thailand", 5.7]
+  - ["Mexico", 5.4]
+  - ["Philippines", 4.4]
+  - ["Argentina", 4.1]
+  - ["Sweden", 2.9]
+  - ["Malaysia", 1.9]
+  - ["Kazakhstan", 1.7]
+  - ["Bangladesh", 1.6]
+  - ["Canada", 1.0]
   - ["Russia", 0.2]
-  - ["Iran", 0.2]
+  - ["Norway", 0.0]
 ```
 
-- 12 of the 30 biggest power producers beat the world average.
-- China gets 11.1% of its electricity from solar, the United States 8.6% and the EU 13.1%.
-- Among all 90 countries with 2025 data, the highest shares are in Luxembourg (30.5%),
-  Hungary (27.3%) and Chile (25.1%).
-- Pakistan (18.8%) is in the top four, ahead of Germany.
+- 14 of these 30 countries get a larger share from solar than the world average.
+- Solar generation worldwide grew 24.0% in a year, to 2,888 TWh.
+- China gets 12.1% of its electricity from solar, the United States 9.4% and the EU 14.2%.
+- Among all 75 countries with 2026 data, the highest shares are in Luxembourg (33.3%), Hungary (29.5%) and Chile (25.6%).
 
 ```chart
 type: line
 title: "Solar share of the world's electricity, 2000–2025"
-subtitle: "%"
+subtitle: "%, full years"
 suffix: "%"
 decimals: 1
 source: "Ember via Our World in Data"
@@ -82,8 +83,9 @@ series:
 
 ## How we made this
 
-We used OWID's energy dataset (downloaded 20 December 2026), which combines Ember's yearly electricity data with the
-Energy Institute's Statistical Review. The share is solar generation divided by all electricity generated. We took the
-30 countries with the most electricity generation in 2025 that have a 2025 solar figure. Ember's 2025 numbers are
-partly estimates and may be revised. Ember publishes its data under CC BY 4.0. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in
-`data/solar-share-of-electricity-2025/`.
+We used Ember's monthly electricity data, as published by Our World in Data and checked on 31 December 2026. A single
+month can't be compared fairly, because sun, wind, heating and cooling change with the seasons, so we added up the latest
+12 months available for each country. Those end between March and June 2026, depending on the country, and in May 2026 for
+the world. Big power producers without 2026 figures, such as Saudi Arabia, Iran, Indonesia, Vietnam and Egypt, are left out.
+The line chart uses Ember's yearly data, which has full years only, so it ends in 2025. Monthly figures can miss some small-scale generation, so they differ a little from yearly statistics.
+Ember publishes its data under CC BY 4.0. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/solar-share-of-electricity-2025/`.

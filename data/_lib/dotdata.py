@@ -175,7 +175,7 @@ def imf_population(year):
 
 def rnd(v, d=0):
     """Round half away from zero; return an int when d == 0."""
-    r = round(v + (1e-9 if v >= 0 else -1e-9), d)
+    r = round(v + (1e-9 if v >= 0 else -1e-9), d) + 0.0  # + 0.0 turns -0.0 into 0.0
     return int(r) if d == 0 else r
 
 

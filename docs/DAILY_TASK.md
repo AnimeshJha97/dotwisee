@@ -95,6 +95,12 @@ on its own, and when in doubt it should skip a day rather than publish something
      best). The first chart is the headline chart: usually a ranked `bar` of 20–30 countries with
      `highlight: []`. A second chart can show the world or the regions over time (`line`).
    - 3–5 bullet takeaways, each with a number from the data.
+   - 3 or 4 `##` sections of our own analysis, 400 words or more of article text before `## How we made this` (Google
+     AdSense rejected the site for "Low value content" in December 2026 because posts were too short). Compute something
+     the source page doesn't show: who changed most, the figure per person, who breaks the pattern, or how long a change
+     took. Say what the data can't tell the reader, and link to 1 to 3 related posts. Write headings for this story;
+     don't reuse the same ones each day. Save the extra numbers from a script, as in `data/insights/`, and
+     check every count and "most/least" claim against them.
    - `## How we made this`: source, year, filters, calculations, licence.
    - In the frontmatter, `faq:` with 2 or 3 questions and `related:` with 2 to 4 existing posts (`docs/POSTING.md` §4b).
      Every number in an answer must already be in the post.

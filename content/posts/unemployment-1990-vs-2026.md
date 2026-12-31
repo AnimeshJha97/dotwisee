@@ -6,6 +6,7 @@ tags: ["careers", "money"]
 region: "global"
 kind: "history"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/LUR@WEO", "https://www.imf.org/en/Publications/WEO"]
 related: ["unemployment-rate-by-country-2026", "women-in-the-workforce-2025", "hours-worked-per-year-1950-2023"]
 faq:

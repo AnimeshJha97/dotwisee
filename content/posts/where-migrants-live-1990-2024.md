@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/migrant-stock-total", "https://ourworldindata.org/grapher/migrant-stock-share", "https://www.un.org/development/desa/pd/content/international-migrant-stock"]
 related: ["where-refugees-come-from-2025", "countries-hosting-most-refugees-2025", "fastest-growing-populations-2026"]
 faq:

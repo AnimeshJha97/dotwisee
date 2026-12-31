@@ -6,6 +6,7 @@ tags: ["money", "people"]
 region: "global"
 kind: "history"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty", "https://pip.worldbank.org/"]
 related: ["income-inequality-gini-by-country", "income-per-person-growth-since-2000", "people-without-electricity-2000-2024", "richest-countries-gdp-per-person-2026"]
 faq:

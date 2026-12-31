@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/NGDPD@WEO"]
 related: ["biggest-economies-2031", "richest-countries-gdp-per-person-2026", "fastest-growing-economies-2026", "world-economic-map-1980-2026"]
 faq:

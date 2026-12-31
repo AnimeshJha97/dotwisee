@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/refugee-population-by-country-or-territory-of-asylum", "https://www.unhcr.org/refugee-statistics/"]
 related: ["where-refugees-come-from-2025", "where-migrants-live-1990-2024", "conflict-deaths-1946-2025"]
 faq:

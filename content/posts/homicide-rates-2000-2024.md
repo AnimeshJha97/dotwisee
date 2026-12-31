@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/intentional-homicides-per-100000-people", "https://dataunodc.un.org/dp-intentional-homicide-victims"]
 related: ["conflict-deaths-1946-2025", "income-inequality-gini-by-country", "life-expectancy-1950-2023"]
 faq:

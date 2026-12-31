@@ -6,6 +6,7 @@ tags: ["climate", "money"]
 region: "global"
 kind: "history"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/oil-production-by-country", "https://www.energyinst.org/statistical-review"]
 related: ["cumulative-co2-emissions-1750-2025", "electric-car-share-2025", "trade-surpluses-deficits-2026", "biggest-co2-emitters-2025"]
 faq:

@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/happiness-cantril-ladder", "https://worldhappiness.report/", "https://ourworldindata.org/grapher/gdp-per-capita-worldbank"]
 related: ["human-development-index-2025", "richest-countries-gdp-per-person-2026", "hours-worked-per-year-1950-2023", "electoral-democracy-score-2025"]
 faq:

@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-mathematics-scale", "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-reading-scale", "https://www.oecd.org/en/about/programmes/pisa.html"]
 related: ["years-in-school-1870-2020", "university-degree-share-1970-2020", "human-development-index-2025"]
 faq:

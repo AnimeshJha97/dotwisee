@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/NGDP_RPCH@WEO", "https://www.imf.org/external/datamapper/NGDPD@WEO"]
 related: ["biggest-economies-2026", "income-per-person-growth-since-2000", "biggest-economies-2031", "inflation-by-country-2026"]
 faq:

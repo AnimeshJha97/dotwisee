@@ -6,6 +6,7 @@ tags: ["countries", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/people-living-in-democracies-autocracies", "https://www.v-dem.net/"]
 related: ["electoral-democracy-score-2025", "world-population-by-region-1950-2100", "conflict-deaths-1946-2025"]
 faq:

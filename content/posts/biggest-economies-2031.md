@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2031
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/NGDPD@WEO"]
 related: ["biggest-economies-2026", "fastest-growing-economies-2026", "world-economic-map-1980-2026", "income-per-person-growth-since-2000"]
 faq:
@@ -170,7 +171,7 @@ Falling from 8th to 13th place says more about its currency than its output.
 
 ## A bigger economy isn't a richer one
 
-India is forecast to be the third-largest economy in 2031, but with about $4,390 per person it would still be among the poorest in the top 30. Germany,
+India is forecast to be the third-largest economy in 2031, but with about $4,390 per person it would still have the lowest figure in the top 30. Germany,
 which it overtakes, is expected to have many times that. Size decides a country's weight in the world. Output per person says more about daily life.
 
 Taiwan and South Korea are the ones to watch on that second measure. Both are forecast to reach about $60,000 per person, from around $44,000 now.

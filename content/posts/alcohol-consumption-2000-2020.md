@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2020
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol", "https://www.who.int/data/gho/data/themes/global-information-system-on-alcohol-and-health"]
 related: ["smoking-rates-2000-2024", "life-expectancy-1950-2023", "adult-obesity-1990-2024", "happiest-countries-2025"]
 faq:

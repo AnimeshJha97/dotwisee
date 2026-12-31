@@ -6,6 +6,7 @@ tags: ["climate"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/monthly-temperature-anomalies", "https://climate.copernicus.eu/climate-reanalysis"]
 related: ["countries-warmed-most-since-1950", "wildfire-area-burned-2026", "biggest-co2-emitters-2025"]
 faq:

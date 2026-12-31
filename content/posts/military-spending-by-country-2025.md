@@ -6,6 +6,7 @@ tags: ["countries", "money"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/military-spending-sipri", "https://www.sipri.org/databases/milex"]
 related: ["military-spending-share-of-gdp-2025", "conflict-deaths-1946-2025", "biggest-economies-2026", "budget-deficits-2026"]
 faq:

@@ -6,6 +6,7 @@ tags: ["countries", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/electoral-democracy-index", "https://www.v-dem.net/"]
 related: ["people-living-in-democracies-2025", "happiest-countries-2025", "income-inequality-gini-by-country", "human-development-index-2025"]
 faq:

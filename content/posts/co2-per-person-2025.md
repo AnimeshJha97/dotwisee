@@ -6,6 +6,7 @@ tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/co-emissions-per-capita", "https://globalcarbonbudget.org/"]
 related: ["biggest-co2-emitters-2025", "cumulative-co2-emissions-1750-2025", "electricity-use-per-person-2025", "countries-warmed-most-since-1950"]
 faq:

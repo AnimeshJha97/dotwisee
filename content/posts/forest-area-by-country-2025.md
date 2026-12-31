@@ -6,6 +6,7 @@ tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 art: ["globe-americas", "map"]
 sources: ["https://ourworldindata.org/grapher/forest-area-as-share-of-land-area", "https://ourworldindata.org/grapher/forest-area-km"]
 related: ["wildfire-area-burned-2026", "countries-warmed-most-since-1950", "urban-population-share-2025", "wheat-per-hectare-1961-2024"]

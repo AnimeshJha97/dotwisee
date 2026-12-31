@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 art: ["burger"]
 sources: ["https://ourworldindata.org/grapher/meat-supply-per-person", "https://ourworldindata.org/grapher/per-capita-meat-consumption-by-type-kilograms-per-year", "https://www.fao.org/faostat/en/#data/FBS"]
 related: ["world-food-prices-1990-2026", "adult-obesity-1990-2024", "wheat-per-hectare-1961-2024"]

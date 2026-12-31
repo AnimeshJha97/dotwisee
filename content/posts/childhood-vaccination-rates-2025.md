@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/global-vaccination-coverage", "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/who-unicef-estimates-of-national-immunization-coverage"]
 related: ["measles-cases-1980-2024", "child-mortality-1950-2024", "healthcare-spending-per-person-2000-2023"]
 faq:

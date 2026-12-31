@@ -6,6 +6,7 @@ tags: ["countries", "people"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 art: ["bulb", "plug"]
 sources: ["https://ourworldindata.org/grapher/people-without-electricity-country", "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity", "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"]
 related: ["electricity-use-per-person-2025", "extreme-poverty-by-region-1990-2025", "world-electricity-mix-2000-2025", "human-development-index-2025"]

@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/share-of-adults-defined-as-obese", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/body-mass-index"]
 related: ["meat-per-person-1961-2024", "life-expectancy-1950-2023", "healthcare-spending-per-person-2000-2023", "smoking-rates-2000-2024"]
 faq:

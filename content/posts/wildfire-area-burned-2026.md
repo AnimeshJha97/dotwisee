@@ -6,6 +6,7 @@ tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/annual-area-burnt-by-wildfires", "https://gwis.jrc.ec.europa.eu/"]
 related: ["hottest-years-2026", "countries-warmed-most-since-1950", "wheat-per-hectare-1961-2024"]
 faq:

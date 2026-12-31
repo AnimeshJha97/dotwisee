@@ -6,6 +6,7 @@ tags: ["careers", "money"]
 region: "global"
 kind: "history"
 dataYear: 2023
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable", "https://www.rug.nl/ggdc/productivity/pwt/"]
 related: ["hours-worked-per-year-1950-2023", "richest-countries-ppp-2026", "university-degree-share-1970-2020", "unemployment-rate-by-country-2026"]
 faq:

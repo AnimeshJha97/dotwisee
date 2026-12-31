@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/population-regions-with-projections", "https://population.un.org/wpp/"]
 related: ["fastest-growing-populations-2026", "shrinking-populations-2026", "births-per-woman-1950-2026", "urban-population-share-2025"]
 faq:

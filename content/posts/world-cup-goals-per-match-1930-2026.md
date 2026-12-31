@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://github.com/openfootball/worldcup.json"]
 related: ["world-cup-winners-1930-2026", "most-world-cup-goals-by-country"]
 faq:

@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/fertility-rate-with-projections", "https://population.un.org/wpp/"]
 related: ["births-per-woman-1950-2026", "shrinking-populations-2026", "fastest-growing-populations-2026", "women-in-the-workforce-2025"]
 faq:

@@ -6,6 +6,7 @@ tags: ["countries", "climate"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 art: ["sun", "globe"]
 sources: ["https://ourworldindata.org/grapher/wheat-yields", "https://ourworldindata.org/grapher/wheat-production", "https://www.fao.org/faostat/en/#data/QCL"]
 related: ["meat-per-person-1961-2024", "world-food-prices-1990-2026", "wildfire-area-burned-2026"]

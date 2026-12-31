@@ -6,6 +6,7 @@ tags: ["tech", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx"]
 related: ["objects-in-space-1957-2025", "ai-models-by-country-2026", "military-spending-by-country-2025"]
 faq:

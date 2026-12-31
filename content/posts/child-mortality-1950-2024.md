@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/child-mortality", "https://childmortality.org/"]
 related: ["childhood-vaccination-rates-2025", "life-expectancy-1950-2023", "births-per-woman-1950-2026", "healthcare-spending-per-person-2000-2023"]
 faq:

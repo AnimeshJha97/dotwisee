@@ -6,6 +6,7 @@ tags: ["careers", "people"]
 region: "global"
 kind: "history"
 dataYear: 2023
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/annual-working-hours-per-worker", "https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable", "https://www.rug.nl/ggdc/productivity/pwt/"]
 related: ["labor-productivity-per-hour-1950-2023", "unemployment-rate-by-country-2026", "happiest-countries-2025", "women-in-the-workforce-2025"]
 faq:

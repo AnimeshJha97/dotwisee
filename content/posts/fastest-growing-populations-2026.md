@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/population-growth-rate", "https://population.un.org/wpp/"]
 related: ["shrinking-populations-2026", "births-per-woman-2026", "world-population-by-region-1950-2100", "urban-population-share-2025"]
 faq:

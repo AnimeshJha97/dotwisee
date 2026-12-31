@@ -6,6 +6,7 @@ tags: ["tech"]
 region: "global"
 kind: "history"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/artificial-intelligence-training-computation", "https://epoch.ai/data/ai-models"]
 related: ["ai-models-by-country-2026", "electricity-demand-growth-2025", "objects-in-space-1957-2025"]
 faq:
@@ -61,7 +62,7 @@ data:
 ```chart
 type: column
 title: "Number of AI models trained with more than 10^23 operations"
-subtitle: "By year of publication (2026 is up to early November)"
+subtitle: "By year of publication (2026 is up to mid-December)"
 sort: "none"
 source: "Epoch AI via Our World in Data"
 sourceUrl: "https://ourworldindata.org/grapher/artificial-intelligence-training-computation"
@@ -74,18 +75,18 @@ data:
   - ["2023", 27]
   - ["2024", 39]
   - ["2025", 37]
-  - ["2026", 27]
+  - ["2026", 29]
 ```
 
 - GPT-3 (2020) used about 0.3×10²⁴ operations and GPT-4 (2023) about 21×10²⁴. Today's top model used roughly 940×10²⁴.
 - 26 models in the records were trained with more than 10²⁵ operations, a scale no model reached before 2023.
-- 162 models crossed 10²³ operations, about the scale of GPT-3. In 2019 only one did.
-- The records hold 548 notable models with a known or estimated compute figure.
+- 164 models crossed 10²³ operations, about the scale of GPT-3. In 2019 only one did.
+- The records hold 550 notable models with a known or estimated compute figure.
 
 ## How we made this
 
-We used Epoch AI's database of notable AI models, as published by Our World in Data (downloaded 20 December 2026; the
-newest model is dated 2026-11-05). Compute is the total number of floating-point operations used to train a
+We used Epoch AI's database of notable AI models, as published by Our World in Data (downloaded 31 December 2026; the
+newest model is dated 17 December 2026). Compute is the total number of floating-point operations used to train a
 model; many figures are Epoch AI's estimates rather than numbers the developer published. We grouped versions of the
 same model (such as two GPT-4 snapshots) and show the 30 largest. The yearly growth rate compares the largest run up to
 2026 with the largest of 2010. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/ai-training-compute-2010-2026/`.

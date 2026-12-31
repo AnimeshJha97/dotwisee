@@ -6,6 +6,7 @@ tags: ["careers", "people"]
 region: "global"
 kind: "history"
 dataYear: 2020
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/share-of-the-population-with-completed-tertiary-education", "https://dataexplorer.wittgensteincentre.org/"]
 related: ["years-in-school-1870-2020", "pisa-scores-2003-2025", "labor-productivity-per-hour-1950-2023"]
 faq:

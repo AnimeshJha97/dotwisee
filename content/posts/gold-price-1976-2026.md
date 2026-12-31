@@ -6,6 +6,7 @@ tags: ["money"]
 region: "global"
 kind: "history"
 dataYear: 2026
+checked: "2026-12-31"
 art: ["coin", "chart-up"]
 sources: ["https://www.worldbank.org/en/research/commodity-markets", "https://github.com/datasets/gold-prices", "https://github.com/datasets/cpi-us"]
 related: ["silver-price-1976-2026", "inflation-by-country-2026", "world-food-prices-1990-2026"]

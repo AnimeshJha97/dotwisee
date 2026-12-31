@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/BCA_NGDPD@WEO", "https://www.imf.org/external/datamapper/BCA@WEO"]
 related: ["biggest-economies-2026", "budget-deficits-2026", "government-debt-by-country-2026"]
 faq:

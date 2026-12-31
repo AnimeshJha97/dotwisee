@@ -33,6 +33,7 @@ for (const f of files) {
   if (!data.title) problems.push(`${where}: missing title`);
   if (!dateRe.test(d(data.date))) problems.push(`${where}: date must be "YYYY-MM-DD"`);
   if (data.updated !== undefined && data.updated !== "" && data.updated !== null && !dateRe.test(d(data.updated))) problems.push(`${where}: updated must be "YYYY-MM-DD"`);
+  if (data.checked !== undefined && data.checked !== "" && data.checked !== null && !dateRe.test(d(data.checked))) problems.push(`${where}: checked must be "YYYY-MM-DD"`);
   if (!data.summary) problems.push(`${where}: missing summary`);
   if (!Array.isArray(data.tags) || data.tags.length === 0) problems.push(`${where}: tags must be a non-empty list`);
   if (data.art !== undefined && data.art !== null) {

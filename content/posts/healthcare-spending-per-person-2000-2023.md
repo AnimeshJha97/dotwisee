@@ -6,6 +6,7 @@ tags: ["money", "people"]
 region: "global"
 kind: "history"
 dataYear: 2023
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita", "https://apps.who.int/nha/database"]
 related: ["life-expectancy-1950-2023", "child-mortality-1950-2024", "childhood-vaccination-rates-2025", "human-development-index-2025"]
 faq:

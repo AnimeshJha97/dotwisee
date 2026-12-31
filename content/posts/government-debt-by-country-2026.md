@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO"]
 related: ["budget-deficits-2026", "biggest-economies-2026", "trade-surpluses-deficits-2026", "inflation-by-country-2026"]
 faq:

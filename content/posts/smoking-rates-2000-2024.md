@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/share-of-adults-who-smoke", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/tobacco-control"]
 related: ["alcohol-consumption-2000-2020", "life-expectancy-1950-2023", "adult-obesity-1990-2024"]
 faq:

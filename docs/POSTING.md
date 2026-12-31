@@ -25,6 +25,7 @@ faq:                                # 2 or 3 questions people search for, answer
     a: "Switzerland has the highest average salary, at $6,100 a month in 2026."
 # optional:
 updated: "2027-01-15"       # set when the numbers are refreshed; shown under the headline
+checked: "2026-12-31"       # day you confirmed the data is the newest its source has; shown with the data year
 author: "Name"              # overrides the site's default byline
 image: "/charts/my-preview.png"  # custom 1200x675 share image in public/; otherwise one is drawn from the first chart
 art: ["car", "battery"]     # illustrations on the preview images (names of files in src/art/); "none" for none.

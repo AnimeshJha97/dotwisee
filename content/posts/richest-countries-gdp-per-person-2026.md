@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/NGDPDPC@WEO", "https://www.imf.org/external/datamapper/LP@WEO"]
 related: ["richest-countries-ppp-2026", "biggest-economies-2026", "income-per-person-growth-since-2000", "income-inequality-gini-by-country"]
 faq:

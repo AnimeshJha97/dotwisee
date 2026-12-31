@@ -6,6 +6,7 @@ tags: ["people", "careers"]
 region: "global"
 kind: "history"
 dataYear: 2020
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/mean-years-of-schooling-long-run", "https://dataexplorer.wittgensteincentre.org/"]
 related: ["university-degree-share-1970-2020", "pisa-scores-2003-2025", "human-development-index-2025", "women-in-the-workforce-2025"]
 faq:

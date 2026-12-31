@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/share-of-population-urban", "https://population.un.org/wup/"]
 related: ["world-population-by-region-1950-2100", "fastest-growing-populations-2026", "people-without-electricity-2000-2024"]
 faq:

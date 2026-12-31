@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/economic-inequality-gini-index", "https://pip.worldbank.org/"]
 related: ["extreme-poverty-by-region-1990-2025", "richest-countries-gdp-per-person-2026", "income-per-person-growth-since-2000", "homicide-rates-2000-2024"]
 faq:

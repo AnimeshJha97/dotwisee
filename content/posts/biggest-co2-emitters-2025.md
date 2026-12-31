@@ -6,6 +6,7 @@ tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/annual-co2-emissions-per-country", "https://globalcarbonbudget.org/"]
 related: ["co2-per-person-2025", "cumulative-co2-emissions-1750-2025", "coal-power-share-2025", "countries-warmed-most-since-1950"]
 faq:

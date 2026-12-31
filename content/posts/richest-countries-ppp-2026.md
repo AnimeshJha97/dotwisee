@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/PPPPC@WEO", "https://www.imf.org/external/datamapper/NGDPDPC@WEO"]
 related: ["richest-countries-gdp-per-person-2026", "world-economic-map-1980-2026", "human-development-index-2025", "labor-productivity-per-hour-1950-2023"]
 faq:

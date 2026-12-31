@@ -6,6 +6,7 @@ tags: ["tech", "climate"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/electric-car-sales-share", "https://ourworldindata.org/grapher/electric-car-sales", "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars"]
 related: ["top-oil-producers-1965-2025", "electricity-demand-growth-2025", "co2-per-person-2025", "world-electricity-mix-2000-2025"]
 faq:

@@ -6,6 +6,7 @@ tags: ["careers", "money"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/LUR@WEO"]
 related: ["unemployment-1990-vs-2026", "women-in-the-workforce-2025", "fastest-growing-economies-2026", "labor-productivity-per-hour-1950-2023"]
 faq:

@@ -6,6 +6,7 @@ tags: ["climate", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/cumulative-co-emissions", "https://globalcarbonbudget.org/"]
 related: ["biggest-co2-emitters-2025", "co2-per-person-2025", "countries-warmed-most-since-1950", "top-oil-producers-1965-2025"]
 faq:

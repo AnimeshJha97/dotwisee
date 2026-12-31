@@ -6,6 +6,7 @@ tags: ["careers", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/female-labor-force-participation-rates", "https://ilostat.ilo.org/"]
 related: ["unemployment-rate-by-country-2026", "births-per-woman-2026", "hours-worked-per-year-1950-2023", "years-in-school-1870-2020"]
 faq:

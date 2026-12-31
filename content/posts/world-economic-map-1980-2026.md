@@ -97,6 +97,62 @@ series:
     values: [35.0, 35.3, 34.7, 34.6, 34.5, 35.0, 40.6, 40.5, 40.9, 41.2, 41.7, 42.8, 44.8, 46.8, 49.3, 51.6, 53.6, 55.0, 56.0, 57.2, 57.9, 58.7, 60.0, 60.9]
 ```
 
+## Two countries did most of the shifting
+
+It is common to talk about the rise of "emerging markets", but the gains are very concentrated. China added 17.8 points of world output between 1980 and 2026 and India
+5.8. The next biggest gain, Indonesia's, is 1.2.
+
+```chart
+type: bar
+title: "Who gained and who lost share, 1980 to 2026"
+subtitle: "Change in share of world GDP at purchasing power parity, percentage points"
+decimals: 1
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/PPPSH@WEO"
+note: "The eight biggest gains and the eight biggest losses."
+data:
+  - ["China", 17.8]
+  - ["India", 5.8]
+  - ["Indonesia", 1.2]
+  - ["South Korea", 1.0]
+  - ["Vietnam", 0.7]
+  - ["Taiwan", 0.6]
+  - ["Turkey", 0.6]
+  - ["Bangladesh", 0.5]
+  - ["Brazil", -1.6]
+  - ["Mexico", -1.7]
+  - ["United Kingdom", -1.8]
+  - ["France", -2.4]
+  - ["Italy", -3.0]
+  - ["Germany", -4.1]
+  - ["Japan", -4.6]
+  - ["United States", -7.0]
+```
+
+Not every developing economy moved up. Brazil and Mexico are among the eight biggest losers. Brazil made 4.0% of world output in 1980 and makes 2.3% now. Its economy grew, but
+more slowly than the world's.
+
+## Losing share isn't the same as getting poorer
+
+Shares always add up to 100, so when one country grows quickly the others shrink on paper. The United States lost 7.0 points of world output, the most of any
+country. Yet its output per person went from about $12,600 to $95,200 over the same years, before taking out inflation. The pie became much bigger and its slice became a smaller part of
+it.
+
+## Output is moving to where people live
+
+Part of this change is population catching up with output. China has 17.5% of the world's people and now makes 19.9% of its output. Its share of
+production is now larger than its share of people.
+
+India shows how far there is still to go. It has 18.4% of the people and 8.6% of the output. The United States has 4.3% of the people and makes 14.6%, more than three times its share.
+
+## What comes next?
+
+The IMF's forecast for 2031 points to a slower shift. China's share is expected to rise only from 19.9% to 20.3%, while India's goes from 8.6% to 10.2%. Advanced
+economies slip further, from 39.1% to 36.3%.
+
+If that is right, India will be the main driver of change on this map in the coming years. A forecast that far out is a best guess.
+
 ## How we made this
 
 We used the IMF's GDP based on purchasing power parity as a share of the world total (`PPPSH`) from the World Economic
@@ -106,3 +162,5 @@ comparison does. The IMF's history is for today's borders, so "Russia" and "Germ
 territories. The 2026 values are IMF estimates.
 
 The code is in `data/world-economic-map-1980-2026/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+Population shares use the IMF's population figures (`LP`). The code is in `data/insights/work_education.py`.

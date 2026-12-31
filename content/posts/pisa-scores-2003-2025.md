@@ -7,7 +7,7 @@ region: "global"
 kind: "history"
 dataYear: 2025
 checked: "2026-12-31"
-sources: ["https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-mathematics-scale", "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-reading-scale", "https://www.oecd.org/en/about/programmes/pisa.html"]
+sources: ["https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-mathematics-scale", "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-reading-scale", "https://www.oecd.org/en/about/programmes/pisa.html", "https://ourworldindata.org/grapher/gdp-per-capita-worldbank"]
 related: ["years-in-school-1870-2020", "university-degree-share-1970-2020", "human-development-index-2025"]
 faq:
   - q: "Which country has the best PISA scores?"
@@ -103,9 +103,68 @@ series:
 - About 20 PISA points is roughly a year of schooling, so the drop since 2018 is about a year of lost learning in maths.
 - 86 countries and economies took part; mainland China did not report results.
 
+## Almost everyone is slipping
+
+The fall in the average isn't caused by a few bad results. Of the 70 places with maths scores in both 2018 and 2025, only nine improved.
+
+```chart
+type: bar
+title: "The biggest falls in maths since 2018"
+subtitle: "Points lost between PISA 2018 and PISA 2025"
+highlight: []
+source: "OECD PISA via OWID; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-mathematics-scale"
+data:
+  - ["Slovenia", 49]
+  - ["Norway", 49]
+  - ["Iceland", 45]
+  - ["Malaysia", 43]
+  - ["Finland", 39]
+  - ["Denmark", 39]
+  - ["Cyprus", 39]
+  - ["Sweden", 38]
+  - ["France", 38]
+  - ["Netherlands", 36]
+  - ["Latvia", 36]
+  - ["Germany", 36]
+  - ["Portugal", 33]
+  - ["Malta", 33]
+  - ["Serbia", 32]
+```
+
+Fourteen of the fifteen are in Europe, and they include some of its richest countries. Norway and Slovenia each lost 49 points and Iceland 45. Germany and the
+Netherlands lost 36.
+
+The places that improved mostly started low: Georgia, the Philippines, the United Arab Emirates and Saudi Arabia each gained between 17 and 19 points. Taiwan is the exception. It was already near the top and still
+added 15.
+
+## Finland's long decline
+
+In 2003, when this maths series starts, Finland scored 544 and school systems around the world sent people to study it. By 2025 it was at 469, a loss of 76 points and the largest fall since 2003 among the 36 places
+we can compare. The slide began well before the pandemic, so school closures can't be the whole explanation.
+
+Turkey went the other way over the same period, from 423 to 462. It now scores about the same as Germany and the United States.
+
+## Money helps, up to a point
+
+Poor countries rarely score well, but among richer ones the link fades. Estonia reaches 508 with an income per person of about $41,600, while the United States
+scores 463 with $76,900 and Saudi Arabia 390 with $63,100. Beyond a certain level, how the money is used seems to matter more than how much there is.
+
+## Good at maths or good at reading?
+
+Some places are far stronger in one than the other. In Vietnam, maths scores are 52 points above reading, and in Macao 48. In Chile, Brazil and Costa Rica it is the reverse, with
+reading about 30 points ahead. Scores in the two subjects aren't on exactly the same scale, so treat these gaps as a rough guide.
+
+## Before you compare two countries
+
+PISA tests a sample of pupils, so gaps of a few points can be chance. Some places test only certain regions, and where many
+15-year-olds have already left school, the score describes only those who stayed.
+
 ## How we made this
 
 We used the average maths and reading scores from the OECD's Programme for International Student Assessment (PISA),
 as published by Our World in Data (downloaded 20 December 2026). PISA tests 15-year-olds every three or four years; 2025
 is the latest round. Some places, such as Hong Kong, Macao and Taiwan, take part as separate economies. The "OECD
 average" is the average of OECD member countries in each round. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/pisa-scores-2003-2025/`.
+
+Changes since 2018 and 2003 compare places that took part in both rounds. Income is World Bank GDP per person at purchasing power parity for 2025. The code is in `data/insights/work_education.py`.

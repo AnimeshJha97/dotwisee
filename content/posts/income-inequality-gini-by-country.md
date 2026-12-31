@@ -65,6 +65,59 @@ data:
 - Some countries, including India (23.0), measure what households spend rather than what they earn. Spending is more equal than income, so their scores look lower.
 - Of all 133 countries with recent data, Colombia has the highest score.
 
+## Inequality has fallen in more countries than it has risen
+
+The public debate often assumes that inequality is growing everywhere. Inside most countries, survey data shows the opposite. Of the 101 countries with a survey around 2000 and another since 2018, the Gini index
+is lower now in 77.
+
+```chart
+type: bar
+title: "The biggest falls in inequality since around 2000"
+subtitle: "Points lost on the Gini index between the survey nearest 2000 and the latest one"
+decimals: 1
+highlight: []
+source: "World Bank PIP via OWID; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/economic-inequality-gini-index"
+note: "Survey methods changed in some countries, so treat large falls as approximate."
+data:
+  - ["Malawi", 27.2]
+  - ["Bolivia", 20.7]
+  - ["Nepal", 13.7]
+  - ["Guinea", 13.4]
+  - ["Burkina Faso", 12.5]
+  - ["Dominican Republic", 12.5]
+  - ["Bhutan", 12.4]
+  - ["Maldives", 12.0]
+  - ["El Salvador", 11.7]
+  - ["Syria", 11.1]
+  - ["Mexico", 10.8]
+  - ["Seychelles", 10.7]
+  - ["Tonga", 10.6]
+  - ["Ecuador", 10.4]
+  - ["Paraguay", 10.3]
+```
+
+Latin America stands out twice. It is still one of the most unequal regions, and it is also where some of the clearest improvements happened. Bolivia, the Dominican Republic, El Salvador,
+Mexico, Ecuador and Paraguay all dropped by more than ten points. Brazil fell from 59.0 to 50.3 and still ranks fifth in the world.
+
+## Where the gap has widened
+
+The rises are smaller, and several are in countries known for being equal. Denmark went from 23.8 to 29.9, Germany from 28.7 to 33.7 and Sweden from 27.0 to 29.3. All three remain
+well below the United States, which rose from 40.1 to 41.8.
+
+## What does a Gini score feel like?
+
+The index is hard to picture, so a few anchors help. Below about 28, as in Slovakia, Slovenia, Norway or Belgium, most households are fairly close
+to the middle. Around 40, as in the United States or Mexico, the best-off households receive a much larger slice. Above 50, which today means only six countries in this
+data, a small group takes a very large part of all income.
+
+## Three things the number misses
+
+- **Wealth.** The Gini here covers income or spending, not savings, homes or shares. Wealth is almost always spread far more unevenly than income.
+- **The very rich.** They seldom answer household surveys, so the top is usually undercounted.
+- **The level of income.** A poor country where nearly everyone has little can score better than a rich one where everyone has enough. A low score means equal, not
+  comfortable.
+
 ## How we made this
 
 We used the Gini index from the World Bank's Poverty and Inequality Platform, as published by Our World in Data
@@ -72,3 +125,5 @@ We used the Gini index from the World Bank's Poverty and Inequality Platform, as
 used its latest survey from 2018 to 2025. Some surveys measure income and others consumption, which makes
 countries not perfectly comparable. We picked the 30 countries with the largest populations that have a recent survey.
 Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/income-inequality-gini-by-country/`.
+
+For the change over time we used the survey closest to 2000, from 1997 to 2003, and the latest since 2018. The code is in `data/insights/work_education.py`.

@@ -67,6 +67,61 @@ series:
 - 2025 was gold's best year since 1980, with the average price up 44.1%. The 2026 average is another 29.2% higher.
 - By November 2026 the monthly price was 24% below its February peak.
 
+## When you bought matters more than what you bought
+
+Gold is often described as something that always keeps its value. The record is more mixed. The next chart shows how much buying power someone would have gained by 2026,
+depending on the year they bought.
+
+```chart
+type: bar
+title: "What gold bought in each year has gained by 2026"
+subtitle: "Rise in the average price after US inflation, %"
+suffix: "%"
+sort: none
+highlight: []
+source: "World Bank and US BLS via DataHub; Dotwisee calculation"
+sourceUrl: "https://github.com/datasets/gold-prices"
+data:
+  - ["1980", 81]
+  - ["1985", 352]
+  - ["1990", 355]
+  - ["1995", 430]
+  - ["2000", 724]
+  - ["2005", 486]
+  - ["2010", 138]
+  - ["2015", 172]
+  - ["2020", 95]
+  - ["2025", 25]
+```
+
+A buyer in 2000, near the bottom, has more than eight times the buying power they started with. A buyer in 1980 waited 46 years for a gain of 81%, which is only 1.3% a
+year.
+
+## How often did holding gold lose money?
+
+We tested every possible holding period since 1976, using yearly averages after inflation.
+
+- **Five years:** it lost buying power in 22 of 46 cases.
+- **Ten years:** it lost in 19 of 41.
+- **Twenty years:** it still lost in 11 of 31. The worst case was a fall of 78%.
+
+So waiting longer made losses less common but didn't remove them. Most of the bad periods began between 1979 and the mid-1990s, after the price spike of 1980. Many of the good ones began when few people wanted gold, around the turn of the century.
+
+## What moves the price
+
+Gold pays no interest and no dividend, so its price depends on how much people want to hold it compared with other things. Three forces come up again and again:
+
+- **Interest rates after inflation.** When savings earn little, owning something that pays nothing costs less.
+- **Fear.** Wars, bank failures and doubts about currencies push buyers towards it.
+- **Central banks.** They hold large reserves and can move the market when many of them buy or sell at once.
+
+These explain past moves better than they predict new ones. The fall of 24% from the February 2026 peak to November came in the middle of a record year.
+
+## Read this chart in your own currency
+
+Everything here is in US dollars. If your currency has weakened against the dollar, gold has risen more for you than these figures show. If it has
+strengthened, gold has risen less. Real buyers also pay a dealer's margin and sometimes storage or tax, which the figures leave out.
+
 ## How we made this
 
 Gold prices are the World Bank's monthly averages in US dollars per troy ounce (Commodity Markets "Pink Sheet"), read from
@@ -81,3 +136,5 @@ rounded in code, in `data/gold-price-1976-2026/`.
 
 World Bank data is available under the CC BY 4.0 licence, and US government statistics are in the public domain. DataHub shares
 its copies under the Public Domain Dedication and License. This post describes past prices and is not investment advice.
+
+Holding periods compare yearly averages after inflation, from every starting year with enough years after it. The code is in `data/insights/work_education.py`.

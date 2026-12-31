@@ -7,7 +7,7 @@ region: "global"
 kind: "history"
 dataYear: 2025
 checked: "2026-12-31"
-sources: ["https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty", "https://pip.worldbank.org/"]
+sources: ["https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty", "https://pip.worldbank.org/", "https://ourworldindata.org/grapher/total-population-in-extreme-poverty"]
 related: ["income-inequality-gini-by-country", "income-per-person-growth-since-2000", "people-without-electricity-2000-2024", "richest-countries-gdp-per-person-2026"]
 faq:
   - q: "How many people in the world live in extreme poverty?"
@@ -67,6 +67,60 @@ series:
 - The Middle East, North Africa, Afghanistan and Pakistan region is second highest at 14.6%.
 - The World Bank's nowcast for 2026 is 9.8%, so progress has slowed to a crawl.
 
+## From percentages to people
+
+Shares can fall while the number of poor people grows, if the population grows faster. That is what has happened in Sub-Saharan Africa.
+
+```chart
+type: line
+title: "People living in extreme poverty"
+subtitle: "Millions of people on less than $3 a day (2021 prices), selected years"
+suffix: "M"
+source: "World Bank PIP via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/total-population-in-extreme-poverty"
+x: [1990, 1995, 2000, 2005, 2010, 2015, 2019, 2025]
+series:
+  - name: "Sub-Saharan Africa"
+    values: [321, 384, 425, 432, 442, 465, 500, 584]
+  - name: "South Asia"
+    values: [503, 529, 570, 584, 439, 263, 140, 35]
+  - name: "East Asia & Pacific"
+    values: [1218, 1082, 955, 617, 417, 139, 61, 41]
+  - name: "Middle East, N. Africa, Afg. & Pak."
+    values: [131, 111, 118, 105, 84, 79, 86, 121]
+  - name: "Latin America"
+    values: [91, 89, 94, 79, 50, 37, 40, 27]
+```
+
+Worldwide, the number has dropped from 2,301 million in 1990 to 817 million in 2025. That is about 1.5 billion fewer people, although the world has grown by billions in the
+meantime. In East Asia it fell from 1,218 million to 41 million.
+
+In Sub-Saharan Africa it went from 321 million to 584 million, even though the share of people in poverty fell. The region now has about seven in ten of the world's
+extremely poor people. In 1990 it had about one in seven.
+
+## Most of the progress came early
+
+The world cut its poverty rate from 36.2% to 21.0% in the 2000s, and to 13.4% by 2015. In the ten years since, it has fallen by only 3.5 points.
+
+The reason is arithmetic as much as economics. China and then India moved hundreds of millions of people over the line, and that can happen only once. China isn't the whole
+story, though. Leaving it out, the rate still fell from 32.6% to 12.0%.
+
+South Asia had the most recent leap. It had 439 million people in extreme poverty in 2010 and an estimated 35 million in 2025.
+
+## Africa isn't one story
+
+The western and central part of the region cut its rate from 61.4% to 34.8%. The eastern and southern part moved much less, from 61.6% to 50.5%.
+
+Single countries differ even more. In the Democratic Republic of Congo about 85% of people were below the line at the last survey, and in Mozambique 81%. In Kenya it was 46% and in
+Nigeria 42%.
+
+The Middle East, North Africa, Afghanistan and Pakistan group is the only one where the rate has risen clearly since 2019, from 11.6% to 14.6%.
+
+## What does $3 a day mean?
+
+It isn't $3 at the local exchange rate. The line is adjusted for prices, so it stands for what $3 would buy in the United States in 2021. It covers everything a person
+uses in a day: food, shelter, clothes, transport and medicine, including food that a family grows itself. Someone just above it is still very poor by any ordinary standard.
+
 ## How we made this
 
 We used the World Bank's Poverty and Inequality Platform (PIP) estimates of the share of people living below the
@@ -74,3 +128,5 @@ international poverty line of $3.00 a day in 2021 prices (adjusted for price dif
 by Our World in Data (downloaded 20 December 2026). Recent years are World Bank estimates ("nowcasts") built from
 household surveys and economic growth, because surveys are only done every few years. Regions follow World Bank
 groupings. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/extreme-poverty-by-region-1990-2025/`.
+
+Numbers of people come from the same World Bank data. Country figures are the latest survey since 2017, so their years differ. The code is in `data/insights/work_education.py`.

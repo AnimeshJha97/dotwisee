@@ -81,9 +81,64 @@ series:
 - Of all countries with data, Malawi (0.2%) and Guatemala (0.4%) have the lowest shares.
 - The top country of the 30 has 77.6 times the share of the bottom one.
 
+## Where degrees spread fastest
+
+In 1970 a completed degree was rare almost everywhere. Even in the United States fewer than one adult in four had one, and in most countries it was fewer than one in
+twenty.
+
+```chart
+type: bar
+title: "The biggest rises, 1970 to 2020"
+subtitle: "Change in the share of adults aged 25–64 with a completed tertiary education, percentage points"
+prefix: "+"
+decimals: 1
+highlight: []
+source: "Wittgenstein Centre; Lee and Lee via OWID; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/share-of-the-population-with-completed-tertiary-education"
+data:
+  - ["Russia", 62.6]
+  - ["South Korea", 52.1]
+  - ["Taiwan", 47.1]
+  - ["Ireland", 45.1]
+  - ["Japan", 41.1]
+  - ["United States", 37.6]
+  - ["Cyprus", 35.9]
+  - ["Canada", 33.8]
+  - ["Libya", 31.9]
+  - ["Greece", 29.2]
+  - ["Spain", 28.7]
+  - ["Belgium", 28.3]
+  - ["Cuba", 27.0]
+  - ["Germany", 26.8]
+  - ["New Zealand", 26.8]
+```
+
+Russia's rise is the largest, from 7.2% to 69.8%. South Korea went from 6.2% to 58.3%, and more than half of that came after 2000. Taiwan and Ireland both added more than 45 points.
+Ireland is worth a closer look: it began at 5.2%, about the same level as Japan and Korea, and ended above Japan.
+
+## A world of two halves
+
+The world average of 15.8% describes almost nobody. In North America the share is 44.7% and in Europe 37.0%. In Asia it is 11.5% and in Africa 6.2%.
+
+Growth has slowed at the global level too. The world share rose by 3.6 points in the 1990s, but only by 1.9 in the 2000s and 1.2 in the 2010s. One reason is that the population
+is growing fastest where degrees are least common.
+
+## Does a high share mean a better education?
+
+Not on its own, for three reasons.
+
+- **Systems count differently.** Some countries include short vocational courses after secondary school as tertiary, while others train the same nurses and
+  technicians in schools or on the job. Germany is known for its apprenticeships, which don't show up in this figure.
+- **It counts certificates, not skills.** Two countries with the same share can have very different results in tests of reading or maths. Our post on [PISA
+  scores](/posts/pisa-scores-2003-2025) looks at what 15-year-olds can do.
+- **It covers several generations.** The people counted are 25 to 64, so the figure mixes those who left school in the 1970s with those who left recently.
+  A country that expanded its universities ten years ago will look less educated than its young people are.
+
 ## How we made this
 
 We used the share of people aged 25 to 64 whose highest completed level of education is tertiary, combining the
 Wittgenstein Centre's estimates with Lee and Lee's series, as published by Our World in Data (downloaded 20 December
 2026). The data is given every five years and 2020 is the latest point. We picked the 30 countries with the largest
 populations. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/university-degree-share-1970-2020/`.
+
+Rises cover countries with at least 1 million people and data for both years. Small declines in some countries come from joining two sources, so we don't rank them. The code is in `data/insights/work_education.py`.

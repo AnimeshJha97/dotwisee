@@ -90,9 +90,63 @@ series:
 - The middle of these 30 countries produces about $17.7 an hour.
 - The most productive country of the 30 produces 46.4 times as much per hour as the least productive.
 
+## The great catch-up, and where it stopped
+
+After the Second World War, American workers produced far more per hour than anyone else in this group. The next chart sets the United States at 100 in every year and shows how
+close others have come.
+
+```chart
+type: line
+title: "Output per hour compared with the United States"
+subtitle: "United States = 100, selected years"
+source: "Penn World Table via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable"
+x: [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2023]
+series:
+  - name: "Germany"
+    values: [25, 40, 51, 67, 82, 98, 97, 99]
+  - name: "France"
+    values: [36, 46, 65, 89, 94, 101, 94, 93]
+  - name: "Italy"
+    values: [27, 34, 54, 84, 86, 93, 80, 81]
+  - name: "Japan"
+    values: [16, 20, 35, 51, 66, 76, 70, 59]
+  - name: "South Korea"
+    values: [null, 7, 8, 14, 29, 43, 55, 64]
+  - name: "China"
+    values: [null, 2, 2, 2, 3, 6, 11, 21]
+```
+
+Germany went from a quarter of the American level in 1950 to level by 2000, and has stayed there. France followed almost the same path.
+
+Japan's story is different. It climbed from 16 to 76 by 2000 and then slipped back to 59. Italy lost ground after 2000 too. Catching up isn't guaranteed to last.
+
+South Korea started later and is still rising, from 7 in 1960 to 64. China has gone from 3 in 1990 to 21. Measured per hour, it still has a long way to go.
+
+## Growth has slowed everywhere
+
+In the decades after 1950, output per hour grew by about 6% a year in Germany, Japan, France and Italy. At that speed it doubles roughly every 12 years. Since 2007 the yearly rate has been 1.0% in
+Germany, 0.9% in France and 0.3% in the United Kingdom, while Japan has gone slightly backwards. The United States has slowed least, from 2.7% to 1.3%.
+
+Part of that was bound to happen. Copying machines and methods that already exist is quicker than inventing new ones, so growth cools as a country gets near the
+front. Economists still disagree about why it has cooled so much.
+
+## The fastest climbers since 2000
+
+Among countries with at least a million people, output per hour grew most in Myanmar (7.8 times), China (5.1), Vietnam (4.8) and Romania (4.6). Romania is the surprise. An hour of work there produced
+$10.3 in 2000 and $47.1 in 2023, nearly level with Japan.
+
+## Productive isn't the same as hard-working
+
+Output per hour depends mostly on tools, skills, roads, power supply and what a country sells. A farmer with a hand hoe can work harder than a farmer with a tractor
+and still harvest a fraction as much. That is also why the most productive countries tend to have the [shortest working years](/posts/hours-worked-per-year-1950-2023):
+higher output per hour lets people afford more time off.
+
 ## How we made this
 
 We used labour productivity (GDP divided by total hours worked) from the Penn World Table, as published by Our World in
 Data (downloaded 20 December 2026). Values are in international dollars at 2021 prices, which adjust for inflation and
 for differences in prices between countries. 2023 is the latest year in the Penn World Table. We picked the 30 countries
 with the largest populations in 2023. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/labor-productivity-per-hour-1950-2023/`.
+
+The comparison divides each country's output per hour by the American figure for the same year. The code is in `data/insights/work_education.py`.

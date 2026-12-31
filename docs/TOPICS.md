@@ -1,6 +1,6 @@
 # Topic queue
 
-80 topics planned on 20 Dec 2026 for global readers, and #84 to #101 added on 30 Dec 2026, all checked to have 2026 data. The daily task (docs/DAILY_TASK.md §1) takes the first
+80 topics planned on 20 Dec 2026 for global readers, and #84 to #101 added on 30 Dec 2026, chosen because their sources have 2026 data. The daily task (docs/DAILY_TASK.md §1) takes the first
 unticked topic from the top, posts it, and ticks it in the same commit with the post's slug:
 `- [x] 21. Is 2026 among the hottest years on record? (current, 2026 (to Nov)) → hottest-years-2026`.
 
@@ -102,7 +102,6 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 81. Human Development Index by country (current, 2025). Source: UNDP Human Development Report via OWID. → human-development-index-2025
 - [x] 82. Women in parliament by country (current, 2025). Source: V-Dem via OWID. → women-in-parliament-2025
 - [x] 83. The most forested countries (current, 2025). Source: FAO Forest Resources Assessment 2025 via OWID. → forest-area-by-country-2025
-- [ ] 84. Interest rates around the world (current, December 2026). Source: BIS via DataHub (datasets/central-bank-policy-rates, `data/latest.csv`, CC BY 4.0). Use only central banks still reporting in the newest month.
 - [ ] 85. The cheapest and most expensive countries to live in (current, 2026). Source: IMF WEO, price level = NGDPD / PPPGDP. IMF estimate for 2026. Say it compares prices, not wages.
 - [ ] 86. How long people live, by country (current, 2026). Source: UN WPP via OWID (life-expectancy-at-birth-including-the-un-projections, projected column). UN projection: say so.
 - [ ] 87. Where war has killed the most people in 2026 (current, 2026 so far). Source: UCDP via OWID (deaths-in-armed-conflicts-by-country). **Check:** the 2026 figures cover part of the year; find which months in OWID's notes and state them, or skip.

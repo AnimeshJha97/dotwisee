@@ -1,4 +1,4 @@
-"""The world's electricity generation by source, 2000 to 2025, Ember / Energy Institute via OWID energy-data.
+"""The world's electricity by source: the latest 12 months (Ember monthly data) and full years since 2000 (yearly data), via OWID.
 
 Run: python3 data/world-electricity-mix-2000-2025/fetch.py > data/world-electricity-mix-2000-2025/chart.json
 """
@@ -9,39 +9,28 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "_lib"))
 from dotdata import emit, fetch, rnd  # noqa: E402
+from ember import generation, label, latest, total  # noqa: E402
 
-URL = "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv"
-rows = list(csv.DictReader(io.StringIO(fetch(URL))))
-val = {}
-iso = {}
-for r in rows:
-    iso[r["country"]] = r["iso_code"]
-    for k, v in r.items():
-        if v and k not in ("country", "year", "iso_code"):
-            val[(k, r["country"], int(r["year"]))] = float(v)
+W = "World"
+g, _ = generation()
+end = latest(g["total"], W)
+now = {s: total(g[s], W, end) for s in g}
+old = {s: total(g[s], W, end, 1) for s in g}
+NAMES = {"coal": "Coal", "gas": "Gas", "hydro": "Hydro", "nuclear": "Nuclear", "wind": "Wind", "solar": "Solar", "oil": "Oil and other fossil"}
+share = lambda d, *s: 100 * sum(d[x] for x in s) / d["total"]
+bar = [[n, rnd(share(now, s), 1)] for s, n in NAMES.items()] + [["Bioenergy and other", rnd(share(now, "bioenergy", "other_renewables"), 1)]]
+bar.sort(key=lambda r: -r[1])
 
-
-def is_country(e):
-    return len(iso.get(e, "")) == 3 and not iso[e].startswith("OWID")
-
-SRC = [("coal", "Coal"), ("gas", "Gas"), ("hydro", "Hydro"), ("nuclear", "Nuclear"), ("wind", "Wind"), ("solar", "Solar"), ("oil", "Oil"),
-       ("other_renewables", "Bioenergy and other")]
-Y = max(y for (k, e, y) in val if k == "solar_share_elec" and e == "World")
-bar = sorted(([n, rnd(val[(k + "_share_elec", "World", Y)], 1)] for k, n in SRC), key=lambda r: -r[1])
-years = list(range(2000, Y + 1))
-line = {"x": years, "series": [{"name": n, "values": [rnd(val[(k + "_share_elec", "World", y)], 1) for y in years]}
-                               for k, n in SRC if k in ("coal", "gas", "nuclear", "hydro") ] +
-        [{"name": "Wind and solar", "values": [rnd(val[("wind_share_elec", "World", y)] + val[("solar_share_elec", "World", y)], 1) for y in years]}]}
-ws = {y: val[("wind_share_elec", "World", y)] + val[("solar_share_elec", "World", y)] for y in years}
-twh = {k: rnd(val[(k + "_electricity", "World", Y)]) for k, _ in SRC if (k + "_electricity", "World", Y) in val}
-emit({"year": Y, "bar": bar, "line": line, "facts": {
-    "coal_now": rnd(val[("coal_share_elec", "World", Y)], 1), "coal_2000": rnd(val[("coal_share_elec", "World", 2000)], 1),
-    "coal_peak": max(([y, rnd(val[("coal_share_elec", "World", y)], 1)] for y in years), key=lambda r: r[1]),
-    "ws_now": rnd(ws[Y], 1), "ws_2015": rnd(ws[2015], 1), "ws_2000": rnd(ws[2000], 1),
-    "low_carbon_now": rnd(val[("low_carbon_share_elec", "World", Y)], 1), "fossil_now": rnd(val[("fossil_share_elec", "World", Y)], 1),
-    "fossil_2000": rnd(val[("fossil_share_elec", "World", 2000)], 1), "nuclear_2000": rnd(val[("nuclear_share_elec", "World", 2000)], 1),
-    "nuclear_now": rnd(val[("nuclear_share_elec", "World", Y)], 1),
-    "gen_now_twh": rnd(val[("electricity_generation", "World", Y)]), "gen_2000_twh": rnd(val[("electricity_generation", "World", 2000)]),
-    "twh": twh, "solar_twh_growth_pct": rnd(100 * (val[("solar_electricity", "World", Y)] / val[("solar_electricity", "World", Y - 1)] - 1)),
-    "coal_twh_change_pct": rnd(100 * (val[("coal_electricity", "World", Y)] / val[("coal_electricity", "World", Y - 1)] - 1), 1),
-}})
+rows = csv.DictReader(io.StringIO(fetch("https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv")))
+y = {int(r["year"]): r for r in rows if r["country"] == W and r["solar_share_elec"] and int(r["year"]) >= 2000}
+yrs = sorted(y)
+v = lambda s: [rnd(float(y[k][s + "_share_elec"]), 1) for k in yrs]
+ws = [rnd(float(y[k]["wind_share_elec"]) + float(y[k]["solar_share_elec"]), 1) for k in yrs]
+chg = lambda s: rnd(100 * (now[s] / old[s] - 1), 1)
+FOSSIL = ("coal", "gas", "oil")
+emit({"year": int(end[:4]), "world_to": label(end), "bar": bar,
+      "line": {"x": yrs, "series": [{"name": NAMES[s], "values": v(s)} for s in ("coal", "gas", "hydro", "nuclear")] + [{"name": "Wind and solar", "values": ws}]},
+      "facts": {"total_twh": rnd(now["total"]), "ws": rnd(share(now, "wind", "solar"), 1), "ws_before": rnd(share(old, "wind", "solar"), 1),
+                "ws_2015": ws[yrs.index(2015)], "coal": rnd(share(now, "coal"), 1), "coal_before": rnd(share(old, "coal"), 1),
+                "coal_peak": max(zip(v("coal"), yrs)), "fossil": rnd(share(now, *FOSSIL), 1), "fossil_before": rnd(share(old, *FOSSIL), 1),
+                "low_carbon": rnd(100 - share(now, *FOSSIL), 1), "twh": {s: rnd(now[s]) for s in now}, "change_pct": {s: chg(s) for s in now}}})

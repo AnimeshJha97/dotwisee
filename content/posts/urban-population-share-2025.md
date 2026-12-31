@@ -92,9 +92,89 @@ series:
 - Latin America (81.5%) and Northern America (80.5%) are the most urban regions; Africa (46.4%) is the least.
 - Singapore and a few small territories are counted as 100% urban.
 
+## Countries that changed within one lifetime
+
+```chart
+type: bar
+title: "From countryside to city since 1950"
+subtitle: "Rise in the share of people living in urban areas, 1950 to 2025, in percentage points"
+decimals: 1
+highlight: []
+source: "UN, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/share-of-population-urban"
+data:
+  - ["Gabon", 80.7]
+  - ["Turkey", 73.9]
+  - ["Oman", 70.9]
+  - ["Qatar", 69.4]
+  - ["Libya", 65.7]
+  - ["Angola", 65.5]
+  - ["Botswana", 65.3]
+  - ["Nepal", 64.3]
+  - ["Saudi Arabia", 63.3]
+  - ["South Korea", 60.6]
+  - ["North Korea", 60.2]
+  - ["Jordan", 59.8]
+  - ["Lebanon", 59.0]
+  - ["Mauritania", 58.9]
+  - ["Belarus", 57.9]
+```
+
+In 1950, 27 of the 160 countries we compared had more than half of their people in towns and cities. By 2025 there were 116.
+
+Gabon moved the furthest, from 11.4% urban to 92.1%. Turkey went from 15.6% to 89.5%, South Korea from 20.5% to 81.2% and Botswana from
+2.7% to 68.0%. Someone born in one of these places in 1950 grew up in a country of farmers and villages and is now
+retired in a country of cities.
+
+More recently, many of the fastest movers have been in Asia. Since 2000 the urban share has risen by 35.9 points in Nepal, 31.3 in
+Thailand, 30.5 in Turkey and 29.9 in China. In China alone that is hundreds of millions of people.
+
+## Growing cities, but the countryside has not emptied
+
+```chart
+type: line
+title: "Town and country"
+subtitle: "Billions of people living in urban and rural areas"
+suffix: "B"
+decimals: 2
+source: "UN, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/share-of-population-urban"
+x: [1950, 2000, 2025]
+series:
+  - name: "Urban"
+    values: [0.72, 2.89, 4.76]
+  - name: "Rural"
+    values: [1.78, 3.28, 3.47]
+```
+
+The number of people in urban areas rose from 0.72 billion in 1950 to 4.76 billion in 2025. You might expect the countryside to
+have shrunk by the same process, but it did not. The rural population went up as well, from 1.78 to 3.47 billion. Most of that rise
+came before 2000, and since then it has grown by only about 0.2 billion.
+
+So cities did not grow by emptying villages. The whole population grew, and cities took most of the increase.
+
+## Where it stopped or reversed
+
+In 12 of the 160 countries the urban share is lower now than in 2000. They include Poland, Czechia, Slovakia, Romania and
+Mauritius. The changes are small, three points at most, and partly reflect people moving from city centres to
+villages nearby, from which they still commute.
+
+## The catch with the word "urban"
+
+There is no single definition. Some countries count any settlement above a certain size, and others use a list drawn up by the
+government or look at how many people work in farming. Egypt is a well-known example of a country that looks much more rural on
+paper (42.9% urban) than it does from above, because many large, dense settlements are officially villages. Nepal's jump
+happened partly because the government reclassified many village areas as municipalities.
+
+That makes the trend within one country, and big gaps between countries, more useful than small differences. City
+growth goes along with other changes we track, such as [smaller families](/posts/births-per-woman-1950-2026) and
+[access to electricity](/posts/people-without-electricity-2000-2024).
+
 ## How we made this
 
 We used the UN World Urbanization Prospects estimates of the share of people living in urban areas, as published by Our
 World in Data (downloaded 20 December 2026). We picked the 30 countries with the largest populations in 2025. Each
 country sets its own definition of "urban", so a town of the same size may count as urban in one country and rural in
 another. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/urban-population-share-2025/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/urban-population-share-2025/insights.json`.

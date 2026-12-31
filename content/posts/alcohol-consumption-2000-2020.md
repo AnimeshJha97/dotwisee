@@ -81,9 +81,86 @@ series:
 - In Egypt, Bangladesh, Pakistan and Indonesia, recorded drinking is about 0.1 litres per person.
 - 15 of these 30 countries drink more than the world average.
 
+## A steady average made of opposite trends
+
+```chart
+type: bar
+title: "Where drinking fell the most"
+subtitle: "Fall in litres of pure alcohol per person aged 15+, 2000 to 2020"
+decimals: 1
+highlight: []
+source: "WHO, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol"
+data:
+  - ["Uganda", 6.5]
+  - ["Democratic Republic of Congo", 6.4]
+  - ["Venezuela", 6.2]
+  - ["Ireland", 4.3]
+  - ["Nigeria", 4.2]
+  - ["Portugal", 3.9]
+  - ["France", 3.4]
+  - ["Russia", 3.3]
+  - ["Croatia", 3.3]
+  - ["Burundi", 3.3]
+  - ["South Korea", 3.1]
+  - ["Gambia", 3.1]
+  - ["Italy", 3.0]
+  - ["Greece", 2.9]
+  - ["Eswatini", 2.6]
+```
+
+The world average barely moved in 20 years, but that hides large changes in both directions. Among 154 countries, drinking fell
+by one litre or more in 55 and rose by one litre or more in 21.
+
+Some of the biggest falls were in countries that used to rank near the top. Ireland went from 15.0 to 10.8 litres, France from
+13.7 to 10.3, Portugal from 12.8 to 8.9 and Russia from 13.9 to 10.5. Uganda had the largest fall of all, from 17.8 to 11.3, and
+is still among the heavier-drinking countries.
+
+The rises were mostly in Asia and West Africa. Benin went from 2.5 to 8.8 litres, Vietnam from 3.3 to 8.0, Cambodia from 1.8 to
+6.7 and Mongolia from 2.8 to 7.7. India roughly doubled, from 2.0 to 4.1, which matters a lot for the world total because of its
+size.
+
+## Drinking by region
+
+```chart
+type: bar
+title: "Europe and North America drink about twice the world average"
+subtitle: "Litres of pure alcohol per person aged 15+, 2020"
+decimals: 1
+highlight: []
+source: "WHO, via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol"
+note: "World Bank regions."
+data:
+  - ["North America", 9.9]
+  - ["Europe and Central Asia", 8.9]
+  - ["Latin America and Caribbean", 5.8]
+  - ["East Asia and Pacific", 4.5]
+  - ["Sub-Saharan Africa", 4.2]
+  - ["South Asia", 3.6]
+  - ["Middle East, North Africa, Afghanistan and Pakistan", 0.3]
+```
+
+Europe and Central Asia averaged 8.9 litres per adult and North America 9.9. The world average was 4.9. In the region covering
+the Middle East, North Africa, Afghanistan and Pakistan it was 0.3 litres, since alcohol is banned or restricted in several of
+those countries and many people do not drink for religious reasons. Of the 154 countries, 28 were below one litre per person.
+
+## An average drinker does not exist
+
+Dividing all alcohol by all adults includes everyone who never drinks. Where half of adults don't drink, those who do
+drink twice the national figure. So two countries with the same average can have very different habits: many people having a
+little, or few people having a lot.
+
+The other caution is the year. 2020 is the latest year in this data, and it was an odd one: bars closed, travel stopped and some
+countries banned alcohol sales for a time. We would not read a small drop between 2019 and 2020 as a lasting change. Longer
+trends, like those above, are safer. For other health habits, see [smoking](/posts/smoking-rates-2000-2024) and
+[obesity](/posts/adult-obesity-1990-2024).
+
 ## How we made this
 
 We used WHO estimates of total alcohol consumption per person aged 15 and over, in litres of pure alcohol, as published
 by Our World in Data (downloaded 20 December 2026). The estimate adds recorded sales, home-made and smuggled alcohol and
 alcohol bought by tourists. 2020 is the latest year WHO has published for most countries; 2020 was affected by pandemic
 closures of bars and restaurants. We picked the 30 countries with the largest populations in 2020. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/alcohol-consumption-2000-2020/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/alcohol-consumption-2000-2020/insights.json`. The regional averages are taken straight from the source.

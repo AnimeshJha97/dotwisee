@@ -7,7 +7,7 @@ region: "global"
 kind: "history"
 dataYear: 2024
 checked: "2026-12-31"
-sources: ["https://ourworldindata.org/grapher/child-mortality", "https://childmortality.org/"]
+sources: ["https://ourworldindata.org/grapher/child-mortality", "https://childmortality.org/", "https://ourworldindata.org/grapher/child-deaths-by-life-stage"]
 related: ["childhood-vaccination-rates-2025", "life-expectancy-1950-2023", "births-per-woman-1950-2026", "healthcare-spending-per-person-2000-2023"]
 faq:
   - q: "Which country has the highest child mortality rate?"
@@ -81,9 +81,86 @@ series:
 - In Japan (0.2%) and South Korea (0.3%), only a few children in every 1,000 die before turning five.
 - Nigeria's rate today is about where the world average was in 1981.
 
+## The countries that cut it the most
+
+```chart
+type: bar
+title: "Child deaths since 1990: the biggest cuts"
+subtitle: "Fall in the share of children dying before age five, 1990 to 2024"
+suffix: "%"
+highlight: []
+source: "UN IGME, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/child-mortality"
+data:
+  - ["North Macedonia", 92]
+  - ["Estonia", 89]
+  - ["China", 89]
+  - ["Bolivia", 87]
+  - ["Turkey", 87]
+  - ["Mongolia", 87]
+  - ["Saudi Arabia", 86]
+  - ["Belarus", 85]
+  - ["Latvia", 85]
+  - ["Nicaragua", 84]
+  - ["Peru", 84]
+  - ["Cambodia", 84]
+  - ["El Salvador", 83]
+  - ["Kazakhstan", 82]
+  - ["Georgia", 82]
+```
+
+Child mortality can fall quickly. Of the 157 countries we compared, 138 at least halved
+their child mortality between 1990 and 2024, and 51 cut it by three quarters or more. China went from 5.4% to 0.6%, Turkey from
+7.4% to 1.0% and Bolivia from 11.8% to 1.6%.
+
+Some of the poorest countries are on that list too. In Malawi, 24.4% of children died before five in 1990, nearly one in four. In
+2024 it was 4.9%. Ethiopia fell from 20.2% to 4.5% over the same years and Tanzania from 16.8% to 3.7%.
+
+In 1990, 49 of these countries had a rate of 10% or more. By 2024 three did: Nigeria, Niger and Somalia.
+
+## Where progress was slowest
+
+The smallest improvements were in Palestine (4.5% to 3.8%), Venezuela (3.0% to 2.4%), Zimbabwe (8.4% to 6.5%) and Lesotho (8.5% to
+6.0%). Zimbabwe, Lesotho, Eswatini and Botswana all sit near the bottom of the list. Southern Africa was hit very hard by HIV
+in the 1990s and 2000s, and the rates there rose before they fell: Eswatini went from 6.6% in 1990 to 11.8% around 2004, and Lesotho
+reached 11.5% around 2006. Canada is also near the bottom, but for a
+different reason: it started at 0.8%, so there was little left to cut.
+
+## The first month is now the hardest part
+
+```chart
+type: bar
+title: "When children under five die"
+subtitle: "Millions of deaths worldwide in 2024, by age"
+suffix: "M"
+decimals: 2
+highlight: []
+source: "UN IGME, via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/child-deaths-by-life-stage"
+data:
+  - ["First 28 days", 2.27]
+  - ["28 days to 1 year", 1.35]
+  - ["Ages 1 to 4", 1.24]
+```
+
+About 4.9 million children under five died in 2024, compared with 13.0 million in 1990. The deaths that remain are concentrated
+earlier in life. Newborns in their first 28 days made up 40% of all under-five deaths in 1990 and 47% in 2024. Vaccines, clean
+water and mosquito nets mostly protect older babies and toddlers, while saving newborns depends more on care around the birth
+itself.
+
+## How sure are these numbers?
+
+Many countries with high child mortality do not register every birth and death. The UN fills the gaps with household surveys and a
+statistical model, so figures for poorer countries come with a wider margin of error than those for Japan or Sweden. Figures
+before about 1990 are rougher still. The direction is not in doubt, but small gaps between two countries should not be
+taken as exact. Two related charts: [childhood vaccination rates](/posts/childhood-vaccination-rates-2025) and
+[life expectancy since 1950](/posts/life-expectancy-1950-2023).
+
 ## How we made this
 
 We used the under-five mortality rate from the UN Inter-agency Group for Child Mortality Estimation (UN IGME), combined
 with long-run estimates by Gapminder for earlier years, as published by Our World in Data (downloaded 20 December 2026).
 The rate is the share of newborns who die before reaching age five. We picked the 30 countries with the largest
 populations in 2024. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/child-mortality-1950-2024/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/child-mortality-1950-2024/insights.json`.

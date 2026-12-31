@@ -7,7 +7,7 @@ region: "global"
 kind: "history"
 dataYear: 2026
 checked: "2026-12-31"
-sources: ["https://ourworldindata.org/grapher/population-regions-with-projections", "https://population.un.org/wpp/"]
+sources: ["https://ourworldindata.org/grapher/population-regions-with-projections", "https://population.un.org/wpp/", "https://ourworldindata.org/grapher/population-with-un-projections", "https://ourworldindata.org/grapher/median-age"]
 related: ["fastest-growing-populations-2026", "shrinking-populations-2026", "births-per-woman-1950-2026", "urban-population-share-2025"]
 faq:
   - q: "What is the world population in 2026?"
@@ -65,9 +65,87 @@ series:
 - Europe's population peaked in 2020. Its share of the world falls from 22.0% in 1950 to 5.8% by 2100.
 - After 2084 the world population is projected to shrink slowly, to 10.18 billion in 2100.
 
+## The billions are getting further apart
+
+```chart
+type: bar
+title: "When the world reached each billion"
+subtitle: "Years needed to add the latest billion people"
+suffix: " years"
+sort: none
+highlight: []
+source: "UN World Population Prospects 2024, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/population-with-un-projections"
+note: "The 9th and 10th billion are UN medium projections."
+data:
+  - ["4th billion (1975)", 15]
+  - ["5th billion (1987)", 12]
+  - ["6th billion (1998)", 11]
+  - ["7th billion (2010)", 12]
+  - ["8th billion (2022)", 12]
+  - ["9th billion (2037)", 15]
+  - ["10th billion (2061)", 24]
+```
+
+The world reached 3 billion people in 1960. It then took 15 years to add the next billion, and since then each has taken 11 or 12.
+On the UN's path that is about to change. The ninth billion takes 15 years and arrives in 2037. The tenth takes 24 and
+arrives in 2061. An eleventh never comes.
+
+The slowdown is already visible. The world added about 93 million people in 1990 and is adding about 69 million in 2026. By 2050 the
+UN expects 42 million a year, and close to zero by the 2080s.
+
+## Which countries drive it
+
+```chart
+type: bar
+title: "Where the growth to 2100 comes from"
+subtitle: "Projected change in population from 2026 to 2100, in millions"
+suffix: "M"
+highlight: []
+source: "UN World Population Prospects 2024, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/population-with-un-projections"
+note: "UN medium projection."
+data:
+  - ["Democratic Republic of Congo", 314]
+  - ["Pakistan", 252]
+  - ["Nigeria", 234]
+  - ["Ethiopia", 228]
+  - ["Tanzania", 190]
+  - ["Angola", 110]
+  - ["Afghanistan", 85]
+  - ["Sudan", 84]
+  - ["Egypt", 82]
+  - ["United States", 72]
+```
+
+Among the 160 countries and territories with a million people or more, the UN projects that 92 will have at least half a million
+more people in 2100 than now, and 58 at least half a million fewer. The rest stay about the same. The Democratic Republic of Congo gains the most, 314 million. Pakistan gains 252 million, Nigeria 234 million,
+Ethiopia 228 million and Tanzania 190 million.
+
+One loss is larger than any of those gains. China is projected to go from 1,413 million people to 633 million, a fall of 780
+million. Brazil would lose 50 million and Japan 46 million. India stays first, with about 1,505 million in 2100, close to its
+number today, after rising and then falling back.
+
+## A much older world
+
+In 1950 half of the world's people were younger than 22.2. Today the middle age is 31.1, and in 2100 the UN expects 42.1. Europe
+is at 43.1 already. Africa, at 19.5 today, would reach 35.1 by 2100, older than Asia is now.
+
+One surprise is Latin America. Its middle age was 18.3 in 1950, almost the same as Africa's. By 2100 it is projected to be 49.1, the
+highest of any region, because [birth rates there fell so quickly](/posts/births-per-woman-1950-2026).
+
+## Treat 2100 as a scenario
+
+Nobody can know the birth rate of 2075. The UN publishes a range as well as the middle path shown here, and the
+range for 2100 is wide. Numbers up to about 2050 are firmer, because most of the adults of 2050 have already been born. If birth rates fall faster
+than the UN assumes, as they have in much of East Asia and Latin America, the peak would come earlier and lower. The
+current state of play is in [births per woman in 2026](/posts/births-per-woman-2026).
+
 ## How we made this
 
 We used the UN World Population Prospects 2024: estimates up to 2023 and the medium projection after that, as published
 by Our World in Data (downloaded 20 December 2026). Regions are the UN's continental groupings; "Latin America" includes
 the Caribbean. Projections depend on assumptions about births, deaths and migration and become less certain further
 ahead. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/world-population-by-region-1950-2100/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/world-population-by-region-1950-2100/insights.json`.

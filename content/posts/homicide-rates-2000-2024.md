@@ -78,6 +78,82 @@ series:
 - The middle of these 30 countries has about 3.2 homicides per 100,000 people.
 - The highest rates anywhere are in small Caribbean nations such as Saint Kitts and Nevis (64.2).
 
+## Most countries are safer than they were in 2005
+
+```chart
+type: bar
+title: "Where the homicide rate has fallen the most"
+subtitle: "Fall in homicides per 100,000 people, from about 2005 to the latest year"
+decimals: 1
+highlight: []
+source: "UNODC, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/intentional-homicides-per-100000-people"
+note: "First year 2003 to 2007, latest year 2020 to 2024, whichever each country reported."
+data:
+  - ["El Salvador", 56.7]
+  - ["Venezuela", 24.6]
+  - ["Colombia", 18.1]
+  - ["Guatemala", 17.4]
+  - ["Russia", 16.8]
+  - ["Dominican Republic", 15.0]
+  - ["Jamaica", 12.9]
+  - ["Honduras", 11.5]
+  - ["Kazakhstan", 10.6]
+  - ["Mongolia", 9.9]
+  - ["Paraguay", 9.5]
+  - ["Lithuania", 8.6]
+```
+
+We could compare 95 countries between about 2005 and their latest year. The rate fell in 69 of them, rose in 21 and stayed the
+same in the rest. In 28 countries it at least halved.
+
+El Salvador had the largest drop, from 64.6 per 100,000 in 2005 to 7.9 in 2022. It was not a straight line: the rate passed 100
+in 2015 and was already down to about 17 in 2021, before the mass arrests of gang suspects that began in 2022 and that human
+rights groups have criticised. But big falls have happened in very different places: Russia went from 24.6 to 7.8,
+Kazakhstan from 13.2 to 2.6, Lithuania from 11.2 to 2.6 and Colombia from 43.0 to 24.9.
+
+## The places going the other way
+
+Ecuador went from 15.9 in 2007 to 45.7 in 2023 and is now second only to Jamaica among countries with at least a million people.
+Haiti rose from 5.2 to 41.2 over the same years. Mexico more than doubled, from 9.4 to 24.9, and Costa Rica did too, from 7.9 to
+17.7. In much of the region the violence is closely tied to gangs and drug trafficking routes, and those routes move. A country
+that was calm for decades can change within a few years.
+
+## The regional pattern
+
+```chart
+type: bar
+title: "Homicide rates by region"
+subtitle: "Homicides per 100,000 people, 2024"
+decimals: 1
+highlight: []
+source: "UNODC, via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/intentional-homicides-per-100000-people"
+note: "UN regions."
+data:
+  - ["Latin America and Caribbean", 19.3]
+  - ["Sub-Saharan Africa", 11.7]
+  - ["Northern Africa", 5.2]
+  - ["Northern America", 4.8]
+  - ["Oceania", 3.0]
+  - ["Europe", 2.4]
+  - ["Asia", 2.0]
+```
+
+Latin America and the Caribbean has the highest rate at 19.3 per 100,000, almost four times the world average of 5.1.
+Sub-Saharan Africa follows at 11.7. Asia (2.0) and Europe (2.4) are lowest. At country level, 31 of the 108 countries with recent
+data have fewer than one homicide per 100,000 people a year, while 9 have twenty or more.
+
+## Before you compare two countries
+
+Homicide is the crime that travels best between countries, because a death is hard to hide and the definition is similar almost
+everywhere. It is still not perfect. Some countries count from police records and others from death certificates, and the two can
+disagree. Where the police are weak or do not reach some areas, killings go unrecorded.
+
+National rates also say little about the risk to one person. Violence is usually concentrated in particular districts and among
+young men, so a high national number can sit alongside large areas that are quite safe. And deaths in war are left out: for
+those, see [deaths in armed conflict since 1946](/posts/conflict-deaths-1946-2025).
+
 ## How we made this
 
 We used UNODC's count of victims of intentional homicide per 100,000 people, as published by Our World in Data
@@ -85,3 +161,5 @@ We used UNODC's count of victims of intentional homicide per 100,000 people, as 
 from 2020 to 2024. The world figure is UNODC's estimate. Intentional homicide means a death unlawfully caused on
 purpose; deaths in wars are not included. We picked the 30 countries with the largest populations that have recent data.
 Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/homicide-rates-2000-2024/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/homicide-rates-2000-2024/insights.json`.

@@ -66,9 +66,90 @@ data:
 - The United States fell from 0.9 in 2015 to 0.74 in 2025.
 - The average country scores 0.49, but weighted by population the average is 0.38, because many of the most populous countries score low.
 
+## More countries have gone down than up
+
+```chart
+type: bar
+title: "The largest falls since 2015"
+subtitle: "Drop in the electoral democracy index, 2015 to 2025, on a scale of 0 to 1"
+decimals: 2
+highlight: []
+source: "V-Dem, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/electoral-democracy-index"
+data:
+  - ["Niger", 0.4]
+  - ["Mali", 0.38]
+  - ["El Salvador", 0.34]
+  - ["Tunisia", 0.33]
+  - ["Myanmar", 0.29]
+  - ["Afghanistan", 0.28]
+  - ["Georgia", 0.27]
+  - ["Guinea-Bissau", 0.25]
+  - ["Burkina Faso", 0.24]
+  - ["Hungary", 0.2]
+  - ["Indonesia", 0.19]
+  - ["Hong Kong", 0.19]
+```
+
+We compared scores for 174 countries in 2015 and 2025. In 71 of them the score fell by 0.05 or more. In 21 it rose by that
+much. The rest moved less, which for an index based on expert ratings is close to no change.
+
+The biggest falls have different stories. In Niger, Mali, Burkina Faso, Guinea-Bissau and Myanmar, soldiers took power by force. In
+El Salvador (0.66 to 0.32), Tunisia (0.73 to 0.40), Georgia (0.67 to 0.40) and Hungary (0.62 to 0.42), elections went on, but V-Dem's
+experts judged that courts, media or the opposition had less and less room.
+
+## The countries that improved
+
+Gambia made the largest gain, from 0.24 to 0.64, after its ruler of 22 years lost an election in 2016 and left. Armenia went from 0.35 to
+0.61, Sri Lanka from 0.55 to 0.78 and Malaysia from 0.33 to 0.50. In several of these, one election or one protest movement
+opened the door. Scores can move up as quickly as they move down.
+
+In the last year alone, Mauritius rose the most (0.50 to 0.74), and South Korea went up from 0.72 to 0.82. The United States had the
+largest fall, from 0.84 to 0.74.
+
+## Fifty years in one chart
+
+```chart
+type: line
+title: "Average electoral democracy score by continent"
+subtitle: "Scale of 0 to 1, each person counted equally"
+decimals: 2
+source: "V-Dem, via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/electoral-democracy-index"
+x: [1950, 1975, 1990, 2000, 2012, 2025]
+series:
+  - name: "Europe"
+    values: [0.4, 0.44, 0.64, 0.71, 0.71, 0.64]
+  - name: "North America"
+    values: [0.51, 0.62, 0.7, 0.77, 0.78, 0.65]
+  - name: "South America"
+    values: [0.32, 0.27, 0.74, 0.75, 0.78, 0.7]
+  - name: "Africa"
+    values: [0.1, 0.15, 0.2, 0.36, 0.41, 0.36]
+  - name: "Asia"
+    values: [0.18, 0.23, 0.35, 0.41, 0.4, 0.28]
+```
+
+Seen over a longer time, the picture is more hopeful. The average for South America went from 0.27 in 1975, when much of the region was
+under military rule, to 0.74 in 1990. Africa rose from 0.15 to 0.41 between 1975 and 2012. Since 2012 every continent on the chart has slipped,
+and North America (0.78 to 0.65) and Asia (0.40 to 0.28) the most.
+
+## How to read an expert score
+
+Nobody can measure democracy with a thermometer. V-Dem asks thousands of country experts detailed questions, such as whether the
+opposition can campaign freely, and combines the answers with a statistical model. That is far better than one person's opinion, but it is
+still judgement, and V-Dem publishes a margin of error with each score. Differences of a few hundredths between two countries mean little.
+
+The index also covers elections and the freedoms around them. It does not say whether a government is competent, or whether people are
+well off. To see how many people live under each type of government, read
+[how many people live in a democracy](/posts/people-living-in-democracies-2025). For women's share of seats, see
+[women in parliament](/posts/women-in-parliament-2025).
+
 ## How we made this
 
 We used the electoral democracy index from the Varieties of Democracy (V-Dem) project, as published by Our World in Data
 (downloaded 20 December 2026). The index, built from the ratings of country experts, measures how far elections are free
 and fair, people can vote and organise, and the media and citizens can speak freely. 2025 is the latest year. We picked
 the 30 countries with the largest populations. V-Dem data is free to use with credit; Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/electoral-democracy-score-2025/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data. They are worked out by `data/insights/climate_power.py` and saved in `data/electoral-democracy-score-2025/insights.json`.

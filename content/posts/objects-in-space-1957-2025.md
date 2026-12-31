@@ -7,7 +7,7 @@ region: "global"
 kind: "history"
 dataYear: 2025
 checked: "2026-12-31"
-sources: ["https://ourworldindata.org/grapher/cumulative-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx"]
+sources: ["https://ourworldindata.org/grapher/cumulative-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx", "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"]
 related: ["objects-launched-into-space-2025", "ai-models-by-country-2026", "military-spending-by-country-2025"]
 faq:
   - q: "How many objects have been launched into space?"
@@ -75,9 +75,68 @@ series:
 - The United States has launched 15,677 objects, Russia 3,914 and China 1,759.
 - 47 countries have registered at least one object.
 
+## Six decades, and then the 2020s
+
+```chart
+type: column
+title: "Objects launched in each decade"
+subtitle: "Satellites, probes and other spacecraft launched, all countries"
+sort: none
+highlight: []
+source: "UNOOSA, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"
+note: "The 2020s cover 2020 to 2025."
+data:
+  - ["1957–1969", 1080]
+  - ["1970s", 1428]
+  - ["1980s", 1468]
+  - ["1990s", 1311]
+  - ["2000s", 977]
+  - ["2010s", 2772]
+  - ["2020s", 15829]
+```
+
+For most of the space age the pace hardly changed. The world launched between 977 and 1,468 objects per decade from the 1970s to the
+2000s. The 2000s were actually the quietest decade since the start.
+
+Then it took off. The 2010s brought 2,772 objects, more than the previous two decades together. The first six years of the 2020s brought 15,829.
+More objects went up in 2025 alone (4,510) than in the 1970s, 1980s and 1990s combined (4,207).
+
+## Three eras, three leaders
+
+The country at the front has changed along the way:
+
+- **1957 to 1969:** the United States led with 647 objects, against 406 for the Soviet Union (listed as Russia in this data).
+- **The 1970s and 1980s:** the Soviet Union launched 2,176 objects, more than four times the American total of 503. Its spy satellites lasted only weeks or
+  months, so it needed many replacements.
+- **The 1990s to today:** the two were level in the 1990s, 514 to 510. After that the United States pulled away, and since 2020 it has launched 12,354
+  objects against 347 for Russia.
+
+China passed Russia in the 2010s and has launched 1,215 objects since 2020.
+
+## What changed
+
+Two things happened at the same time. Rockets that can land and fly again cut the cost of reaching orbit. And companies began to build
+networks of thousands of small satellites to provide internet access, where earlier systems used a handful of large ones. SpaceX's Starlink is by far the biggest
+of these, and it is the main reason the American figure has jumped.
+
+Small satellites also have short lives, often around five years. A network like that has to be topped up all the time, so high launch numbers are likely to
+continue even if no new network is added.
+
+## Launched does not mean still up there
+
+The total of 24,865 counts everything ever launched. It includes capsules that came home, probes that left for other planets, and satellites that burned up years ago.
+The number of working satellites is much smaller.
+
+It also leaves things out. Used rocket stages and pieces of broken satellites are not counted, although they are a real danger to anything in orbit. And
+countries are listed by who registered the object, so a satellite built in one place and launched from another may appear under a third. For the
+latest year by country, see [objects launched into space in 2025](/posts/objects-launched-into-space-2025).
+
 ## How we made this
 
 We used the UN Office for Outer Space Affairs (UNOOSA) Online Index of Objects Launched into Outer Space, as published
 by Our World in Data (downloaded 20 December 2026). Objects include satellites, probes, landers, crewed spacecraft and
 space station parts, counted by the country that registered them. Many are no longer in orbit: they have burned up or
 left Earth's orbit. Launch rockets and debris are not counted. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/objects-in-space-1957-2025/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data. They are worked out by `data/insights/climate_power.py` and saved in `data/objects-in-space-1957-2025/insights.json`.

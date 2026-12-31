@@ -7,7 +7,7 @@ region: "global"
 kind: "current"
 dataYear: 2025
 checked: "2026-12-31"
-sources: ["https://ourworldindata.org/grapher/people-living-in-democracies-autocracies", "https://www.v-dem.net/"]
+sources: ["https://ourworldindata.org/grapher/people-living-in-democracies-autocracies", "https://www.v-dem.net/", "https://ourworldindata.org/grapher/political-regime"]
 related: ["electoral-democracy-score-2025", "world-population-by-region-1950-2100", "conflict-deaths-1946-2025"]
 faq:
   - q: "What percentage of the world lives in a democracy?"
@@ -60,6 +60,66 @@ series:
 - Closed autocracies, with no real multi-party elections at all, hold 27.7% of the world's people.
 - In 1950 only 17.6% of people lived in a democracy.
 
+## Counting countries instead of people
+
+```chart
+type: line
+title: "Number of countries under each type of government"
+subtitle: "Countries, by V-Dem's Regimes of the World classification"
+source: "V-Dem, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/political-regime"
+x: [1950, 1975, 1990, 2001, 2012, 2025]
+series:
+  - name: "Liberal democracy"
+    values: [14, 19, 28, 39, 44, 31]
+  - name: "Electoral democracy"
+    values: [9, 16, 33, 47, 49, 55]
+  - name: "Electoral autocracy"
+    values: [26, 41, 47, 55, 60, 54]
+  - name: "Closed autocracy"
+    values: [118, 94, 63, 33, 21, 34]
+```
+
+Here is something that surprised us. In 2001 the world had 86 democracies: 39 liberal and 47 electoral. In 2025 it has 86 again, 31
+liberal and 55 electoral. The number of democracies is the same, yet the share of people living in one has fallen from 53.5% to 26.5%.
+
+The explanation is size. The countries that left the group are much bigger than the ones that joined.
+
+## A few giants move the total
+
+India, with 1,464 million people, was classed as an electoral democracy in 2001 and is an electoral autocracy today. That alone is about
+18% of the world. Indonesia (286 million), Bangladesh (176 million), Mexico (132 million), the Philippines (117 million) and Turkey (88
+million) also moved out of the democratic group.
+
+In the other direction went Nigeria (238 million), Kenya (58 million), Malaysia (36 million) and Nepal (30 million), along with a number of
+small countries such as Armenia, Gambia and Fiji.
+
+Several of these calls are disputed, above all India's. V-Dem's line between an electoral democracy and an electoral autocracy depends on whether
+elections are judged free and fair enough, and other organisations place some of these countries on the other side of it. With a country as big as
+India, one judgement changes the world figure by many percentage points.
+
+## What moved in the last year
+
+Fourteen countries changed category between 2024 and 2025. Two of them explain most of the change in this post's main numbers:
+
+- The United States went from liberal to electoral democracy. That is why the share of people in liberal democracies dropped from 11.2% to 7.5%.
+- Nigeria went from electoral autocracy to electoral democracy.
+
+South Korea and Lithuania moved up to liberal democracy. Bangladesh and Madagascar moved down to closed autocracy. A country near the
+border between two groups can switch back and forth without much changing on the ground, so one year's move should not be
+over-read.
+
+## The four groups in plain words
+
+- **Closed autocracy:** no real choice of leader at all. China is the largest.
+- **Electoral autocracy:** elections are held, but not on fair terms. India and Indonesia are the largest.
+- **Electoral democracy:** elections are free and fair enough to change the government. The United States and Nigeria are the largest.
+- **Liberal democracy:** the same, plus strong courts, a parliament that checks the government, and protected rights. Japan and Germany are the
+  largest.
+
+Four boxes are easy to understand but hide detail. For a score from 0 to 1 for each large country, see
+[the electoral democracy index](/posts/electoral-democracy-score-2025).
+
 ## How we made this
 
 We used the Regimes of the World classification from the V-Dem project, which sorts every country each year into
@@ -67,3 +127,5 @@ closed autocracy, electoral autocracy, electoral democracy or liberal democracy,
 Our World in Data (downloaded 20 December 2026). Shares are of the population covered by the classification. Electoral
 democracies hold free and fair multi-party elections; liberal democracies also protect individual rights and limit
 the government through courts and parliament. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/people-living-in-democracies-2025/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data. They are worked out by `data/insights/climate_power.py` and saved in `data/people-living-in-democracies-2025/insights.json`.

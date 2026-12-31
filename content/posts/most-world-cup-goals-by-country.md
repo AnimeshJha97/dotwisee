@@ -99,9 +99,88 @@ data:
   - ["South Korea", 1.0]
 ```
 
+## Goals scored minus goals let in
+
+```chart
+type: bar
+title: "The best goal difference in World Cup history"
+subtitle: "Goals scored minus goals conceded, all men's World Cups"
+highlight: []
+source: "openfootball; Dotwisee calculation"
+sourceUrl: "https://github.com/openfootball/worldcup.json"
+data:
+  - ["Brazil", 135]
+  - ["Germany", 108]
+  - ["Argentina", 62]
+  - ["France", 61]
+  - ["Italy", 51]
+  - ["Netherlands", 50]
+  - ["Spain", 46]
+  - ["England", 44]
+  - ["Hungary", 30]
+  - ["Portugal", 25]
+  - ["Soviet Union", 19]
+  - ["Yugoslavia", 14]
+```
+
+Total goals reward teams that keep qualifying. Goal difference shows who has actually been better than their opponents. Brazil is first here
+too, with 135 more goals scored than conceded, and now has some distance to Germany at 108. The two are almost level on goals scored, but Germany has let in 135
+and Brazil only 112.
+
+Spain and England are a good comparison. England has scored slightly more goals (124 to 122), but Spain has the better difference, +46 to +44. Mexico has
+been to 18 World Cups and scored 72 goals, yet it has conceded 104. South Korea has the lowest difference of all, 41 scored and 81 conceded.
+
+## The greatest scoring runs in one tournament
+
+```chart
+type: bar
+title: "Most goals by a team at one World Cup"
+subtitle: "Goals scored, with the year of the tournament"
+highlight: []
+source: "openfootball; Dotwisee calculation"
+sourceUrl: "https://github.com/openfootball/worldcup.json"
+data:
+  - ["Hungary 1954", 27]
+  - ["Germany 1954", 25]
+  - ["France 1958", 23]
+  - ["Brazil 1950", 22]
+  - ["France 2026", 20]
+  - ["England 2026", 20]
+  - ["Brazil 1970", 19]
+  - ["Argentina 2026", 19]
+  - ["Argentina 1930", 18]
+  - ["Brazil 2002", 18]
+```
+
+Hungary's 27 goals in 1954 are still the record, and they needed only five matches. That is more than five a game. They beat Germany 8–3 in the group stage
+and then lost the final to the same team.
+
+France and England each scored 20 goals in 2026, which puts them level in fifth place on the all-time list. It should come with a footnote: teams that reached the last four
+in 2026 played eight matches, one more than before.
+
+## The biggest wins
+
+Three matches share the record for the widest margin, nine goals: Hungary 9–0 South Korea in 1954, Yugoslavia 9–0 Zaire in 1974 and
+Hungary 10–1 El Salvador in 1982. The most recent win by eight was Germany's 8–0 against Saudi Arabia in 2002.
+
+Four teams have played at a World Cup and never scored: China, Trinidad and Tobago, Zaire (now the Democratic Republic of Congo) and the Dutch East
+Indies (now Indonesia).
+
+## Why the top of the table barely moves
+
+The five highest-scoring countries have 31% of all World Cup goals between them. Brazil has played at all 23 tournaments and Germany at 21.
+A country that qualifies for the first time today would need to score at Brazil's average rate for well over a hundred matches to catch up, and most
+teams go home after three or four.
+
+That is why we also show goals per match. By that measure Hungary leads, helped by a golden generation in the 1950s, and Germany and Brazil are
+almost identical at 2.09 and 2.08. For how scoring has changed over time, see [goals per match since
+1930](/posts/world-cup-goals-per-match-1930-2026), and for the trophies, [every World Cup winner](/posts/world-cup-winners-1930-2026).
+
 ## How we made this
 
 We added up every goal scored in every men's World Cup match from 1930 to 2026, including extra time but not penalty
 shoot-outs, and credited it to the team the score sheet gives it to (so own goals count for the team that benefited).
 As FIFA does, we count West Germany as Germany. Former countries such as the Soviet Union, Yugoslavia and
 Czechoslovakia are shown separately. The match data comes from the openfootball project's worldcup.json files on GitHub, which are in the public domain (CC0). The code is in `data/most-world-cup-goals-by-country/`.
+
+The extra rankings and shares are our own calculations from the same match data. They are worked out by `data/insights/world_cup_ai.py` and saved in `data/most-world-cup-goals-by-country/insights.json`.

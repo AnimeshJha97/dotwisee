@@ -86,12 +86,12 @@ collections:
         name: kind
         widget: select
         options:
-          - { label: "Current facts (must use this year's data)", value: current }
-          - { label: "History (change over time, up to this year)", value: history }
+          - { label: "Current facts (newest data, never older than last year)", value: current }
+          - { label: "History (change over time, up to the newest year)", value: history }
         default: current
         hint: >
-          Both kinds must reach the current year: in 2026, the newest numbers must be for 2026. Only January to March
-          may still use last year's data.
+          Use the newest data that exists: this year where a source has it, otherwise the latest year published,
+          named in the text.
       - label: Data year
         name: dataYear
         widget: number

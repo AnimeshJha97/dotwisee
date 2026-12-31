@@ -9,10 +9,8 @@ about the world, charts show 20 to 30 countries, and the first chart sets `highl
 leader only). Topics marked **Check** need the noted source or licence confirmed while fetching; if the check
 fails, leave the box unticked, add `(skipped <date>: <reason>)` to the line, and take the next topic.
 
-Kind and data year are the plan; the dataset decides. **Every topic, current or history, must reach the current year**
-(Animesh, 30 Dec 2026; §0 of DAILY_TASK.md). If the data stops earlier, find a newer source or skip the topic; don't
-turn it into a history post that ends in an old year. The skipped topics below planned with 2024 or 2025 data stay
-skipped until this year's data is out.
+Kind and data year are the plan; the dataset decides. **Use the newest data that exists** (Animesh, 30 and 31 Dec 2026;
+§0 of DAILY_TASK.md): this year where any source has it, otherwise the newest year published, named in the post.
 
 Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 

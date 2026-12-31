@@ -15,12 +15,12 @@ const warnings = [];
 const slugRe = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const dateRe = /^\d{4}-\d{2}-\d{2}$/;
 const titles = new Map();
-// Hard rule (Animesh, 30 Dec 2026): every data post published from this date on, current or history, must run up to
-// the current year. Older posts keep the rule they were published under.
-const LATEST_RULE_FROM = "2026-12-31";
-/** Oldest acceptable data year for a post published on `day` ("YYYY-MM-DD"). January to March may still use last year. */
-const requiredYear = (day) => Number(day.slice(0, 4)) - (Number(day.slice(5, 7)) <= 3 ? 1 : 0);
 const artNames = new Set(["none", ...fs.readdirSync(path.join(process.cwd(), "src", "art")).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4))]);
+// Hard rule (Animesh, 30 and 31 Dec 2026): every data post published from this date on, current or history, uses the
+// newest data that exists. If no source has this year yet, last year's (or the newest) data is fine, but someone must
+// have looked: the post then needs a recent `checked` date and has to name its data year in the text.
+const LATEST_RULE_FROM = "2026-12-31";
+const CHECKED_WITHIN_DAYS = 7;
 
 for (const f of files) {
   const slug = f.replace(/\.md$/, "");
@@ -57,9 +57,14 @@ for (const f of files) {
   const isDataPost = Array.isArray(data.sources) && data.sources.length > 0;
   const published = d(data.updated || data.date);
   if (isDataPost && dateRe.test(published) && published >= LATEST_RULE_FROM) {
-    const need = requiredYear(published);
+    const thisYear = Number(published.slice(0, 4));
     const dy = Number(data.dataYear);
-    if (Number.isInteger(dy) && dy < need) problems.push(`${where}: old data: a post published on ${published} needs data up to ${need}, not ${dy}, whether it is current or history. Find a source that has ${need} (python3 data/_lib/newest.py <owid-slug>), or pick another topic`);
+    if (Number.isInteger(dy) && dy < thisYear) {
+      const checked = d(data.checked);
+      const age = (Date.parse(published) - Date.parse(checked)) / 86400000;
+      if (!dateRe.test(checked) || !(age <= CHECKED_WITHIN_DAYS)) problems.push(`${where}: the data stops at ${dy}, not ${thisYear}. Look for a source that has ${thisYear} (docs/DAILY_TASK.md §2.0). If none exists, set checked: to the day you looked, within ${CHECKED_WITHIN_DAYS} days of publishing`);
+      if (!content.replace(/```[\s\S]*?```/g, "").split(/^## /m)[0].includes(String(dy))) problems.push(`${where}: the text must say which year the data is for (${dy})`);
+    }
     // dataYear is typed by hand, so compare it with the year the fetch script computed.
     let computed;
     try {

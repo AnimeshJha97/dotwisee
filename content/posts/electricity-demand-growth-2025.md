@@ -91,6 +91,75 @@ data:
 - The European Union's demand rose 1.0%.
 - South Africa saw the biggest fall of the 30, at -5.4%, followed by the Philippines at -3.8%.
 
+## Percentages and amounts tell different stories
+
+```chart
+type: bar
+title: "Who added the most electricity use"
+subtitle: "Extra demand in the latest 12 months against the 12 months before, in terawatt-hours"
+suffix: " TWh"
+decimals: 1
+highlight: []
+source: "Ember via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/electricity-mix?frequency=monthly"
+data:
+  - ["China", 559.2]
+  - ["United States", 112.3]
+  - ["India", 74.4]
+  - ["Pakistan", 22.2]
+  - ["Canada", 10.2]
+  - ["Malaysia", 8.0]
+  - ["Japan", 7.2]
+  - ["France", 6.4]
+  - ["Norway", 5.7]
+  - ["Turkey", 5.6]
+```
+
+Pakistan grew fastest, but that meant 22 TWh. China's 5.6% meant 559 TWh, which is more than a year of electricity use in France. The world added about 942 TWh in total, so well over half of all the growth was in one country.
+
+The United States is worth a second look. It added 112 TWh, a rise of 2.5%. American demand had been almost flat for much of the past two decades, and new data centres, factories and
+electric heating are among the reasons usually given for the change.
+
+## What supplied the extra power
+
+```chart
+type: bar
+title: "Where the growth came from"
+subtitle: "Change in world generation by source, 12 months to May 2026 against the 12 months before, in terawatt-hours"
+decimals: 1
+highlight: []
+source: "Ember via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/electricity-mix?frequency=monthly"
+data:
+  - ["Solar", 558.9]
+  - ["Wind", 193.0]
+  - ["Hydro", 113.5]
+  - ["Gas", 86.4]
+  - ["Coal", 62.1]
+  - ["Bioenergy", 12.1]
+  - ["Nuclear", -26.0]
+  - ["Oil and other fossil", -59.2]
+```
+
+Solar alone covered 59% of the increase. Together, all low-carbon sources grew by 853 TWh, about nine tenths of the new demand. Fossil fuels supplied the rest.
+
+This is the number to watch. If clean sources grow faster than demand, fossil fuel use for electricity starts to fall. If demand speeds up, as it did here, it doesn't, however many panels are built.
+
+## Five years make the split clearer
+
+One year can be unusual, so we also compared each country with five years earlier. India's demand is up 34.2%, Bangladesh's 30.9%, Pakistan's 30.6% and China's 30.2%. The United States is at 10.1%.
+
+Several rich countries use less than they did: Germany is down 6.0%, France 4.8%, Spain 3.7% and the United Kingdom 2.0%. High prices after 2021, more efficient appliances and less heavy industry all play a part. South
+Africa fell the most, by 9.4%, after years of power cuts and a rush to private solar panels.
+
+## What the numbers miss
+
+Demand here means electricity that passes through the system: what a country generates plus what it imports, minus exports. When a home or a factory makes its own power and nobody records it, demand
+appears to drop although people use as much as before. That matters most in places such as Pakistan and South Africa.
+
+Weather matters as well. A hot summer raises the use of air conditioning, and a mild winter lowers heating. Growth of a point or less should not be over-read. To compare people instead of countries, see
+[electricity use per person](/posts/electricity-use-per-person-2025), and for those with no supply at all, [people without electricity](/posts/people-without-electricity-2000-2024).
+
 ## How we made this
 
 We used Ember's monthly electricity data, as published by Our World in Data and checked on 31 December 2026. A single
@@ -99,3 +168,5 @@ month can't be compared fairly, because sun, wind, heating and cooling change wi
 the world. Big power producers without 2026 figures, such as Saudi Arabia, Iran, Indonesia, Vietnam and Egypt, are left out.
 Demand is generation plus net imports. We compared each country's total with the same 12 months a year earlier. The column chart uses Ember's yearly data, which has full years only, so it ends in 2025. Monthly figures can miss some small-scale generation, so they differ a little from yearly statistics.
 Ember publishes its data under CC BY 4.0. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/electricity-demand-growth-2025/`.
+
+The five-year comparisons, amounts and extra rankings are our own calculations from the same data. Monthly totals are only compared with monthly totals, and yearly with yearly. They are worked out by `data/insights/electricity.py` and saved in `data/electricity-demand-growth-2025/insights.json`.

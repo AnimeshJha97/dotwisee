@@ -101,3 +101,4 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 82. Women in parliament by country (current, 2025). Source: V-Dem via OWID. → women-in-parliament-2025
 - [x] 83. The most forested countries (current, 2025). Source: FAO Forest Resources Assessment 2025 via OWID. → forest-area-by-country-2025
 - [x] 85. The cheapest and most expensive countries to live in (current, 2026). Source: IMF WEO, price level = NGDPD / PPPGDP. → most-expensive-countries-2026
+- [x] 88. The oldest and youngest countries: median age (current, 2026). Source: UN WPP via OWID (median-age, projected column). → median-age-by-country-2026

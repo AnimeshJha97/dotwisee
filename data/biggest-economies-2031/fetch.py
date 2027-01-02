@@ -1,4 +1,4 @@
-"""The world's 30 largest economies in 2031 by GDP in current US dollars, IMF WEO projections, with their 2026 rank.
+"""The world's 30 largest economies in 2031 by GDP in current US dollars, IMF WEO projections, with their 2027 rank.
 
 Run: python3 data/biggest-economies-2031/fetch.py > data/biggest-economies-2031/chart.json
 """
@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "_lib"))
 from dotdata import emit, imf, imf_countries, imf_largest, imf_name, imf_population, rnd  # noqa: E402
 
-Y, NOW = 2031, 2026
+Y, NOW = 2031, 2027
 gdp = imf("NGDPD")
 top = imf_largest(Y, 30)
 now = imf_largest(NOW, 60)

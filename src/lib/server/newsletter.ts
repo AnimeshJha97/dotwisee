@@ -1,3 +1,4 @@
+import moved from "@/lib/moved.json";
 import { site } from "@/lib/site";
 import { getDb, type SubscriberDoc } from "./db";
 import { emailConfigured, sendMany } from "./email";
@@ -40,6 +41,8 @@ export async function sendNewPosts(opts: { dryRun?: boolean } = {}) {
   }
 
   const done = new Set((await sentPosts.find({}, { projection: { _id: 1 } }).toArray()).map((d) => d._id));
+  // A post that only changed its address is not new.
+  for (const [from, to] of Object.entries(moved)) if (done.has(from)) done.add(to);
   const candidates = published.filter((p) => !done.has(p.slug));
   const fresh = [];
   for (const p of candidates) if (await isLive(p.slug)) fresh.push(p);

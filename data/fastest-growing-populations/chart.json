@@ -1,0 +1,185 @@
+{
+ "year": 2027,
+ "bar": [
+  [
+   "Central African Republic",
+   3.25
+  ],
+  [
+   "Somalia",
+   3.09
+  ],
+  [
+   "Democratic Republic of Congo",
+   3.09
+  ],
+  [
+   "Niger",
+   3.08
+  ],
+  [
+   "Chad",
+   3.02
+  ],
+  [
+   "Angola",
+   2.93
+  ],
+  [
+   "Syria",
+   2.84
+  ],
+  [
+   "Mali",
+   2.83
+  ],
+  [
+   "Mozambique",
+   2.75
+  ],
+  [
+   "Tanzania",
+   2.75
+  ],
+  [
+   "Zambia",
+   2.68
+  ],
+  [
+   "Yemen",
+   2.68
+  ],
+  [
+   "Mauritania",
+   2.64
+  ],
+  [
+   "Afghanistan",
+   2.61
+  ],
+  [
+   "Uganda",
+   2.56
+  ],
+  [
+   "Malawi",
+   2.51
+  ],
+  [
+   "Cameroon",
+   2.47
+  ],
+  [
+   "Ethiopia",
+   2.45
+  ],
+  [
+   "Burundi",
+   2.36
+  ],
+  [
+   "Congo",
+   2.34
+  ],
+  [
+   "Benin",
+   2.32
+  ],
+  [
+   "Sudan",
+   2.32
+  ],
+  [
+   "Liberia",
+   2.31
+  ],
+  [
+   "Cote d'Ivoire",
+   2.3
+  ],
+  [
+   "Madagascar",
+   2.3
+  ],
+  [
+   "Equatorial Guinea",
+   2.29
+  ],
+  [
+   "Senegal",
+   2.24
+  ],
+  [
+   "Rwanda",
+   2.19
+  ],
+  [
+   "Oman",
+   2.18
+  ],
+  [
+   "Guinea",
+   2.17
+  ]
+ ],
+ "facts": {
+  "top": [
+   "Central African Republic",
+   3.25
+  ],
+  "second": [
+   "Somalia",
+   3.09
+  ],
+  "third": [
+   "Democratic Republic of Congo",
+   3.09
+  ],
+  "number30": [
+   "Guinea",
+   2.17
+  ],
+  "world": 0.81,
+  "n_africa_top30": 26,
+  "non_africa_top30": [
+   "Syria",
+   "Yemen",
+   "Afghanistan",
+   "Oman"
+  ],
+  "n_over_3": 5,
+  "doubling_years_top": 22,
+  "names_needing_flags": [
+   "Central African Republic",
+   "Somalia",
+   "Democratic Republic of Congo",
+   "Niger",
+   "Chad",
+   "Angola",
+   "Syria",
+   "Mali",
+   "Mozambique",
+   "Tanzania",
+   "Zambia",
+   "Yemen",
+   "Mauritania",
+   "Afghanistan",
+   "Uganda",
+   "Malawi",
+   "Cameroon",
+   "Ethiopia",
+   "Burundi",
+   "Congo",
+   "Benin",
+   "Sudan",
+   "Liberia",
+   "Cote d'Ivoire",
+   "Madagascar",
+   "Equatorial Guinea",
+   "Senegal",
+   "Rwanda",
+   "Oman",
+   "Guinea"
+  ]
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "year": 2027,
+ "bar": [
+  [
+   "Sweden",
+   5.9
+  ],
+  [
+   "Colombia",
+   3.4
+  ],
+  [
+   "Austria",
+   2.9
+  ],
+  [
+   "Switzerland",
+   2.5
+  ],
+  [
+   "Indonesia",
+   2.1
+  ],
+  [
+   "Taiwan",
+   1.7
+  ],
+  [
+   "Japan",
+   0.4
+  ],
+  [
+   "South Korea",
+   0.4
+  ],
+  [
+   "Turkey",
+   0.3
+  ],
+  [
+   "Singapore",
+   0.3
+  ],
+  [
+   "Mexico",
+   0.1
+  ],
+  [
+   "France",
+   -0.1
+  ],
+  [
+   "Belgium",
+   -0.5
+  ],
+  [
+   "Argentina",
+   -0.5
+  ],
+  [
+   "Norway",
+   -0.9
+  ],
+  [
+   "Netherlands",
+   -1.0
+  ],
+  [
+   "Thailand",
+   -1.2
+  ],
+  [
+   "United States",
+   -1.6
+  ],
+  [
+   "United Kingdom",
+   -1.8
+  ],
+  [
+   "Canada",
+   -1.9
+  ],
+  [
+   "Malaysia",
+   -2.1
+  ],
+  [
+   "Australia",
+   -2.2
+  ],
+  [
+   "Germany",
+   -2.5
+  ],
+  [
+   "Italy",
+   -3.1
+  ],
+  [
+   "Poland",
+   -3.1
+  ],
+  [
+   "Philippines",
+   -3.2
+  ],
+  [
+   "Spain",
+   -6.4
+  ],
+  [
+   "Israel",
+   -6.4
+  ],
+  [
+   "Vietnam",
+   -10.1
+  ],
+  [
+   "Ireland",
+   -12.2
+  ]
+ ],
+ "then": [
+  [
+   "Ireland",
+   17.2
+  ],
+  [
+   "Spain",
+   16.2
+  ],
+  [
+   "Vietnam",
+   12.3
+  ],
+  [
+   "Israel",
+   9.6
+  ],
+  [
+   "Italy",
+   8.9
+  ],
+  [
+   "France",
+   8.4
+  ],
+  [
+   "Philippines",
+   8.4
+  ],
+  [
+   "Canada",
+   8.2
+  ],
+  [
+   "Turkey",
+   8.0
+  ],
+  [
+   "Argentina",
+   7.6
+  ],
+  [
+   "United Kingdom",
+   7.1
+  ],
+  [
+   "Australia",
+   6.9
+  ],
+  [
+   "Belgium",
+   6.6
+  ],
+  [
+   "Colombia",
+   6.6
+  ],
+  [
+   "Poland",
+   6.3
+  ],
+  [
+   "Germany",
+   6.2
+  ],
+  [
+   "United States",
+   5.6
+  ],
+  [
+   "Norway",
+   5.2
+  ],
+  [
+   "Netherlands",
+   5.1
+  ],
+  [
+   "Malaysia",
+   5.1
+  ],
+  [
+   "Mexico",
+   2.7
+  ],
+  [
+   "Austria",
+   2.7
+  ],
+  [
+   "Indonesia",
+   2.6
+  ],
+  [
+   "South Korea",
+   2.5
+  ],
+  [
+   "Sweden",
+   2.2
+  ],
+  [
+   "Thailand",
+   2.2
+  ],
+  [
+   "Japan",
+   2.1
+  ],
+  [
+   "Singapore",
+   1.8
+  ],
+  [
+   "Taiwan",
+   1.7
+  ],
+  [
+   "Switzerland",
+   0.5
+  ]
+ ],
+ "facts": {
+  "n": 30,
+  "rose": 11,
+  "fell": 19,
+  "up_most": [
+   [
+    "Sweden",
+    5.9
+   ],
+   [
+    "Colombia",
+    3.4
+   ],
+   [
+    "Austria",
+    2.9
+   ]
+  ],
+  "down_most": [
+   [
+    "Israel",
+    -6.4
+   ],
+   [
+    "Vietnam",
+    -10.1
+   ],
+   [
+    "Ireland",
+    -12.2
+   ]
+  ],
+  "now": {
+   "United States": 4.0,
+   "Germany": 3.7,
+   "United Kingdom": 5.3,
+   "Japan": 2.5,
+   "France": 8.3,
+   "Italy": 5.8,
+   "Canada": 6.3,
+   "South Korea": 2.9,
+   "Mexico": 2.8,
+   "Australia": 4.7,
+   "Spain": 9.8,
+   "Turkey": 8.3,
+   "Indonesia": 4.7,
+   "Netherlands": 4.1,
+   "Poland": 3.2,
+   "Switzerland": 3.0,
+   "Taiwan": 3.4,
+   "Israel": 3.2,
+   "Belgium": 6.1,
+   "Sweden": 8.1,
+   "Argentina": 7.1,
+   "Ireland": 5.0,
+   "Singapore": 2.1,
+   "Norway": 4.3,
+   "Austria": 5.6,
+   "Colombia": 10.0,
+   "Thailand": 1.0,
+   "Malaysia": 3.0,
+   "Vietnam": 2.2,
+   "Philippines": 5.2
+  },
+  "old": {
+   "United States": 5.6,
+   "Germany": 6.2,
+   "United Kingdom": 7.1,
+   "Japan": 2.1,
+   "France": 8.4,
+   "Italy": 8.9,
+   "Canada": 8.2,
+   "South Korea": 2.5,
+   "Mexico": 2.7,
+   "Australia": 6.9,
+   "Spain": 16.2,
+   "Turkey": 8.0,
+   "Indonesia": 2.6,
+   "Netherlands": 5.1,
+   "Poland": 6.3,
+   "Switzerland": 0.5,
+   "Taiwan": 1.7,
+   "Israel": 9.6,
+   "Belgium": 6.6,
+   "Sweden": 2.2,
+   "Argentina": 7.6,
+   "Ireland": 17.2,
+   "Singapore": 1.8,
+   "Norway": 5.2,
+   "Austria": 2.7,
+   "Colombia": 6.6,
+   "Thailand": 2.2,
+   "Malaysia": 5.1,
+   "Vietnam": 12.3,
+   "Philippines": 8.4
+  },
+  "highest_now": [
+   "Colombia",
+   10.0
+  ],
+  "highest_then": [
+   "Ireland",
+   17.2
+  ],
+  "lowest_now": [
+   "Thailand",
+   1.0
+  ]
+ }
+}

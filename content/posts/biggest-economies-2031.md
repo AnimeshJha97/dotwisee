@@ -1,24 +1,25 @@
 ---
-title: "The World's Biggest Economies in 2031: The IMF Forecast"
+title: "The World's Biggest Economies in 2031 (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "By 2031 the IMF expects the world economy to reach $161.7 trillion, with India rising to third place behind the United States and China."
 tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2031
-checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/NGDPD@WEO"]
-related: ["biggest-economies-2026", "fastest-growing-economies-2026", "world-economic-map-1980-2026", "income-per-person-growth-since-2000"]
+related: ["biggest-economies", "fastest-growing-economies", "world-economic-map", "income-per-person-growth-since-2000"]
 faq:
   - q: "Which country will have the largest economy in 2031?"
     a: "The IMF expects the United States to still have the largest economy in 2031, at $39.96 trillion, ahead of China at $28.55 trillion."
   - q: "Which big economies will grow the most by 2031?"
-    a: "India is forecast to grow the most in dollar terms between 2026 and 2031, by 66%, followed by Indonesia (51%) and Vietnam (49%)."
+    a: "India is forecast to grow the most in dollar terms between 2027 and 2031, by 49%, followed by Indonesia (38%) and Vietnam (37%)."
 ---
 
-The IMF's forecasts put the world economy at $161.7 trillion in 2031, up from $128.0 trillion in
-2026. The United States ($39.96T) and China ($28.55T) stay far ahead, but India climbs from 6th
-to 3rd, passing Germany, the United Kingdom and Japan.
+The IMF's forecasts put the world economy at $161.7 trillion in 2031, up from $135.1 trillion in
+2027. The United States ($39.96T) and China ($28.55T) stay far ahead, but India climbs from 4th
+to 3rd, passing Germany.
 
 ```chart
 type: bar
@@ -62,59 +63,59 @@ data:
   - ["Vietnam", 0.81]
 ```
 
-- The fastest-growing big economies in dollar terms are India (+66% from 2026),
-  Indonesia (+51%) and Vietnam (+49%).
-- Vietnam joins the top 30, moving up from 35th in 2026.
-- Russia falls from 8th to 13th, the only big economy the IMF expects
-  to be smaller in dollars in 2031 than in 2026 (-8%).
-- Brazil, Canada and South Korea all move up, while Italy slips from 9th to 11th.
+- The fastest-growing big economies in dollar terms are India (+49% from 2027),
+  Indonesia (+38%) and Vietnam (+37%).
+- Vietnam joins the top 30, moving up from 35th in 2027.
+- Russia falls from 10th to 13th, the only big economy the IMF expects
+  to be smaller in dollars in 2031 than in 2027 (-1%).
+- Canada and South Korea both move up two places, while Italy slips from 9th to 11th.
 
 ```chart
 type: bar
-title: "Expected growth in dollar GDP, 2026 to 2031"
+title: "Expected growth in dollar GDP, 2027 to 2031"
 subtitle: "% change, the 30 biggest economies of 2031"
 suffix: "%"
 source: "IMF, World Economic Outlook"
 sourceUrl: "https://www.imf.org/external/datamapper/NGDPD@WEO"
 data:
-  - ["India", 66]
-  - ["Indonesia", 51]
-  - ["Vietnam", 49]
-  - ["South Korea", 37]
-  - ["Turkey", 34]
-  - ["Taiwan", 34]
-  - ["China", 33]
-  - ["Poland", 32]
-  - ["United Arab Emirates", 31]
-  - ["Israel", 29]
-  - ["United Kingdom", 28]
-  - ["Brazil", 28]
-  - ["Mexico", 28]
-  - ["Singapore", 27]
-  - ["Canada", 26]
-  - ["Saudi Arabia", 25]
-  - ["Ireland", 24]
-  - ["Australia", 23]
-  - ["Spain", 23]
-  - ["Sweden", 23]
-  - ["United States", 22]
-  - ["Switzerland", 21]
-  - ["Netherlands", 18]
-  - ["Germany", 15]
-  - ["Japan", 15]
-  - ["Belgium", 15]
-  - ["France", 14]
-  - ["Italy", 12]
-  - ["Argentina", 11]
-  - ["Russia", -8]
+  - ["India", 49]
+  - ["Indonesia", 38]
+  - ["Vietnam", 37]
+  - ["Turkey", 25]
+  - ["China", 24]
+  - ["Poland", 24]
+  - ["Taiwan", 24]
+  - ["United Arab Emirates", 24]
+  - ["Brazil", 22]
+  - ["United Kingdom", 21]
+  - ["South Korea", 21]
+  - ["Israel", 21]
+  - ["Mexico", 20]
+  - ["Singapore", 20]
+  - ["Canada", 19]
+  - ["Sweden", 19]
+  - ["Switzerland", 18]
+  - ["Ireland", 18]
+  - ["Australia", 17]
+  - ["Spain", 17]
+  - ["Saudi Arabia", 17]
+  - ["United States", 16]
+  - ["Netherlands", 13]
+  - ["Japan", 12]
+  - ["France", 12]
+  - ["Belgium", 12]
+  - ["Argentina", 12]
+  - ["Germany", 11]
+  - ["Italy", 9]
+  - ["Russia", -1]
 ```
 
 ## Half of the growth comes from three countries
 
-The world economy is forecast to gain about $33.7 trillion between 2026 and 2031. The United States supplies 21.7% of that, China 20.8% and India
-8.0%. Together that is about half of the total. No other country adds as much as 4%.
+The world economy is forecast to gain about $26.6 trillion between 2027 and 2031. China supplies 21.1% of that, the United States 20.7% and India
+8.3%. Together that is about half of the total. No other country adds as much as 4%.
 
-So the big names matter most even when they grow slowly. The American economy is expected to add $7.3 trillion in five years, which is more than the whole
+So the big names matter most even when they grow slowly. The American economy is expected to add $5.5 trillion in four years, which is almost as much as the whole
 German economy is worth today.
 
 ## How much of this is real?
@@ -124,59 +125,59 @@ other two changes the picture.
 
 ```chart
 type: bar
-title: "Expected real growth, 2026 to 2031"
+title: "Expected real growth, 2027 to 2031"
 subtitle: "Total growth in output after inflation, %, the 30 biggest economies of 2031"
 suffix: "%"
 highlight: []
 source: "IMF, World Economic Outlook; Dotwisee calculation"
 sourceUrl: "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
 data:
-  - ["India", 39]
-  - ["Vietnam", 35]
-  - ["United Arab Emirates", 31]
-  - ["Indonesia", 29]
-  - ["Saudi Arabia", 25]
-  - ["Turkey", 21]
-  - ["China", 20]
-  - ["Israel", 20]
-  - ["Argentina", 19]
-  - ["Taiwan", 16]
-  - ["Ireland", 14]
-  - ["Singapore", 14]
-  - ["Poland", 13]
-  - ["Brazil", 12]
-  - ["South Korea", 11]
-  - ["Mexico", 11]
-  - ["United States", 10]
-  - ["Australia", 10]
-  - ["Sweden", 10]
-  - ["Canada", 9]
-  - ["Spain", 9]
-  - ["Switzerland", 8]
-  - ["United Kingdom", 7]
-  - ["Netherlands", 7]
-  - ["Belgium", 6]
+  - ["India", 30]
+  - ["Vietnam", 25]
+  - ["Indonesia", 22]
+  - ["United Arab Emirates", 22]
+  - ["Turkey", 17]
+  - ["Saudi Arabia", 16]
+  - ["China", 15]
+  - ["Israel", 15]
+  - ["Argentina", 15]
+  - ["Taiwan", 11]
+  - ["Brazil", 10]
+  - ["Poland", 10]
+  - ["Ireland", 10]
+  - ["Singapore", 10]
+  - ["Mexico", 9]
+  - ["United States", 8]
+  - ["South Korea", 8]
+  - ["Australia", 8]
+  - ["Sweden", 8]
+  - ["Canada", 7]
+  - ["Spain", 7]
+  - ["United Kingdom", 6]
+  - ["Switzerland", 6]
   - ["France", 5]
-  - ["Russia", 5]
-  - ["Germany", 4]
-  - ["Japan", 3]
+  - ["Netherlands", 5]
+  - ["Belgium", 5]
+  - ["Russia", 4]
+  - ["Germany", 3]
   - ["Italy", 3]
+  - ["Japan", 2]
 ```
 
-India still comes first, with output forecast to rise 39% in five years, ahead of Vietnam (35%). The big change is in Europe. The United Kingdom gains 28% in dollars but only
-7% in real terms, and Germany 15% against 4%.
+India still comes first, with output forecast to rise 30% in four years, ahead of Vietnam (25%). The big change is in Europe. The United Kingdom gains 21% in dollars but only
+6% in real terms, and Germany 11% against 3%.
 
-Russia is the odd one out. Its economy is expected to shrink 8% in dollars while producing 5% more, which points to a weaker rouble.
-Falling from 8th to 13th place says more about its currency than its output.
+Russia is the odd one out. Its economy is expected to shrink 1% in dollars while producing 4% more, which points to a weaker rouble.
+Falling from 10th to 13th place says more about its currency than its output.
 
 ## A bigger economy isn't a richer one
 
 India is forecast to be the third-largest economy in 2031, but with about $4,390 per person it would still have the lowest figure in the top 30. Germany,
 which it overtakes, is expected to have many times that. Size decides a country's weight in the world. Output per person says more about daily life.
 
-Taiwan and South Korea are the ones to watch on that second measure. Both are forecast to reach about $60,000 per person, from around $44,000 now.
+Taiwan and South Korea are the ones to watch on that second measure. Both are forecast to reach about $60,000 per person, from $47,000 and $49,000 now.
 
-## How far to trust a five-year forecast
+## How far to trust a forecast like this
 
 Treat the order as a reasonable guess and the exact figures as rough. The IMF updates its outlook twice a year, and wars, oil prices and currency swings have upset many earlier forecasts. The
 places closest together in the ranking are the most likely to swap.
@@ -184,10 +185,10 @@ places closest together in the ranking are the most likely to swap.
 ## How we made this
 
 We used the IMF's GDP in current US dollars (`NGDPD`) from the World Economic Outlook, downloaded from the IMF DataMapper
-API on 20 December 2026. Values after 2025 are IMF projections, and five-year forecasts often change: they assume
+API on 2 January 2027. Values after 2025 are IMF projections, and five-year forecasts often change: they assume
 current exchange rates and policies hold. Dollar GDP includes inflation and currency moves, so a country with fast
 inflation can rise in this ranking even if its real growth is slow. We ranked countries (not regional groups) by their
-2031 value; the rank changes compare with each country's rank in 2026.
+2031 value; the rank changes compare with each country's rank in 2027.
 
 The code is in `data/biggest-economies-2031/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
 

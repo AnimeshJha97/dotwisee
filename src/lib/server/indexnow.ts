@@ -5,12 +5,13 @@ import { postIndex, today } from "./request";
 // The key isn't a secret: search engines check it against public/<key>.txt to confirm we own the site.
 const KEY = "09bc5a89b5cb4a4448a21a83ad3a00e7";
 
-/** Sends the pages that are new since yesterday. Called once a day by /api/notify. */
+/** Sends the pages that are new since yesterday, or were updated in the last three days. Called once a day by /api/notify. */
 export async function pingIndexNow(opts: { dryRun?: boolean } = {}) {
   // Previews and local runs must not announce the live site's pages.
   if (process.env.VERCEL_ENV !== "production") return { status: "skipped", reason: "not production" } as const;
   const yesterday = new Date(Date.now() - 86_400_000).toISOString().slice(0, 10);
-  const fresh = postIndex().filter((p) => !p.draft && p.date >= yesterday && p.date <= today());
+  const lately = new Date(Date.now() - 3 * 86_400_000).toISOString().slice(0, 10);
+  const fresh = postIndex().filter((p) => !p.draft && p.date <= today() && (p.date >= yesterday || p.updated >= lately));
   if (!fresh.length) return { status: "nothing-new" } as const;
   const tags = new Set(fresh.flatMap((p) => p.tags));
   const urlList = [

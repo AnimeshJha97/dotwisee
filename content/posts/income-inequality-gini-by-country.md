@@ -8,7 +8,7 @@ kind: "history"
 dataYear: 2025
 checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/economic-inequality-gini-index", "https://pip.worldbank.org/"]
-related: ["extreme-poverty-by-region-1990-2025", "richest-countries-gdp-per-person-2026", "income-per-person-growth-since-2000", "homicide-rates-2000-2024"]
+related: ["extreme-poverty-by-region", "richest-countries-gdp-per-person", "income-per-person-growth-since-2000", "homicide-rates"]
 faq:
   - q: "Which country has the highest income inequality?"
     a: "Colombia has the highest income inequality of the 133 countries with recent data, with a Gini index of 54.4."

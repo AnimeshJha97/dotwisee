@@ -1,0 +1,146 @@
+{
+ "year": 2027,
+ "bar": [
+  [
+   "Moldova",
+   -0.98
+  ],
+  [
+   "Bosnia and Herzegovina",
+   -0.84
+  ],
+  [
+   "Lithuania",
+   -0.83
+  ],
+  [
+   "Latvia",
+   -0.8
+  ],
+  [
+   "Bulgaria",
+   -0.77
+  ],
+  [
+   "Ukraine",
+   -0.74
+  ],
+  [
+   "Albania",
+   -0.71
+  ],
+  [
+   "Belarus",
+   -0.69
+  ],
+  [
+   "Serbia",
+   -0.68
+  ],
+  [
+   "Armenia",
+   -0.68
+  ],
+  [
+   "Croatia",
+   -0.65
+  ],
+  [
+   "Romania",
+   -0.59
+  ],
+  [
+   "Japan",
+   -0.58
+  ],
+  [
+   "Puerto Rico",
+   -0.57
+  ],
+  [
+   "North Macedonia",
+   -0.55
+  ],
+  [
+   "Estonia",
+   -0.54
+  ],
+  [
+   "Taiwan",
+   -0.46
+  ],
+  [
+   "Greece",
+   -0.44
+  ],
+  [
+   "Cuba",
+   -0.43
+  ],
+  [
+   "Italy",
+   -0.41
+  ],
+  [
+   "Poland",
+   -0.4
+  ],
+  [
+   "Hungary",
+   -0.34
+  ],
+  [
+   "Mauritius",
+   -0.28
+  ],
+  [
+   "Russia",
+   -0.26
+  ],
+  [
+   "Germany",
+   -0.25
+  ],
+  [
+   "China",
+   -0.24
+  ],
+  [
+   "Czechia",
+   -0.22
+  ],
+  [
+   "Slovakia",
+   -0.2
+  ],
+  [
+   "Jamaica",
+   -0.19
+  ],
+  [
+   "Hong Kong",
+   -0.18
+  ]
+ ],
+ "facts": {
+  "n_shrinking": 39,
+  "n_countries": 160,
+  "top": [
+   "Moldova",
+   -0.98
+  ],
+  "second": [
+   "Bosnia and Herzegovina",
+   -0.84
+  ],
+  "third": [
+   "Lithuania",
+   -0.83
+  ],
+  "people_in_shrinking_bn": 2.25,
+  "share_world_pop_in_shrinking": 27,
+  "world_growth": 0.81,
+  "china": -0.24,
+  "japan": -0.58
+ }
+}

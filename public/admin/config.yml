@@ -109,7 +109,7 @@ collections:
         widget: list
         required: false
         hint: >
-          Two to four slugs of closely related posts, comma separated, e.g. gold-price-1976-2026. Linked inside the article.
+          Two to four slugs of closely related posts, comma separated, e.g. gold-price. Linked inside the article.
       - label: Common questions
         name: faq
         widget: list

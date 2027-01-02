@@ -16,7 +16,7 @@ for k, s in t.items():
             full[y] += x
 by = lambda a, b: sorted(([e, rnd(sum(x for (ee, y), x in v.items() if ee == e and a <= y <= b))] for e in {e for e, _ in v if is_country(e, c)}), key=lambda r: -r[1])
 decade = {f"{a}-{min(a + 9, 2025)}": by(a, min(a + 9, 2025))[:5] for a in (1990, 2000, 2010, 2020)}
-save("conflict-deaths-1946-2025", {
+save("conflict-deaths", {
     "columns": list(t), "sum_by_type": {y: rnd(x) for y, x in full.items()},
     "by_period_total": {f"{a}-{b}": rnd(sum(full[y] for y in range(a, b + 1))) for a, b in ((1990, 1999), (2000, 2009), (2010, 2019), (2020, 2025))},
     "by_period_per_year": {f"{a}-{b}": rnd(sum(full[y] for y in range(a, b + 1)) / (b - a + 1)) for a, b in ((1990, 1999), (2000, 2009), (2010, 2019), (2020, 2025))},
@@ -43,12 +43,12 @@ save("countries-warmed-most-since-1950", {
 d, c = owid("life-expectancy-at-birth-including-the-un-projections")
 est, pro = d["life_expectancy__sex_all__age_0__variant_estimates"], d["life_expectancy__sex_all__age_0__variant_medium__projected"]
 L = {**pro, **est}
-BIG = {e for e in million_plus(2026) if is_country(e, c)}
-g = sorted(([e, rnd(L[(e, 2026)] - L[(e, 1950)], 1), rnd(L[(e, 1950)], 1), rnd(L[(e, 2026)], 1)] for e in BIG if (e, 1950) in L), key=lambda r: -r[1])
+BIG = {e for e in million_plus(2027) if is_country(e, c)}
+g = sorted(([e, rnd(L[(e, 2027)] - L[(e, 1950)], 1), rnd(L[(e, 1950)], 1), rnd(L[(e, 2027)], 1)] for e in BIG if (e, 1950) in L), key=lambda r: -r[1])
 s19 = sorted(([e, rnd(L[(e, 2023)] - L[(e, 2019)], 1), rnd(L[(e, 2019)], 1), rnd(L[(e, 2023)], 1)] for e in BIG), key=lambda r: r[1])
 dip = sorted(([e, rnd(min(L[(e, 2020)], L[(e, 2021)]) - L[(e, 2019)], 1), rnd(L[(e, 2019)], 1), rnd(min(L[(e, 2020)], L[(e, 2021)]), 1)] for e in BIG), key=lambda r: r[1])
-save("life-expectancy-1950-2023", {
-    "gain": g, "since_2000": sorted(([e, rnd(L[(e, 2026)] - L[(e, 2000)], 1), rnd(L[(e, 2000)], 1), rnd(L[(e, 2026)], 1)] for e in BIG), key=lambda r: -r[1]), "covid_dip": dip[:15], "still_below_2019_in_2023": [r for r in s19 if r[1] < 0],
-    "over_80": {y: sum(1 for e in BIG if L.get((e, y), 0) >= 80) for y in (1950, 1975, 2000, 2026)}, "under_50": {y: sum(1 for e in BIG if L.get((e, y), 99) < 50) for y in (1950, 1975, 2000, 2026)}, "n": len(BIG),
-    "world": {y: rnd(L[(W, y)], 1) for y in range(1950, 2027)}, "falls": {e: [[y, rnd(L[(e, y)], 1)] for y in (1958, 1959, 1960, 1961, 1962, 1975, 1977, 1985, 1990, 1993, 1994, 1995, 2000, 2004, 2005, 2006, 2026)] for e in ("China", "Rwanda", "Russia", "Zimbabwe", "South Africa", "Eswatini", "Cambodia")},
-    "top": sorted(([e, rnd(L[(e, 2026)], 1)] for e in BIG), key=lambda r: -r[1])[:15], "gap": {y: [rnd(max(L[(e, y)] for e in BIG if (e, y) in L), 1), rnd(min(L[(e, y)] for e in BIG if (e, y) in L), 1)] for y in (1950, 2000, 2026)}})
+save("life-expectancy", {
+    "gain": g, "since_2000": sorted(([e, rnd(L[(e, 2027)] - L[(e, 2000)], 1), rnd(L[(e, 2000)], 1), rnd(L[(e, 2027)], 1)] for e in BIG), key=lambda r: -r[1]), "covid_dip": dip[:15], "still_below_2019_in_2023": [r for r in s19 if r[1] < 0],
+    "over_80": {y: sum(1 for e in BIG if L.get((e, y), 0) >= 80) for y in (1950, 1975, 2000, 2027)}, "under_50": {y: sum(1 for e in BIG if L.get((e, y), 99) < 50) for y in (1950, 1975, 2000, 2027)}, "n": len(BIG),
+    "world": {y: rnd(L[(W, y)], 1) for y in range(1950, 2028)}, "falls": {e: [[y, rnd(L[(e, y)], 1)] for y in (1958, 1959, 1960, 1961, 1962, 1975, 1977, 1985, 1990, 1993, 1994, 1995, 2000, 2004, 2005, 2006, 2027)] for e in ("China", "Rwanda", "Russia", "Zimbabwe", "South Africa", "Eswatini", "Cambodia")},
+    "top": sorted(([e, rnd(L[(e, 2027)], 1)] for e in BIG), key=lambda r: -r[1])[:15], "gap": {y: [rnd(max(L[(e, y)] for e in BIG if (e, y) in L), 1), rnd(min(L[(e, y)] for e in BIG if (e, y) in L), 1)] for y in (1950, 2000, 2027)}})

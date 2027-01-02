@@ -1,109 +1,109 @@
 {
- "year": 2026,
+ "year": 2027,
  "bar": [
   [
    "China",
-   549
+   577
   ],
   [
    "India",
-   256
+   278
   ],
   [
    "Taiwan",
-   174
+   187
   ],
   [
    "Poland",
-   161
-  ],
-  [
-   "Turkey",
-   152
+   169
   ],
   [
    "Indonesia",
-   152
+   163
+  ],
+  [
+   "Turkey",
+   160
   ],
   [
    "Ireland",
-   134
+   140
   ],
   [
    "South Korea",
-   119
+   125
   ],
   [
    "Russia",
-   116
+   119
   ],
   [
    "Singapore",
-   112
+   117
   ],
   [
    "Israel",
-   49
+   53
   ],
   [
    "Brazil",
-   46
+   48
   ],
   [
    "United States",
-   43
+   46
+  ],
+  [
+   "Sweden",
+   37
   ],
   [
    "Australia",
    35
   ],
   [
-   "Sweden",
-   35
-  ],
-  [
    "Germany",
-   28
-  ],
-  [
-   "Netherlands",
-   28
-  ],
-  [
-   "Switzerland",
-   27
-  ],
-  [
-   "Belgium",
-   27
-  ],
-  [
-   "United Kingdom",
-   26
-  ],
-  [
-   "Spain",
-   25
-  ],
-  [
-   "Norway",
-   25
-  ],
-  [
-   "Japan",
-   23
+   30
   ],
   [
    "Saudi Arabia",
-   23
+   30
+  ],
+  [
+   "Netherlands",
+   29
+  ],
+  [
+   "Switzerland",
+   28
+  ],
+  [
+   "Belgium",
+   28
+  ],
+  [
+   "United Kingdom",
+   27
+  ],
+  [
+   "Spain",
+   27
+  ],
+  [
+   "Norway",
+   26
+  ],
+  [
+   "Japan",
+   25
   ],
   [
    "Canada",
-   22
+   24
   ],
   [
    "Argentina",
-   21
+   24
   ],
   [
    "France",
@@ -111,78 +111,78 @@
   ],
   [
    "Mexico",
-   8
+   9
   ],
   [
    "Italy",
-   7
+   8
   ],
   [
    "United Arab Emirates",
-   -30
+   -26
   ]
  ],
  "facts": {
   "top": [
    "China",
-   549
+   577
   ],
   "second": [
    "India",
-   256
+   278
   ],
   "third": [
    "Taiwan",
-   174
+   187
   ],
   "fourth": [
    "Poland",
-   161
+   169
   ],
   "lowest": [
    "United Arab Emirates",
-   -30
+   -26
   ],
   "second_lowest": [
    "Italy",
-   7
+   8
   ],
   "n_doubled": 10,
   "n_below_20": 3,
   "n_fell": 1,
-  "usa": 43,
+  "usa": 46,
   "pop_growth_pct": {
-   "United States": 21,
-   "China": 11,
+   "United States": 22,
+   "China": 10,
    "Germany": 2,
-   "Japan": -3,
+   "India": 41,
    "United Kingdom": 19,
-   "India": 40,
+   "Japan": -4,
    "France": 14,
-   "Russia": -2,
-   "Italy": 3,
    "Brazil": 23,
+   "Italy": 3,
+   "Russia": -3,
    "Canada": 35,
    "South Korea": 10,
-   "Mexico": 35,
-   "Australia": 47,
-   "Spain": 23,
-   "Turkey": 34,
-   "Indonesia": 39,
-   "Netherlands": 14,
-   "Saudi Arabia": 102,
-   "Switzerland": 27,
+   "Mexico": 36,
+   "Australia": 48,
+   "Spain": 24,
+   "Turkey": 35,
+   "Indonesia": 41,
+   "Netherlands": 15,
+   "Saudi Arabia": 107,
    "Poland": -5,
+   "Switzerland": 28,
    "Taiwan": 4,
+   "Israel": 67,
    "Belgium": 17,
-   "Argentina": 30,
-   "Israel": 64,
-   "Sweden": 21,
-   "Ireland": 45,
-   "Singapore": 52,
-   "United Arab Emirates": 265,
-   "Norway": 26
+   "Sweden": 22,
+   "Argentina": 32,
+   "Ireland": 46,
+   "Singapore": 53,
+   "United Arab Emirates": 271,
+   "Norway": 27
   },
-  "world_real_gdp_growth_pct": 142
+  "world_real_gdp_growth_pct": 151
  }
 }

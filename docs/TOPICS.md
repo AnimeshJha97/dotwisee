@@ -100,10 +100,10 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 81. Human Development Index by country (current, 2025). Source: UNDP Human Development Report via OWID. → human-development-index-2025
 - [x] 82. Women in parliament by country (current, 2025). Source: V-Dem via OWID. → women-in-parliament-2025
 - [x] 83. The most forested countries (current, 2025). Source: FAO Forest Resources Assessment 2025 via OWID. → forest-area-by-country-2025
-- [ ] 85. The cheapest and most expensive countries to live in (current, 2026). Source: IMF WEO, price level = NGDPD / PPPGDP. IMF estimate for 2026. Say it compares prices, not wages.
+- [x] 85. The cheapest and most expensive countries to live in (current, 2026). Source: IMF WEO, price level = NGDPD / PPPGDP. → most-expensive-countries-2026
 - [ ] 86. How long people live, by country (current, 2026). Source: UN WPP via OWID (life-expectancy-at-birth-including-the-un-projections, projected column). UN projection: say so.
 - [ ] 87. Where war has killed the most people in 2026 (current, 2026 so far). Source: UCDP via OWID (deaths-in-armed-conflicts-by-country). **Check:** the 2026 figures cover part of the year; find which months in OWID's notes and state them, or skip.
-- [ ] 88. The oldest and youngest countries: median age (current, 2026). Source: UN WPP via OWID (median-age, projected column).
+- [x] 88. The oldest and youngest countries: median age (current, 2026). Source: UN WPP via OWID (median-age, projected column). → median-age-by-country-2026
 - [ ] 89. Oil prices: the biggest highs and crashes (history, 1987-2026). Source: EIA via DataHub (datasets/oil-prices, Brent monthly, public domain).
 - [ ] 90. How much governments collect: revenue as a share of GDP (current, 2026). Source: IMF Fiscal Monitor (GGR_G01_GDP_PT).
 - [ ] 91. Where 2026 was hotter than normal, by country (current, January to November 2026). Source: Copernicus ERA5 via OWID (country-level-monthly-temperature-anomalies). Compare the same months.

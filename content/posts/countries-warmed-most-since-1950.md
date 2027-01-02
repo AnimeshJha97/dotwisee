@@ -1,9 +1,11 @@
 ---
-title: "The Countries That Warmed the Most Since the 1950s"
+title: "Countries That Warmed the Most Since 1950 (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "The world warmed 1.1°C between the 1950s and 2017–2026. Saudi Arabia and South Sudan warmed most, 2.8°C, among 93 countries of 10M+ people."
+scene: "heat"
+poster: "These Countries Heated Up Most"
 tags: ["climate", "countries"]
 region: "global"
 kind: "history"

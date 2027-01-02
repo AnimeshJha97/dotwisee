@@ -1,12 +1,15 @@
 ---
-title: "Where Extreme Poverty Is Falling Fastest, 1990 to 2025"
+title: "Where Extreme Poverty Is Falling Fastest (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "9.9% of the world lived on less than $3 a day in 2025, down from 43.4% in 1990. In Sub-Saharan Africa the share is still 44.1%."
+scene: "new-shop"
+poster: "Where Extreme Poverty Remains"
 tags: ["money", "people"]
 region: "global"
 kind: "history"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/share-of-population-in-extreme-poverty", "https://pip.worldbank.org/", "https://ourworldindata.org/grapher/total-population-in-extreme-poverty"]
 related: ["income-inequality-gini-by-country", "income-per-person-growth-since-2000", "people-without-electricity", "richest-countries-gdp-per-person"]
 faq:

@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "The world has 8.37 billion people in 2027, up from 2.49 billion in 1950. The UN expects a peak of 10.29 billion in 2084, with Africa at 37.5% by 2100."
+scene: "crowd"
+poster: "Where the World Lives"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"

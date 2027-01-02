@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "In 1950 the average woman had 4.85 children; in 2027 the figure is 2.22. In the Philippines and Iran it fell by more than 5 children per woman."
+scene: "baby"
+poster: "The Great Baby Bust"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"

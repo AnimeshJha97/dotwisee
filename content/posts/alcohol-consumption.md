@@ -1,12 +1,15 @@
 ---
-title: "How Much Alcohol People Drink, by Country, 2000 to 2020"
+title: "Alcohol Consumption by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The average adult drank 4.9 litres of pure alcohol in 2020. Germany drank the most of the 30 most populous countries (11.8 litres)."
+scene: "wine"
+poster: "Who Drinks the Most Alcohol?"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2020
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol", "https://www.who.int/data/gho/data/themes/global-information-system-on-alcohol-and-health"]
 related: ["smoking-rates", "life-expectancy", "adult-obesity", "happiest-countries"]
 faq:

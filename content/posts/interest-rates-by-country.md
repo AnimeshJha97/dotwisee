@@ -1,15 +1,17 @@
 ---
-title: "Ranked: Interest Rates by Country (December 2026)"
+title: "Interest Rates by Country, Ranked (2027 Update)"
 date: "2026-12-31"
-summary: "Turkey has the highest central bank interest rate, 36%, and Switzerland the lowest, 0%. 23 of 35 central banks have higher rates than a year ago."
+updated: "2027-01-02"
+summary: "In December 2026 Turkey had the highest central bank interest rate, 36%, and Switzerland the lowest, 0%. 23 of 35 central banks had higher rates than a year before."
+scene: "bank"
+poster: "The World's Highest Interest Rates"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://data.bis.org/topics/CBPOL", "https://github.com/datasets/central-bank-policy-rates"]
 related: ["inflation-by-country", "government-debt-by-country", "gold-price", "fastest-growing-economies"]
-art: ["bank", "banknotes"]
 faq:
   - q: "Which country has the highest interest rate in 2026?"
     a: "Turkey has the highest central bank interest rate of the 35 compared, at 36% in December 2026, followed by Russia at 14% and Brazil at 13.75%."
@@ -119,7 +121,49 @@ series:
 ```
 
 The long view shows how unusual the 2010s were. The US rate ended 2021 at 0.125% and 2023 at
-5.375%. It then fell to 3.625% by the end of 2025 before rising again this year.
+5.375%. It then fell to 3.625% by the end of 2025 before rising again in 2026.
+
+## What is left after inflation
+
+A high rate does not always mean a good return. If prices rise as fast as your savings, you gain nothing. So we took each country's policy rate and
+subtracted the inflation the IMF expects there in 2027.
+
+```chart
+type: bar
+title: "Interest rates after inflation"
+subtitle: "Central bank rate in December 2026 minus the IMF's inflation forecast for 2027, percentage points"
+unit: " pts"
+highlight: []
+source: "Bank for International Settlements; IMF"
+sourceUrl: "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+data:
+  - ["Brazil", 9.7]
+  - ["Turkey", 9.5]
+  - ["Russia", 9.2]
+  - ["Colombia", 6.8]
+  - ["Iceland", 4.4]
+  - ["Indonesia", 3.5]
+  - ["South Africa", 3.4]
+  - ["Mexico", 2.7]
+  - ["Hungary", 2.7]
+  - ["Saudi Arabia", 2.6]
+  - ["Denmark", -0.2]
+  - ["North Macedonia", -0.3]
+  - ["Euro area", -0.3]
+  - ["Thailand", -0.7]
+  - ["Switzerland", -0.8]
+  - ["Japan", -1.1]
+```
+
+Turkey's 36% shrinks to 9.5 points, because prices there are expected to rise 26.5%. Brazil comes first instead, with 9.7 points.
+In six places the rate is below expected inflation: Denmark, North Macedonia, the euro area, Thailand, Switzerland and Japan. Japan has the
+widest gap, 1.1 points, even after its rises.
+
+## Why it matters to you
+
+When a central bank raises its rate, new mortgages, car loans and credit cards usually get dearer within months, and savings accounts pay a
+little more. The middle rate of these 35 central banks went from 4% to 4.5% in a year, so borrowing has become more expensive in most of them. See
+[inflation by country](/posts/inflation-by-country) for how fast prices are rising.
 
 ## How we made this
 

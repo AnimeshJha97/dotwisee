@@ -1,12 +1,15 @@
 ---
-title: "Every World Cup Winner, 1930 to 2026"
+title: "Every World Cup Winner Since 1930 (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Spain won the 2026 World Cup, beating Argentina in the final. Only 8 countries have won the 23 tournaments; Brazil leads with 5."
+scene: "champion"
+poster: "Who Won the Most World Cups?"
 tags: ["countries", "people"]
 region: "global"
 kind: "history"
 dataYear: 2026
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://github.com/openfootball/worldcup.json"]
 related: ["most-world-cup-goals-by-country", "world-cup-goals-per-match"]
 faq:

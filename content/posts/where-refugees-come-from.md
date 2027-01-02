@@ -1,12 +1,15 @@
 ---
-title: "Where the World's Refugees Come From (2025)"
+title: "Where the World's Refugees Come From (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "28.3 million people were refugees in 2025. Almost half came from just three countries: Ukraine (5.2M), Syria (4.9M) and Sudan (2.8M)."
+scene: "refugee-road"
+poster: "Where Refugees Come From"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/refugee-population-by-country-or-territory-of-origin", "https://www.unhcr.org/refugee-statistics/"]
 related: ["countries-hosting-most-refugees", "conflict-deaths", "where-migrants-live"]
 faq:

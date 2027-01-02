@@ -1,9 +1,11 @@
 ---
-title: "Deaths in Armed Conflicts, 1946 to 2026"
+title: "Deaths in Armed Conflicts Since 1946 (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "At least 108,594 people were killed in armed conflicts from January to September 2026, 59% of them in Ukraine. 2025 was the 3rd-deadliest year since 1946."
+scene: "peace"
+poster: "Where Wars Cost Most Lives"
 tags: ["countries", "people"]
 region: "global"
 kind: "history"

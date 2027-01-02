@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Among 30 big economies, Colombia has the highest unemployment in 2027 at 10.0%, just ahead of Spain, and Singapore the lowest at 2.1%."
+scene: "jobs"
+poster: "Where Jobs Are Hardest to Find"
 tags: ["careers", "money"]
 region: "global"
 kind: "current"

@@ -1,12 +1,15 @@
 ---
-title: "Healthcare Spending per Person, by Country, 2000 to 2023"
+title: "Healthcare Spending per Person by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The world spent $1,891 per person on healthcare in 2023, adjusted for prices. The United States spent $13,473, 481 times Sudan's $28."
+scene: "hospital"
+poster: "Who Spends Most on Health?"
 tags: ["money", "people"]
 region: "global"
 kind: "history"
 dataYear: 2023
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita", "https://apps.who.int/nha/database", "https://ourworldindata.org/grapher/life-expectancy", "https://ourworldindata.org/grapher/total-healthcare-expenditure-gdp", "https://ourworldindata.org/grapher/share-of-out-of-pocket-expenditure-on-healthcare"]
 related: ["life-expectancy", "child-mortality", "childhood-vaccination-rates", "human-development-index"]
 faq:

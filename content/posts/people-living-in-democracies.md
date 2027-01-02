@@ -1,12 +1,15 @@
 ---
-title: "How Many People Live in Democracies? (2025)"
+title: "How Many People Live in Democracies? (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Only 26.5% of the world's people lived in a democracy in 2025, and just 7.5% in a liberal democracy. 73.5% lived under some form of autocracy."
+scene: "ballot"
+poster: "How Many Live in Democracies?"
 tags: ["countries", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/people-living-in-democracies-autocracies", "https://www.v-dem.net/", "https://ourworldindata.org/grapher/political-regime"]
 related: ["electoral-democracy-score", "world-population-by-region", "conflict-deaths"]
 faq:

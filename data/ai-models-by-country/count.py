@@ -41,6 +41,7 @@ ends = [cutoff if y == last else f"{y}-12-31" for y in years]
 known = [cs for _, cs in models if cs]
 json.dump({
     "asOf": cutoff,
+    "year": last,
     "bar": sorted(([c, n] for c, n in now.items()), key=lambda r: (-r[1], r[0])),
     "line": {"x": years, "series": [{"name": c, "values": [counts(e)[c] for e in ends]} for c in top]},
     "facts": {

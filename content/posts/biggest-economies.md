@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "The IMF expects a world economy of $135.1 trillion in 2027. The United States ($34.44T) and China ($22.94T) make up 42.5% of it. India moves up to 4th."
+scene: "economy"
+poster: "The World's Biggest Economies"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

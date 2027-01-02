@@ -1,13 +1,15 @@
 ---
-title: "World Food Prices: The Most Expensive Years, 1990 to 2026"
+title: "World Food Prices: The Most Expensive Years (2027 Update)"
 date: "2026-12-24"
-summary: "World food prices averaged 130.7 points in 2026, the third highest year since 1990 and 37.6% above 2019. Vegetable oils and meat hit their highest yearly averages in that time."
+updated: "2027-01-02"
+summary: "World food prices averaged 130.7 points in 2026, the third highest year since 1990 and 37.6% above 2019. Meat and vegetable oils hit their highest averages."
+scene: "food"
+poster: "Food's Most Expensive Years"
 tags: ["money"]
 region: "global"
 kind: "history"
 dataYear: 2026
-checked: "2026-12-31"
-art: ["cart", "burger"]
+checked: "2027-01-02"
 sources: ["https://www.fao.org/worldfoodsituation/foodpricesindex/en/", "https://github.com/datasets/food-price-index"]
 related: ["inflation-by-country", "meat-per-person", "wheat-per-hectare", "gold-price"]
 faq:
@@ -88,6 +90,36 @@ series:
 - Cereals averaged 113.2, up 4.9% in a year but well below their 2022 record of 154.7.
 - The highest month was March 2022, at 160.2. November 2026 stood at 132.0, 17.6% lower.
 - After inflation, 2026 ranks fifth since 1990. Going back to 1961, the most expensive year was 1974, at 138.1 against 112.6 in 2026.
+
+## Not every food got dearer
+
+```chart
+type: bar
+title: "How much more each food costs than in 2019"
+subtitle: "Change in the yearly average price, 2019 to 2026, %"
+unit: "%"
+highlight: []
+source: "FAO Food Price Index via DataHub"
+sourceUrl: "https://github.com/datasets/food-price-index"
+data:
+  - ["Vegetable oils", 127.8]
+  - ["Meat", 28.5]
+  - ["Sugar", 26.0]
+  - ["Cereals", 17.2]
+  - ["Dairy", 15.9]
+```
+
+Cooking oil is the outlier. Vegetable oils cost 127.8% more than in 2019, while meat is up 28.5%, sugar 26.0%, cereals 17.2% and dairy 15.9%. Sugar is
+a reminder that prices also fall: at 99.0 points it is 38% below its 2011 average of 160.9.
+
+## Will food get cheaper in 2027?
+
+Nobody knows, but the latest months do not point down. The index was at 132.0 in November 2026, 5.4% higher than a year earlier, and its highest month of 2026 was
+September, at 135.3.
+
+These are the prices that big buyers pay for exported food, not prices in shops. A supermarket price also covers transport, packaging, wages and rent, so it
+moves less and later. In poorer countries, where families spend more of their income on basic food, a rise in world prices is felt more strongly. You can compare how fast
+all prices are rising in [inflation by country](/posts/inflation-by-country).
 
 ## How we made this
 

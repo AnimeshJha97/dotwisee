@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Among the world's 30 largest economies, Saudi Arabia grows fastest in 2027 at 7.9%, more than twice the world's 3.4%. None of the 30 shrinks."
+scene: "growth"
+poster: "The Fastest-Growing Big Economies"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

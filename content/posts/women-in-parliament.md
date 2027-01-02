@@ -1,13 +1,15 @@
 ---
-title: "Ranked: Women in Parliament by Country (2025)"
+title: "Women in Parliament by Country, Ranked (2027 Update)"
 date: "2026-12-29"
-summary: "Women hold 63.8% of the seats in Rwanda, the highest share in the world. The average across countries is 27.0%, and only six of the 165 with data are at 50% or more."
+updated: "2027-01-02"
+summary: "Women held 63.8% of the seats in Rwanda in 2025, the highest share in the world. The average was 27.0%, and only six of 165 countries were at 50% or more."
+scene: "parliament"
+poster: "Where Women Hold Most Seats"
 tags: ["countries", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
-art: ["parliament", "ballot"]
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/share-of-women-in-parliament", "https://www.v-dem.net/"]
 related: ["women-in-the-workforce", "electoral-democracy-score", "people-living-in-democracies", "human-development-index"]
 faq:
@@ -20,7 +22,7 @@ faq:
 ---
 
 Women hold 27.0% of the seats in the average country's parliament, and only six of the 165 countries with data are at half or more.
-Rwanda leads the world at 63.8%, followed by Cuba (55.7%) and Nicaragua (55.0%).
+Rwanda leads the world at 63.8%, followed by Cuba (55.7%) and Nicaragua (55.0%). These are the 2025 figures, the newest published.
 
 ```chart
 type: bar
@@ -129,6 +131,44 @@ data:
 - The average country went from 9.3% in 1990 to 27.0% in 2025. North America (34.9%) and South America (34.7%) are now ahead of Europe (32.6%), while Oceania is lowest at 18.5%.
 - The United Arab Emirates changed the most since 2000, from 0.0% to 50.0%. Nicaragua (10.8% to 55.0%) and Bolivia (11.5% to 50.8%) come next.
 - Gains can be lost. 31 of the 164 countries with data for both years have a lower share than in 2015, and Algeria fell furthest, from 31.6% to 7.9%.
+
+## What changed in the newest year
+
+```chart
+type: bar
+title: "Biggest changes in one year"
+subtitle: "Change in women's share of seats, 2024 to 2025, percentage points"
+unit: " pts"
+highlight: []
+source: "V-Dem (2026) via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/share-of-women-in-parliament"
+data:
+  - ["Australia", 8.0]
+  - ["Czechia", 7.5]
+  - ["Chad", 7.4]
+  - ["Jordan", 6.5]
+  - ["Uruguay", 6.0]
+  - ["Seychelles", 5.9]
+  - ["Norway", -4.2]
+  - ["Trinidad and Tobago", -4.8]
+  - ["Mozambique", -4.9]
+  - ["Senegal", -4.9]
+  - ["Austria", -5.5]
+  - ["Namibia", -7.7]
+```
+
+Australia had the biggest rise, from 38.0% to 46.0%. Czechia, Chad and Jordan also gained more than six points, and Japan went from 10.8% to
+15.7%. The share fell in 45 of 164 countries. Namibia dropped from 50.0% to 42.3%, and Norway, long one of the leaders, from 44.4% to 40.2%. Most of these jumps come after
+an election, so a single year can look dramatic while the long trend moves slowly.
+
+## When will it be half?
+
+The average country gained 17.7 points in 35 years, about half a point a year. At that pace it would reach 50% in about 45 years, around 2070. The countries
+at the top got there much faster. Rwanda, Bolivia, Mexico and the United Arab Emirates all have rules that reserve seats or places on party
+lists for women. Without such rules, change has usually been slower.
+
+A large share of seats does not always mean a large share of power. Some countries near the top of this list hold elections that are not
+free. Our [democracy scores](/posts/electoral-democracy-score) show which.
 
 ## How we made this
 

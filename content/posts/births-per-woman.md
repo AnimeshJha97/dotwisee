@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "The average woman worldwide will have 2.22 children in 2027. In 20 of the 30 most populous countries it is below the 2.1 needed to keep numbers steady."
+scene: "family"
+poster: "Where Families Are Biggest"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"

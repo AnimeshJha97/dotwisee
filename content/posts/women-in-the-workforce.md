@@ -1,12 +1,15 @@
 ---
-title: "Women in the Workforce, by Country (2025)"
+title: "Women in the Workforce by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "48.9% of women aged 15+ worldwide were working or looking for work in 2025. Among the 30 most populous countries, the share ranges from 80.7% in Nigeria to 14.0% in Iran."
+scene: "women-work"
+poster: "Where Most Women Work"
 tags: ["careers", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/female-labor-force-participation-rates", "https://ilostat.ilo.org/", "https://ourworldindata.org/grapher/gdp-per-capita-worldbank"]
 related: ["unemployment-rate-by-country", "births-per-woman", "hours-worked-per-year", "years-in-school"]
 faq:

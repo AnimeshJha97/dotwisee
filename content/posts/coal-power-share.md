@@ -1,9 +1,11 @@
 ---
-title: "The Countries Still Running on Coal Power (2026)"
+title: "The Countries Still Running on Coal Power (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "Coal made 32.8% of the world's electricity in the 12 months to May 2026. South Africa (79.1%) and India (67.5%) rely on it most among big producers."
+scene: "coal"
+poster: "Who Still Runs on Coal?"
 tags: ["climate", "countries"]
 region: "global"
 kind: "current"

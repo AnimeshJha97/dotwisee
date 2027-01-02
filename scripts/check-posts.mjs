@@ -15,12 +15,13 @@ const warnings = [];
 const slugRe = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const dateRe = /^\d{4}-\d{2}-\d{2}$/;
 const titles = new Map();
-const artNames = new Set(["none", ...fs.readdirSync(path.join(process.cwd(), "src", "art")).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4))]);
 // Hard rule (Animesh, 30 and 31 Dec 2026): every data post published from this date on, current or history, uses the
 // newest data that exists. If no source has this year yet, last year's (or the newest) data is fine, but someone must
 // have looked: the post then needs a recent `checked` date and has to name its data year in the text.
 const LATEST_RULE_FROM = "2026-12-31";
 const CHECKED_WITHIN_DAYS = 7;
+const TITLE_YEAR_FROM = "2027-01-01";
+const sceneNames = new Set(fs.readdirSync(path.join(process.cwd(), "src", "scenes")).filter((f) => f.endsWith(".jpg")).map((f) => f.slice(0, -4)));
 
 for (const f of files) {
   const slug = f.replace(/\.md$/, "");
@@ -41,12 +42,6 @@ for (const f of files) {
   if (data.checked !== undefined && data.checked !== "" && data.checked !== null && !dateRe.test(d(data.checked))) problems.push(`${where}: checked must be "YYYY-MM-DD"`);
   if (!data.summary) problems.push(`${where}: missing summary`);
   if (!Array.isArray(data.tags) || data.tags.length === 0) problems.push(`${where}: tags must be a non-empty list`);
-  if (data.art !== undefined && data.art !== null) {
-    const art = Array.isArray(data.art) ? data.art.map(String) : [String(data.art)];
-    const unknown = art.filter((a) => !artNames.has(a));
-    if (unknown.length) problems.push(`${where}: art ${unknown.map((a) => `"${a}"`).join(", ")} is not in src/art/ (names: ${[...artNames].join(", ")})`);
-    if (art.length > 2) warnings.push(`${where}: art lists ${art.length} pictures; only the first two are drawn`);
-  }
   if (!Array.isArray(data.sources)) problems.push(`${where}: sources must be a list (use [] only for non-data posts)`);
   // Search snippets: Google shows about 60 characters of a title and 160 of a description.
   if (data.title && String(data.title).length > 70) warnings.push(`${where}: title is ${String(data.title).length} characters; Google cuts titles after about 60`);
@@ -82,12 +77,23 @@ for (const f of files) {
     if (data.kind !== "current" && data.kind !== "history") problems.push(`${where}: kind must be "current" (today's facts) or "history" (how something changed over time)`);
     if (!Number.isInteger(dy) || dy < 1000) problems.push(`${where}: dataYear must be the year the headline numbers are for, e.g. 2026`);
     else if (data.kind === "current") {
-      if (dy < year - 1) problems.push(`${where}: stale data: a current-facts post published in ${year} needs ${year} data (or ${year - 1} if no source has ${year} yet), not ${dy}. Find newer data, make it a history post, or pick another topic`);
-      if (data.title && !String(data.title).includes(String(dy))) problems.push(`${where}: a current-facts title must say the data year (${dy})`);
+      // Yearly world data comes out months after the year ends, so early in a year the newest can be two years back.
+      // That is allowed only with a recent checked: date (see above) and the data year in the text.
+      if (dy < year - 2) problems.push(`${where}: stale data: a current-facts post published in ${year} needs ${year} or ${year - 1} data (${year - 2} only if nothing newer exists), not ${dy}. Find newer data, make it a history post, or pick another topic`);
       const now = new Date().getUTCFullYear();
-      if (dy < now - 1 && dy >= year - 1) warnings.push(`${where}: uses ${dy} data, which is now out of date; refresh it with newer data`);
+      if (dy < now - 2) warnings.push(`${where}: uses ${dy} data, which is now out of date; refresh it with newer data`);
     }
   }
+  // Title rule (Animesh, 2 Jan 2027): the title shows the year the post was last updated. When the newest data is from an
+  // earlier year, the title says "(2027 Update)", never a bare "(2027)" or "in 2027", and the text names the data year.
+  if (isDataPost && data.title && published >= TITLE_YEAR_FROM) {
+    const title = String(data.title);
+    const year = published.slice(0, 4);
+    if (!title.includes(year)) problems.push(`${where}: the title must show the year of the last update, e.g. "… (${year} Update)"`);
+    else if (Number(data.dataYear) < Number(year) && !title.includes(`${year} Update`)) problems.push(`${where}: the newest data is from ${data.dataYear}, so the title must say "(${year} Update)" and not present the numbers as ${year} figures`);
+  }
+  if (data.scene !== undefined && data.scene !== null && !sceneNames.has(String(data.scene))) problems.push(`${where}: scene "${data.scene}" is not in src/scenes/ (names: ${[...sceneNames].join(", ")})`);
+  if (data.poster && String(data.poster).split(/\s+/).length > 7) problems.push(`${where}: poster must be at most 7 words; it is the big headline on the preview image`);
   // Related links and questions (SEO). Every number in an answer must already be in the post, so answers
   // can't introduce a figure that didn't come from the data. See docs/POSTING.md §4b.
   const related = data.related ?? [];

@@ -1,12 +1,15 @@
 ---
-title: "Homicide Rates by Country, 2000 to 2024"
+title: "Homicide Rates by Country (2027 Update)"
 date: "2026-12-20"
-summary: "South Africa has the highest murder rate of the 30 most populous countries with recent data, 43.7 per 100,000 people a year. Japan has the lowest, at 0.2."
+updated: "2027-01-02"
+summary: "South Africa has the highest murder rate of the 30 most populous countries with data up to 2024: 43.7 per 100,000 people a year. Japan has the lowest, 0.2."
+scene: "night-street"
+poster: "Murder Rates in Big Countries"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/intentional-homicides-per-100000-people", "https://dataunodc.un.org/dp-intentional-homicide-victims"]
 related: ["conflict-deaths", "income-inequality-gini-by-country", "life-expectancy"]
 faq:
@@ -17,7 +20,7 @@ faq:
 ---
 South Africa records 43.7 murders per 100,000 people a year, the most among the 30 most populous countries
 with recent data, followed by Mexico and Colombia (24.9). At the other end, Japan
-(0.2) and Indonesia (0.3) have the lowest rates.
+(0.2) and Indonesia (0.3) have the lowest rates. Each country's figure is its newest, up to 2024.
 
 ```chart
 type: bar

@@ -1,12 +1,15 @@
 ---
-title: "How Far Child Deaths Have Fallen, 1950 to 2024"
+title: "How Far Child Deaths Have Fallen Since 1950 (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "In 1950 almost one child in four (24.7%) died before turning five. By 2024 it was 3.7%. Nigeria still loses 11.6% of its children, Japan 0.2%."
+scene: "child-clinic"
+poster: "Where Young Lives Are Lost"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/child-mortality", "https://childmortality.org/", "https://ourworldindata.org/grapher/child-deaths-by-life-stage"]
 related: ["childhood-vaccination-rates", "life-expectancy", "births-per-woman-history", "healthcare-spending-per-person"]
 faq:

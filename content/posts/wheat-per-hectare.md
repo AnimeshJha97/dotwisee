@@ -1,13 +1,15 @@
 ---
-title: "Wheat Grown per Hectare, by Country, 1961 to 2024"
+title: "Wheat Yield per Hectare by Country (2027 Update)"
 date: "2026-12-26"
+updated: "2027-01-02"
 summary: "The world harvested 3.64 tonnes of wheat per hectare in 2024, up from 1.09 in 1961. Among the 30 biggest growers, the range is 7.28 to 1.42 tonnes."
+scene: "wheat"
+poster: "Who Grows Wheat Best?"
 tags: ["countries", "climate"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
-art: ["sun", "globe"]
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/wheat-yields", "https://ourworldindata.org/grapher/wheat-production", "https://www.fao.org/faostat/en/#data/QCL"]
 related: ["meat-per-person", "world-food-prices", "wildfire-area-burned"]
 faq:
@@ -109,6 +111,44 @@ series:
 - Growing the most wheat is not the same as growing the most per hectare. China has the biggest harvest (140.1 million tonnes) at 5.94 tonnes per hectare. India is second (113.3 million) at 3.56, and Russia is third (82.6 million) at 3.06.
 - Some smaller growers do better still. Counting all 122 countries with data, New Zealand comes first with 10.0 tonnes per hectare, ahead of Ireland with 8.1.
 - The record year for both the world's harvest and its yield was 2022. The most land was harvested back in 1981, at 239 million hectares.
+
+## Who improved the most
+
+```chart
+type: bar
+title: "How many times more wheat per hectare than in 1961"
+subtitle: "2024 yield divided by 1961 yield"
+unit: "×"
+highlight: []
+source: "FAO via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/wheat-yields"
+data:
+  - ["China", 10.6]
+  - ["Brazil", 4.9]
+  - ["Canada", 4.5]
+  - ["India", 4.2]
+  - ["Spain", 4.1]
+  - ["Pakistan", 4.0]
+  - ["Bulgaria", 3.8]
+  - ["Turkey", 3.3]
+  - ["Iran", 3.3]
+  - ["Iraq", 3.3]
+  - ["Romania", 3.0]
+  - ["Hungary", 3.0]
+```
+
+China harvested 0.56 tonnes per hectare in 1961, less than India did. In 2024 it harvested 5.94, more than ten times as much. Brazil (4.9 times), Canada
+(4.5) and India (4.2) also did better than the world's 3.3 times. Countries that were already ahead grew less: Denmark is up 1.7 times and the United
+Kingdom 2.1 times.
+
+## How much more wheat is possible?
+
+If India got as much from each hectare as China does, it would harvest about 76 million tonnes more, close to a tenth of the world's wheat. That
+is a thought experiment, not a forecast. Yields depend on rain, heat, soil and how much water and fertiliser farmers can afford.
+
+One harvest can also mislead, because weather changes from year to year. Averaged over five years, the United Kingdom gets 7.76 tonnes, more than in 2024,
+and Kazakhstan 1.15, which is less. The order of the top countries hardly changes. Dry countries with very large fields, such as Kazakhstan and Australia, stay near the
+bottom, and it can still pay to farm there because land is cheap.
 
 ## How we made this
 

@@ -1,12 +1,15 @@
 ---
-title: "Ranked: The Biggest CO2 Emitters (2025)"
+title: "Ranked: The Biggest CO2 Emitters (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The world emitted 39.0 billion tonnes of CO2 from fossil fuels and industry in 2025. China emitted 32% of it, more than the next three countries combined."
+scene: "traffic"
+poster: "The World's Biggest Polluters"
 tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/annual-co2-emissions-per-country", "https://globalcarbonbudget.org/", "https://ourworldindata.org/grapher/co2-by-source", "https://ourworldindata.org/grapher/consumption-co2-emissions"]
 related: ["co2-per-person", "cumulative-co2-emissions", "coal-power-share", "countries-warmed-most-since-1950"]
 faq:

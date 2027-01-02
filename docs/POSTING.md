@@ -4,21 +4,22 @@ Every post is one Markdown file: `content/posts/<slug>.md`. Commit it to `main` 
 
 ## 1. File name
 
-`<slug>.md`, lowercase words joined by dashes, e.g. `average-salary-by-country-2026.md`. The slug becomes the URL
-(`/posts/average-salary-by-country-2026`), so never rename a published post.
+`<slug>.md`, lowercase words joined by dashes, **without a year**, e.g. `average-salary-by-country.md`. The slug becomes the
+URL (`/posts/average-salary-by-country`) and stays the same when the numbers are refreshed each year, so the page keeps
+its place in Google. Never rename a published post; if you must, add the old and new slug to `src/lib/moved.json`.
 
 ## 2. Frontmatter
 
 ```yaml
 ---
-title: "Ranked: Average Monthly Salary in 40 Countries (2026)"   # says exactly what the chart shows
+title: "Average Monthly Salary by Country (2027 Update)"   # what the chart shows, and the year of the last update (§2b)
 date: "2026-12-20"          # publish date. Future dates stay hidden until a build on/after that day
-summary: "Switzerland pays the most at $6,100 a month, 15 times the lowest."  # the answer, with a number
+summary: "Switzerland paid the most in 2026, $6,100 a month, 15 times the lowest."  # the answer, with a number
 tags: ["money", "careers"] # first tag is the topic label. Pillars: money, careers, tech, countries, climate, people
 region: "global"            # target audience region (used by the scheduler, not shown)
 sources: ["https://data.worldbank.org/..."]   # every dataset used
 kind: "current"             # "current" = how things stand now, or "history" = change over time. Both use the newest data that exists
-dataYear: 2026              # year the headline numbers are for; shown as a "2026 data" badge and on the share image
+dataYear: 2026              # year the headline numbers are for; shown under the headline and on the preview images
 related: ["slug-one", "slug-two"]   # 2 to 4 closely related posts, linked inside the article (§4b)
 faq:                                # 2 or 3 questions people search for, answered in one or two sentences (§4b)
   - q: "Which country has the highest average salary?"
@@ -28,8 +29,8 @@ updated: "2027-01-15"       # set when the numbers are refreshed; shown under th
 checked: "2026-12-31"       # day you confirmed the data is the newest its source has; shown with the data year
 author: "Name"              # overrides the site's default byline
 image: "/charts/my-preview.png"  # custom 1200x675 share image in public/; otherwise one is drawn from the first chart
-art: ["car", "battery"]     # illustrations on the preview images (names of files in src/art/); "none" for none.
-                            # Leave it out and one is picked from the title (a car for car stories, a plane for travel...)
+scene: "electric-car"       # photo behind the preview images: a file name in src/scenes/ (§4c)
+poster: "Where Electric Cars Rule"   # headline on the share image, 6 words or fewer (§4c)
 draft: true                 # hide the post until a person approves it (then delete this line)
 ---
 ```
@@ -45,6 +46,18 @@ newest data that exists: if no source has this year yet, the newest year is fine
 and set `checked:` to the day someone looked. The check also compares `dataYear` with the `"year"` in
 `data/<slug>/chart.json`. The full rule is in [DAILY_TASK.md](DAILY_TASK.md) §0.
 
+## 2b. The year in the title
+
+The title always shows the year of the last update (Animesh, 2 January 2027), and never makes older numbers look new:
+
+- The data is for this year: put the year next to the subject. "The World's 30 Biggest Economies in 2027",
+  "Inflation by Country (2027)". IMF and UN figures for this year are forecasts or projections; say so in the text.
+- The newest data is older: end with "(2027 Update)", and name the data year in the summary, the first paragraph and the
+  chart title. "Obesity Rates by Country (2027 Update)", with "in 2024" in the text.
+
+Keep it near 60 characters. The page and the preview images add "Newest data: 2024" on their own, from `dataYear`.
+When you refresh a post, set `updated:` and `checked:`. `npm run check` enforces all of this.
+
 ## 3. Body: answer first
 
 The **first chart** in the file is always shown right under the headline and summary (and on the homepage),
@@ -53,7 +66,8 @@ wherever it sits in the Markdown. So the `summary` must state the finding with i
 1. First two sentences: the finding and its number.
 2. The chart (a `chart` block, below).
 3. 3–5 takeaways as a bulleted list.
-4. `## How we made this`: the method, any calculation, data years.
+4. 2 to 4 `##` sections of our own analysis, 400 words or more in all, with at least one more chart.
+5. `## How we made this`: the method, any calculation, data years.
 
 Sources go in the frontmatter, not the body; the page lists them automatically.
 
@@ -62,8 +76,7 @@ Sources go in the frontmatter, not the body; the page lists them automatically.
 Write a fenced code block with the language `chart`. The contents are YAML (JSON also works). The site draws it,
 adds hover values and a "Show the data" table, puts a flag next to every country name it knows
 (`src/lib/countries.ts`). No country is highlighted by default (the site is for everyone): all bars take the
-accent colour unless the post lists `highlight:`. The first chart also becomes the post's share image (title, top
-of the ranking with flags, data year).
+accent colour unless the post lists `highlight:`. The top five of the first chart also go on the post's share image.
 
 **Numbers must come from the dataset via code, never typed from memory.**
 
@@ -134,8 +147,22 @@ connect the posts to each other.
   number, unit and year. The answer must make sense when read on its own.
 - Use only numbers that are already in the post's text or charts. `npm run check` rejects any other number.
 
-**`related`** (shown as "Related charts"): slugs of 2 to 4 posts a reader of this one would want next. Choose by
+**`related`** (shown as "Read next"): slugs of 2 to 4 posts a reader of this one would want next. Choose by
 subject, not only by tag. `npm run check` rejects a slug that doesn't exist.
+
+## 4c. The preview images
+
+Every post gets a share image (1200×675, in the article, on Google and social sites) and a smaller card image, drawn at
+build time by `src/lib/og.tsx`: a photo scene with one expressive person, a short bold headline, the year, and the top of
+the first chart as white cards with flags and bars to scale.
+
+- `scene:` is a file name in `src/scenes/` without `.jpg`. Pick the one that fits the story; look at the pictures, since
+  the same one twice in a row looks lazy. Left out, one is picked from the title (`src/lib/scene.ts`).
+- `poster:` is the headline on the image: 6 words or fewer, a question or a claim people want to click on, and true of the
+  chart. If the chart only covers some countries ("the 30 most populous"), don't write "the world's highest"; the image
+  prints the scope from the chart's `subtitle` when it says "the 30 most populous countries" or similar.
+- To add a scene: a 1200×675 JPG, bright, photo-style, person on the right, calm pale space on the left 60%. No text, logos,
+  flags or real people. Keep subjects such as war, refugees and crime respectful: no violence, no suffering.
 
 ## 5. Check before committing
 

@@ -1,9 +1,11 @@
 ---
-title: "Electricity Demand Growth by Country (2026)"
+title: "Electricity Demand Growth by Country (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "World electricity demand grew 3.1% in the 12 months to May 2026, adding 942 TWh. Among the 30 biggest users, Pakistan grew fastest (15.1%)."
+scene: "grid"
+poster: "Who Needs More Power?"
 tags: ["climate", "tech"]
 region: "global"
 kind: "current"

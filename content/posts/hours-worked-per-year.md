@@ -1,12 +1,15 @@
 ---
-title: "Hours Worked per Year, by Country, 1950 to 2023"
+title: "Hours Worked per Year by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Workers in Sudan put in 2,658 hours a year in 2023, the most of the 30 most populous countries. Germans worked 1,335, down from 2,427 in 1950."
+scene: "hours"
+poster: "Who Works the Longest Hours?"
 tags: ["careers", "people"]
 region: "global"
 kind: "history"
 dataYear: 2023
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/annual-working-hours-per-worker", "https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable", "https://www.rug.nl/ggdc/productivity/pwt/"]
 related: ["labor-productivity-per-hour", "unemployment-rate-by-country", "happiest-countries", "women-in-the-workforce"]
 faq:

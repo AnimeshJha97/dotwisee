@@ -47,6 +47,7 @@ beat = min(m for m in real_m if m > peak80 and real_m[m] > real_m[peak80])
 best = sorted(change, key=lambda y: -change[y])
 
 emit({
+    "year": int(last[:4]),
     "last_month": last,
     "top_years": [[str(y), rnd(nominal[y])] for y in sorted(years, key=lambda y: -nominal[y])[:15]],
     "line": {"x": years, "series": [

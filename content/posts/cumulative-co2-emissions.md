@@ -1,12 +1,15 @@
 ---
-title: "Who Has Emitted the Most CO2 in History? 1750 to 2025"
+title: "Who Has Emitted the Most CO2 in History? (2027 Update)"
 date: "2026-12-20"
-summary: "Since 1750 humans have emitted 1,887 billion tonnes of CO2 from fossil fuels. The United States emitted 23% of it, China 16%."
+updated: "2027-01-02"
+summary: "From 1750 to 2025 humans emitted 1,887 billion tonnes of CO2 from fossil fuels. The United States emitted 23% of it, China 16%."
+scene: "steam-age"
+poster: "Who Emitted the Most CO2 Ever?"
 tags: ["climate", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/cumulative-co-emissions", "https://globalcarbonbudget.org/", "https://ourworldindata.org/grapher/co2-land-use"]
 related: ["biggest-co2-emitters", "co2-per-person", "countries-warmed-most-since-1950", "top-oil-producers"]
 faq:

@@ -62,6 +62,22 @@ export const topics: Topic[] = [
     color: "#a21caf", tint: "#f7e6fa" },
 ];
 
+/** The stories people search for most, in order, for "The big rankings" on the homepage. Edit freely. */
+export const popular = [
+  "biggest-economies",
+  "richest-countries-gdp-per-person",
+  "happiest-countries",
+  "most-expensive-countries",
+  "inflation-by-country",
+  "life-expectancy",
+  "military-spending-by-country",
+  "hottest-years",
+  "gold-price",
+  "pisa-scores",
+  "fastest-growing-economies",
+  "most-world-cup-goals-by-country",
+];
+
 const fallback = { color: "#4b5563", tint: "#eceae4" };
 
 export function topicOf(tag: string): Topic {

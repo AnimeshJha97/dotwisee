@@ -1,12 +1,15 @@
 ---
-title: "The World's Top Oil Producers, 1965 to 2025"
+title: "The World's Top Oil Producers (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The United States produced 18.9% of the world's oil in 2025, ahead of Saudi Arabia (11.4%) and Russia (11.1%). Its output is 2.9 times what it was in 2008."
+scene: "oil"
+poster: "The World's Top Oil Producers"
 tags: ["climate", "money"]
 region: "global"
 kind: "history"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/oil-production-by-country", "https://www.energyinst.org/statistical-review", "https://ourworldindata.org/grapher/oil-consumption-by-country"]
 related: ["cumulative-co2-emissions", "electric-car-share", "trade-surpluses-deficits", "biggest-co2-emitters"]
 faq:

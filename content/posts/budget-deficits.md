@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "China runs the biggest budget deficit among large economies in 2027, at 8.4% of GDP, ahead of the United States. Governments worldwide borrow 5.2% of GDP."
+scene: "deficit"
+poster: "The Biggest Government Budget Holes"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

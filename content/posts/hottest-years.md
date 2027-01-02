@@ -1,12 +1,15 @@
 ---
-title: "Is 2026 Among the Hottest Years on Record? (2026)"
+title: "Hottest Years on Record: Where 2026 Ranks (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "From January to November, 2026 was the world's 2nd-warmest year on record at 0.69°C above the 1991–2020 average, just behind 2024. All 10 warmest are from 2016 on."
+scene: "glacier"
+poster: "The Hottest Years on Record"
 tags: ["climate"]
 region: "global"
 kind: "current"
 dataYear: 2026
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/monthly-temperature-anomalies", "https://climate.copernicus.eu/climate-reanalysis"]
 related: ["countries-warmed-most-since-1950", "wildfire-area-burned", "biggest-co2-emitters"]
 faq:

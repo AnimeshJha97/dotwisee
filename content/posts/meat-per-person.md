@@ -1,13 +1,15 @@
 ---
-title: "Meat Eaten per Person, by Country, 1961 to 2024"
+title: "Meat Eaten per Person by Country (2027 Update)"
 date: "2026-12-25"
+updated: "2027-01-02"
 summary: "The world had 44.7 kg of meat per person in 2024, almost twice the 23.0 kg of 1961. Among the 30 most populous countries, the range runs from 124.4 kg to 3.4 kg."
+scene: "grill"
+poster: "Who Eats the Most Meat?"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
-art: ["burger"]
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/meat-supply-per-person", "https://ourworldindata.org/grapher/per-capita-meat-consumption-by-type-kilograms-per-year", "https://www.fao.org/faostat/en/#data/FBS"]
 related: ["world-food-prices", "adult-obesity", "wheat-per-hectare"]
 faq:
@@ -114,6 +116,46 @@ series:
 - Asia grew the fastest, almost sevenfold, from 5.4 kg to 37.2 kg per person. Africa went from 13.5 kg to 17.8 kg.
 - Half of these 30 countries are above the world average and half are below it.
 - Counting all 181 countries and territories with data, Tonga (160.9 kg), Macao (126.0 kg) and the United States (124.4 kg) come first.
+
+## Who eats more, and who eats less
+
+```chart
+type: bar
+title: "How meat per person has changed since 2000"
+subtitle: "Change in kilograms per person a year, 2000 to 2024"
+unit: " kg"
+highlight: []
+source: "FAO via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/meat-supply-per-person"
+data:
+  - ["Russia", 41.5]
+  - ["South Korea", 39.5]
+  - ["Vietnam", 38.6]
+  - ["Turkey", 28.4]
+  - ["Colombia", 28.4]
+  - ["Mexico", 26.8]
+  - ["China", 26.3]
+  - ["South Africa", 21.6]
+  - ["Nigeria", -1.0]
+  - ["Kenya", -1.3]
+  - ["Thailand", -1.6]
+  - ["Italy", -13.8]
+  - ["Germany", -14.0]
+  - ["France", -15.8]
+```
+
+Since 2000 the biggest jumps are in countries where incomes rose quickly. Russia went from 39.9 kg to 81.4 kg, South Korea from 46.8 kg to 86.3 kg and
+Vietnam from 24.7 kg to 63.3 kg. China went from 44.4 kg to 70.7 kg, and because it has so many people, that is a large part of the world's rise.
+
+Some rich countries have gone the other way. France fell from 99.6 kg to 83.8 kg, Germany from 84.5 kg to 70.5 kg and Italy from 88.2 kg to 74.4 kg.
+The United States has hardly changed, at 123.0 kg then and 124.4 kg now. Falls in Nigeria (8.3 kg to 7.3 kg) and Kenya (12.5 kg to 11.2 kg)
+are different: people there had little meat to begin with.
+
+## Is India the exception?
+
+India had 8.0 kg per person in 2024, about a fifth of the world average. That is twice its 3.9 kg of 2000, but it is still one of the lowest figures of any
+large country. Ethiopia (6.8 kg) and Bangladesh (4.5 kg) are lower. Income explains part of this, and food customs explain part of it too.
+Pakistan, next door, has 22.8 kg.
 
 ## How we made this
 

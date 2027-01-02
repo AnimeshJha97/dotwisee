@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "19 of the 30 biggest economies have lower unemployment in 2027 than in 1990. Ireland's rate fell from 17.2% to 5.0%; Sweden's rose from 2.2% to 8.1%."
+scene: "interview"
+poster: "Who Has More Unemployment Than 1990?"
 tags: ["careers", "money"]
 region: "global"
 kind: "history"

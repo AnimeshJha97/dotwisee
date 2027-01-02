@@ -4,13 +4,14 @@ date: "2027-01-01"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Iceland is the most expensive country in 2027, with prices 31% above the United States. Iran is the cheapest. See how 170 countries compare."
+scene: "cafe"
+poster: "The World's Most Expensive Countries"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2027
 sources: ["https://www.imf.org/external/datamapper/NGDPD@WEO", "https://www.imf.org/external/datamapper/PPPGDP@WEO", "https://www.imf.org/external/datamapper/PCPIPCH@WEO"]
 related: ["richest-countries-ppp", "inflation-by-country", "richest-countries-gdp-per-person", "interest-rates-by-country"]
-art: ["cart", "receipt"]
 faq:
   - q: "What is the most expensive country in the world in 2027?"
     a: "Iceland is the most expensive country with at least 250,000 people in 2027, with a price level of 131.2 when the United States is 100. Israel (119.8) and Haiti (118.6) follow."

@@ -1,12 +1,15 @@
 ---
-title: "CO2 Emissions per Person, by Country (2025)"
+title: "CO2 Emissions per Person by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The average person emitted 4.7 tonnes of CO2 in 2025. Among the 30 biggest emitters, the United Arab Emirates tops the list at 20.7 t, 26 times Pakistan."
+scene: "factory"
+poster: "Who Pollutes Most per Person?"
 tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/co-emissions-per-capita", "https://globalcarbonbudget.org/", "https://ourworldindata.org/grapher/consumption-co2-per-capita"]
 related: ["biggest-co2-emitters", "cumulative-co2-emissions", "electricity-use-per-person", "countries-warmed-most-since-1950"]
 faq:

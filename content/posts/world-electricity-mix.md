@@ -1,9 +1,11 @@
 ---
-title: "Wind and Solar vs Coal: The World's Electricity, 2000 to 2026"
+title: "Wind and Solar vs Coal: World Electricity (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "Wind and solar made 18.1% of the world's electricity in the 12 months to May 2026, up from 4.5% in 2015. Coal's share is down to 32.8%."
+scene: "wind"
+poster: "What Powers the World?"
 tags: ["climate", "tech"]
 region: "global"
 kind: "history"

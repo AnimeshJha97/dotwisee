@@ -1,12 +1,15 @@
 ---
-title: "How Fast AI Training Compute Has Grown, 2010 to 2026"
+title: "How Fast AI Training Compute Has Grown (2027 Update)"
 date: "2026-12-20"
-summary: "The biggest AI training run on record used about 10.2 orders of magnitude more compute than 2010's largest. The frontier has grown about 4.4 times a year."
+updated: "2027-01-02"
+summary: "The biggest AI training run on record by the end of 2026 used about 10.2 orders of magnitude more compute than 2010's largest. Growth is about 4.4 times a year."
+scene: "compute"
+poster: "The Biggest AI Training Runs Ever"
 tags: ["tech"]
 region: "global"
 kind: "history"
 dataYear: 2026
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/artificial-intelligence-training-computation", "https://epoch.ai/data/ai-models"]
 related: ["ai-models-by-country", "electricity-demand-growth", "objects-in-space"]
 faq:
@@ -17,7 +20,8 @@ faq:
 ---
 The largest AI training runs have grown about 4.4 times bigger every year since 2010. The top model
 in Epoch AI's records, GPT-6 Astra, used about 940×10²⁴ floating-point operations to
-train, roughly 10.2 orders of magnitude more than the biggest model of 2010.
+train, roughly 10.2 orders of magnitude more than the biggest model of 2010. The records run to the end of
+2026.
 
 ```chart
 type: bar

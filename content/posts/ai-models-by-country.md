@@ -1,8 +1,11 @@
 ---
-title: "Which Countries Build the Most Powerful AI Models? (2026)"
+title: "Which Countries Build the Most Powerful AI Models? (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-28"
+checked: "2026-12-28"
+updated: "2027-01-02"
 summary: "By 17 December 2026, developers in the United States had built 246 of the world's large-scale AI models and those in China 208. France is third with 23."
+scene: "ai"
+poster: "Who Builds the Top AI?"
 tags: ["tech", "countries"]
 region: "global"
 kind: "current"

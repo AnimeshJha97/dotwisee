@@ -4,13 +4,14 @@ date: "2027-01-02"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Half of Japan's people are older than 50.5 in 2027, the highest median age of 160 countries. In the Central African Republic it is 14.8. The world figure is 31.3."
+scene: "median-age"
+poster: "The World's Oldest Countries"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2027
 sources: ["https://ourworldindata.org/grapher/median-age", "https://ourworldindata.org/grapher/population-with-un-projections", "https://population.un.org/wpp/"]
 related: ["births-per-woman", "shrinking-populations", "fastest-growing-populations", "life-expectancy"]
-art: ["hourglass", "baby"]
 faq:
   - q: "Which country has the oldest population in the world?"
     a: "Japan has the oldest population of any country with at least 1 million people, with a median age of 50.5 years in 2027. Italy (49.0) is second. Among tiny states, Monaco (52.5) and the Vatican (54.3) are higher."

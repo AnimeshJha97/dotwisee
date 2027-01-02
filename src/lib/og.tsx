@@ -1,26 +1,28 @@
-// Preview images, made at build time with next/og:
+// Preview images, made at build time with next/og and saved as JPEG (they are mostly photo, so PNG would be ten times
+// heavier):
 // - the share image (1200×675, the 16:9 size Google Discover and social cards show large), used in the
 //   article, by Google and when a post is shared;
 // - the card thumb (800×450) on the homepage, topic pages and lists.
 //
-// Both are built to stop a scrolling reader: a poster-size headline and year, the #1 entry with its
-// value drawn big, a real ranking with round flags, and a stack of the other countries' flags that
-// asks "is yours here?". Light colours only, in the post's topic colour, so every topic looks its own.
+// The look (Animesh, 28 Dec 2026): a bright photo scene fills the poster with one expressive person on the right, a
+// short bold headline, and the top five as white cards with round flags and bars to scale. Light colours only.
 import fs from "node:fs";
 import path from "node:path";
 import { formatValue, type ChartSpec } from "./chart";
+import type { Freshness } from "./freshness";
 import { countryCode, shortName } from "./countries";
-import { artData } from "./art";
+import sharp from "sharp";
+import { ImageResponse } from "next/og";
 
 export const OG_SIZE = { width: 1200, height: 675 };
 export const THUMB_SIZE = { width: 800, height: 450 };
 
 const BLUE = "#257de0";
 const BLUE_DARK = "#1b64be";
-const BLUE_TINT = "#e2eefc";
 const INK = "#191919";
 const GREY_TEXT = "#5f6368";
 const BAR = "#c9ced6";
+const WHITE = "#ffffff";
 
 const root = process.cwd();
 const fontFile = (pkg: string, file: string) => fs.readFileSync(path.join(root, "node_modules", "@fontsource", pkg, "files", file));
@@ -85,28 +87,21 @@ function pickRows(chart: ChartSpec, max = 9): { rows: Row[]; all: Row[]; gapBefo
     ranked = chart.sort !== "none";
   }
   all.forEach((r, i) => (r.rank = i + 1));
-  if (!ranked) return { rows: all.slice(-max), all, gapBeforeLast: false, ranked };
+  // Unsorted: the newest years of a timeline, or the first of a list that has its own order.
+  if (!ranked) return { rows: /^\d{4}/.test(all[0]?.label ?? "") ? all.slice(-max) : all.slice(0, max), all, gapBeforeLast: false, ranked };
   const hl = all.find((r) => chart.highlight.includes(r.label));
   if (all.length <= max || !hl || hl.rank <= max) return { rows: all.slice(0, max), all, gapBeforeLast: false, ranked };
   return { rows: [...all.slice(0, max - 1), hl], all, gapBeforeLast: true, ranked };
 }
 
-/**
- * Splits a post title into a poster headline, a big year and a "Ranked" flag:
- * "Ranked: The World's 30 Biggest Economies in 2026" → "The World's 30 Biggest Economies" + "2026".
- * Year ranges ("1950 to 2026") stay in the headline.
- */
-export function posterTitle(title: string): { headline: string; year?: string; ranked: boolean } {
-  let t = title.trim();
-  const ranked = /^ranked:\s*/i.test(t);
-  t = t.replace(/^ranked:\s*/i, "");
-  let year: string | undefined;
-  const m = t.match(/\s*\((\d{4})\)$/) ?? t.match(/,?\s+(?:in|for)\s+(\d{4})$/i);
-  if (m && !/\d{4}\s*(?:to|–|-|vs\.?)\s*$/i.test(t.slice(0, m.index))) {
-    year = m[1];
-    t = t.slice(0, m.index).trim();
-  }
-  return { headline: t, year, ranked };
+/** A post title without its "Ranked:" prefix and its year: "Ranked: Inflation by Country (2027)" → "Inflation by Country". */
+export function posterTitle(title: string): string {
+  return title
+    .trim()
+    .replace(/^ranked:\s*/i, "")
+    .replace(/,\s*ranked\b/i, "")
+    .replace(/\s*\((?:[^()]*,\s*)?\d{4}(?:\s+update)?\)$/i, "")
+    .replace(/\s+(?:in|for)\s+\d{4}$/i, "");
 }
 
 /** Rough number of lines a bold headline wraps to (Inter 900 averages ~0.56em per character). */
@@ -144,12 +139,12 @@ function RoundFlag({ label: l, size, ring = 3 }: { label: string; size: number; 
     <div
       style={{
         display: "flex",
-        width: size + ring * 2,
-        height: size + ring * 2,
+        width: size + ring * 2 + 2,
+        height: size + ring * 2 + 2,
         borderRadius: 999,
-        background: "#ffffff",
+        background: WHITE,
         padding: ring,
-        boxShadow: "0 1px 4px rgba(20,20,30,0.18)",
+        border: "1px solid rgba(20,20,30,0.14)",
       }}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -172,61 +167,12 @@ function FlagStack({ rows, size, max }: { rows: Row[]; size: number; max: number
   );
 }
 
-// One dot per 24px tile, repeated: the brand's dot grid, drawn faintly behind everything.
-const DOT_TILE = `url("data:image/svg+xml;base64,${Buffer.from(
-  '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><circle cx="12" cy="12" r="2" fill="#191919" fill-opacity="0.1"/></svg>',
-).toString("base64")}")`;
-
-/**
- * The post's illustrations: a big one, slightly tilted, standing on a soft shadow, and an optional
- * smaller one tucked behind its bottom-left corner (kept low so it never covers the headline).
- */
-function Art({ art, size, left, top }: { art: string[]; size: number; left?: number; top?: number }) {
-  const [main, second] = art.map(artData);
-  if (!main) return null;
-  const small = Math.round(size * 0.5);
-  return (
-    <div
-      style={{
-        ...(left === undefined ? { position: "relative" as const } : { position: "absolute" as const, left, top }),
-        width: size,
-        height: size,
-        display: "flex",
-        flexShrink: 0,
-      }}
-    >
-      <div
-        style={{
-          position: "absolute",
-          left: size * 0.12,
-          top: size * 0.86,
-          width: size * 0.76,
-          height: size * 0.16,
-          borderRadius: 999,
-          backgroundImage: "radial-gradient(closest-side, rgba(20,20,40,0.22), rgba(20,20,40,0))",
-        }}
-      />
-      {second && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={second} width={small} height={small} alt="" style={{ position: "absolute", left: -small * 0.55, top: size - small * 1.05, transform: "rotate(-12deg)" }} />
-      )}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={main} width={size} height={size} alt="" style={{ position: "absolute", left: 0, top: 0, transform: "rotate(-6deg)" }} />
-    </div>
-  );
-}
-
-/** Light topic-tinted backdrop with the brand's dot grid. */
-function backdrop(tint: string): React.CSSProperties {
-  return { backgroundColor: tint, backgroundImage: DOT_TILE, backgroundSize: "24px 24px", backgroundRepeat: "repeat" };
-}
-
 function Brand({ size = 28 }: { size?: number }) {
   return (
     <div style={{ display: "flex", alignItems: "center", gap: size * 0.4 }}>
       <div style={{ display: "flex", gap: size * 0.14 }}>
-        <div style={{ width: size * 0.36, height: size * 0.36, borderRadius: 99, background: "#c5cbd3" }} />
-        <div style={{ width: size * 0.36, height: size * 0.36, borderRadius: 99, background: "#c5cbd3" }} />
+        <div style={{ width: size * 0.36, height: size * 0.36, borderRadius: 99, background: "#aab2bd" }} />
+        <div style={{ width: size * 0.36, height: size * 0.36, borderRadius: 99, background: "#aab2bd" }} />
         <div style={{ width: size * 0.36, height: size * 0.36, borderRadius: 99, background: BLUE }} />
       </div>
       <div style={{ fontSize: size, fontWeight: 800, color: INK, letterSpacing: -0.5 }}>dotwisee</div>
@@ -240,280 +186,196 @@ function barFill(color: string, hl: boolean, anyHighlight: boolean) {
   return `linear-gradient(90deg, ${lighten(c, 0.35)}, ${c})`;
 }
 
-/** Font size that keeps a name inside its 150px column on the share image. */
-function nameSize(name: string, hero: boolean): number {
-  if (hero) return name.length <= 8 ? 28 : name.length <= 10 ? 23 : 19;
-  return name.length <= 12 ? 21 : 17;
-}
-
-/** Font size that keeps the #1 value inside its 130px column. */
-function valueSize(v: string): number {
-  return v.length <= 7 ? 31 : v.length <= 9 ? 25 : 21;
-}
-
-/** The ranking card on the share image. It runs off the bottom edge, so the list visibly goes on. */
-function RankingCard({ chart, color }: { chart: ChartSpec; color: string }) {
-  const { rows, gapBeforeLast, ranked } = pickRows(chart, 11);
-  const max = Math.max(...rows.map((r) => Math.abs(r.value))) || 1;
-  const hasFlags = rows.some((r) => flagData(r.label));
-  const anyHl = chart.highlight.length > 0;
+function Badges({ fresh, color, size }: { fresh: Freshness; color: string; size: number }) {
   return (
-    <div
-      style={{
-        display: "flex",
-        flexDirection: "column",
-        width: "100%",
-        background: "#ffffff",
-        borderRadius: 24,
-        padding: "22px 26px 0",
-        boxShadow: "0 10px 40px rgba(20,20,30,0.12), 0 2px 6px rgba(20,20,30,0.06)",
-      }}
-    >
-      <div style={{ display: "flex", fontSize: 18, fontWeight: 600, color: GREY_TEXT, marginBottom: 10 }}>{clip(chart.title ?? "", 52)}</div>
-      {rows.map((r, i) => {
-        const hl = chart.highlight.includes(r.label);
-        const hero = ranked && i === 0;
-        return (
-          <div key={r.label} style={{ display: "flex", flexDirection: "column" }}>
-            {gapBeforeLast && i === rows.length - 1 && (
-              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 4, width: 26, padding: "2px 0" }}>
-                {[0, 1, 2].map((k) => (
-                  <div key={k} style={{ width: 4, height: 4, borderRadius: 2, background: "#9aa0a6" }} />
-                ))}
-              </div>
-            )}
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                height: hero ? 76 : 50,
-                margin: hero ? "0 -12px 6px" : 0,
-                padding: hero ? "0 12px" : 0,
-                borderRadius: 16,
-                background: hero ? lighten(hl ? BLUE : color, 0.9) : hl ? BLUE_TINT : "transparent",
-              }}
-            >
-              {ranked && (
-                <div
-                  style={{
-                    display: "flex",
-                    width: 32,
-                    fontSize: hero ? 28 : 19,
-                    fontWeight: 900,
-                    color: hero ? color : hl ? BLUE_DARK : "#9aa0a6",
-                  }}
-                >
-                  {r.rank}
-                </div>
-              )}
-              {hasFlags && (
-                <div style={{ display: "flex", width: 60 }}>
-                  <RoundFlag label={r.label} size={hero ? 52 : 34} ring={hero ? 3 : 2} />
-                </div>
-              )}
-              <div
-                style={{
-                  display: "flex",
-                  width: 150,
-                  fontSize: nameSize(label(r.label, hero ? 9 : 12), hero),
-                  fontWeight: hero ? 900 : 700,
-                  color: hl ? BLUE_DARK : INK,
-                  overflow: "hidden",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                {clip(label(r.label, hero ? 9 : 12), hero ? 12 : 18)}
-              </div>
-              <div style={{ display: "flex", flex: 1, height: hero ? 26 : 18, marginRight: 14 }}>
-                <div
-                  style={{
-                    width: `${Math.max(3, (Math.abs(r.value) / max) * 100)}%`,
-                    height: "100%",
-                    borderRadius: 999,
-                    backgroundImage: barFill(color, hl, anyHl),
-                  }}
-                />
-              </div>
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "flex-end",
-                  width: 130,
-                  whiteSpace: "nowrap",
-                  fontSize: hero ? valueSize(formatValue(chart, r.value)) : 21,
-                  fontWeight: 900,
-                  color: hero ? color : hl ? BLUE_DARK : INK,
-                }}
-              >
-                {formatValue(chart, r.value)}
-              </div>
-            </div>
-          </div>
-        );
-      })}
+    <div style={{ display: "flex", alignItems: "center", gap: size * 0.6 }}>
+      {fresh.badge && (
+        <div
+          style={{
+            display: "flex",
+            padding: `${size * 0.28}px ${size * 0.75}px`,
+            borderRadius: 999,
+            background: color,
+            color: WHITE,
+            fontSize: size,
+            fontWeight: 900,
+            letterSpacing: 1,
+            textTransform: "uppercase",
+          }}
+        >
+          {fresh.badge}
+        </div>
+      )}
+      {fresh.note && <div style={{ display: "flex", fontSize: size * 0.9, fontWeight: 800, color: INK }}>{fresh.note}</div>}
     </div>
   );
 }
 
-export function PostOgImage({
-  title,
-  kicker,
-  color,
-  tint,
-  chart,
-  dataYear,
-  latest,
-  source,
-  art = [],
-}: {
-  title: string;
-  kicker: string;
-  color: string;
-  tint: string;
-  chart: ChartSpec;
-  dataYear?: number;
-  /** A current-facts post (not history). The "Latest data" badge also needs this year's data. */
-  latest?: boolean;
-  source?: string;
-  /** Illustration names (src/art/), drawn bottom right of the headline column. */
-  art?: string[];
-}) {
-  const { headline, year, ranked: rankedTitle } = posterTitle(title);
-  const { rows, all, ranked } = pickRows(chart, 11);
-  const shown = new Set(rows.map((r) => r.label));
-  const rest = all.filter((r) => !shown.has(r.label));
-  const countries = all.filter((r) => countryCode(r.label)).length;
-  const isCountries = countries >= all.length / 2;
-  // The big year: the one cut from the title, else the data year; none when the headline already names a year.
-  const bigYear = /\b\d{4}\b/.test(headline) ? undefined : (year ?? (dataYear ? String(dataYear) : undefined));
-  // Bigger when there is no year line under the headline to fill the space.
-  const hasArt = art.some((a) => artData(a));
-  // Largest headline size that keeps the headline within its height budget, leaving room for the
-  // year and illustration row under it.
-  const budget = bigYear || hasArt ? 236 : 400;
-  const hSize = [80, 72, 64, 58, 52, 46].find((sz) => wrapLines(headline, 448, sz) * sz <= budget) ?? 42;
-  const kickerText = rankedTitle || ranked ? (isCountries ? `Ranked · ${all.length} countries` : "Ranked") : isCountries ? `${all.length} countries` : "In one chart";
+const flagSize = (cardHeight: number) => Math.round(cardHeight * 0.62);
+const cardName = (r: Row) => clip(label(r.label, 17), 24);
 
+/** One white floating card: rank, round flag, name, value, and a bar to the same scale as its neighbours. */
+function RankCard({
+  row,
+  chart,
+  max,
+  color,
+  ranked,
+  height,
+  text,
+  hero,
+  flags,
+}: {
+  row: Row;
+  chart: ChartSpec;
+  max: number;
+  color: string;
+  ranked: boolean;
+  height: number;
+  /** Font size of the name; the same on every card of an image. */
+  text: number;
+  hero: boolean;
+  flags: boolean;
+}) {
+  const hl = chart.highlight.includes(row.label);
+  const name = cardName(row);
+  const value = formatValue(chart, row.value);
+  const flag = flagSize(height);
   return (
-    <div style={{ width: "100%", height: "100%", display: "flex", fontFamily: "Inter", position: "relative", ...backdrop(tint) }}>
-      {/* soft glow behind the headline */}
-      <div
-        style={{
-          position: "absolute",
-          left: -200,
-          top: -160,
-          width: 900,
-          height: 900,
-          borderRadius: 999,
-          backgroundImage: "radial-gradient(circle, rgba(255,255,255,0.95), rgba(255,255,255,0) 65%)",
-        }}
-      />
-      <div style={{ display: "flex", flexDirection: "column", width: 520, padding: "40px 20px 34px 52px", position: "relative" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <Brand size={26} />
+    <div
+      style={{
+        display: "flex",
+        alignItems: "center",
+        height,
+        padding: `0 ${height * 0.34}px 0 ${height * 0.26}px`,
+        borderRadius: height * 0.3,
+        background: WHITE,
+        border: "1px solid rgba(20,20,30,0.10)",
+        borderBottom: "4px solid rgba(20,20,30,0.16)",
+      }}
+    >
+      {ranked && (
+        <div style={{ display: "flex", justifyContent: "center", width: height * 0.44, marginRight: height * 0.12, fontSize: height * 0.4, fontWeight: 900, color: hero ? color : "#80868b" }}>
+          {row.rank}
+        </div>
+      )}
+      {flags && (
+        <div style={{ display: "flex", width: flag + height * 0.24 }}>
+          <RoundFlag label={row.label} size={flag} ring={2} />
+        </div>
+      )}
+      <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
+        <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", whiteSpace: "nowrap", lineHeight: 1.1 }}>
+          <div style={{ display: "flex", fontSize: text, fontWeight: 800, color: hl ? BLUE_DARK : INK }}>{name}</div>
+          <div style={{ display: "flex", fontSize: text * 1.08, fontWeight: 900, color: hl ? BLUE_DARK : hero ? color : INK }}>{value}</div>
+        </div>
+        <div style={{ display: "flex", height: height * 0.15, marginTop: height * 0.09, borderRadius: 999, background: "#eef0f3" }}>
           <div
             style={{
-              display: "flex",
-              padding: "5px 14px",
+              width: `${Math.max(2, (Math.abs(row.value) / max) * 100)}%`,
+              height: "100%",
               borderRadius: 999,
-              background: color,
-              color: "#ffffff",
-              fontSize: 16,
-              fontWeight: 800,
-              letterSpacing: 1.5,
-              textTransform: "uppercase",
+              backgroundImage: barFill(color, hl, chart.highlight.length > 0),
             }}
-          >
-            {kicker}
-          </div>
+          />
         </div>
-        <div style={{ display: "flex", marginTop: 30, fontSize: 20, fontWeight: 900, color, letterSpacing: 2.5, textTransform: "uppercase" }}>
-          {kickerText}
+      </div>
+    </div>
+  );
+}
+
+function Cards({ chart, color, n, width, height, gap }: { chart: ChartSpec; color: string; n: number; width: number; height: number; gap: number }) {
+  const { rows, all, ranked } = pickRows(chart, n);
+  const max = Math.max(...all.map((r) => Math.abs(r.value))) || 1;
+  const flags = rows.some((r) => flagData(r.label));
+  // Largest text that keeps every name and value on one line, with a gap between them.
+  const room = width - height * 0.6 - (ranked ? height * 0.56 : 0) - (flags ? flagSize(height) + height * 0.24 : 0) - 14;
+  const text = Math.min(height * 0.38, ...rows.map((r) => room / (cardName(r).length * 0.6 + formatValue(chart, r.value).length * 0.76)));
+  return (
+    <div style={{ display: "flex", flexDirection: "column", gap }}>
+      {rows.map((r, i) => (
+        <RankCard key={r.label} row={r} chart={chart} max={max} color={color} ranked={ranked} height={height} text={text} hero={ranked && i === 0} flags={flags} />
+      ))}
+    </div>
+  );
+}
+
+/** "+25 more" with the other countries' flags. */
+function More({ chart, n, size }: { chart: ChartSpec; n: number; size: number }) {
+  const { rows, all } = pickRows(chart, n);
+  const shown = new Set(rows.map((r) => r.label));
+  const rest = all.filter((r) => !shown.has(r.label));
+  if (rest.length === 0) return <div style={{ display: "flex" }} />;
+  const flagged = rest.filter((r) => flagData(r.label)).length;
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: size * 0.35, whiteSpace: "nowrap" }}>
+      {flagged > 0 && <FlagStack rows={rest} size={size} max={5} />}
+      <div style={{ display: "flex", fontSize: size * 0.68, fontWeight: 900, color: INK }}>{`+${rest.length} more${flagged >= rest.length / 2 ? " countries" : ""}`}</div>
+    </div>
+  );
+}
+
+/** Which countries the chart compares, when it isn't all of them: a headline like "Who Drinks the Most?" needs it. */
+function scope(chart: ChartSpec): string {
+  const m = (chart.subtitle ?? "").match(/\b30 (?:most populous countries|(?:biggest|largest|large) economies|biggest-emitting countries)|countries with (?:\d+M\+|1 million\+) people/i);
+  return m ? ` · ${m[0].replace("1 million+", "1M+")}` : "";
+}
+
+/** The data's maker, short enough for the corner of the image. */
+const shortSource = (s: string) => clip(s.replace(/\s+via .*$/i, "").replace(/^(UN|IMF),? World .*$/, "$1"), 28);
+
+export function PostOgImage({
+  headline,
+  kicker,
+  color,
+  chart,
+  fresh,
+}: {
+  /** The post's `poster:` line (6 words or so), or its title. */
+  headline: string;
+  kicker: string;
+  color: string;
+  chart: ChartSpec;
+  fresh: Freshness;
+}) {
+  const { height } = OG_SIZE;
+  // Largest size that fits two lines, or three for a long title.
+  const size = [68, 62, 56, 50].find((s) => wrapLines(headline, 640, s) <= 2) ?? 44;
+  return (
+    <div style={{ width: "100%", height: "100%", display: "flex", fontFamily: "Inter", position: "relative" }}>
+      <div style={{ display: "flex", flexDirection: "column", width: 700, height, padding: "28px 0 22px 44px", position: "relative" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+          <Brand size={26} />
+          <div style={{ display: "flex", fontSize: 17, fontWeight: 900, color, letterSpacing: 1.5, textTransform: "uppercase" }}>{kicker}</div>
         </div>
-        <div style={{ display: "flex", marginTop: 8, fontSize: hSize, fontWeight: 900, color: INK, lineHeight: 1.0, letterSpacing: -2.5 }}>
-          {headline}
+        <div style={{ display: "flex", marginTop: 14, fontSize: size, fontWeight: 900, color: INK, lineHeight: 1.0, letterSpacing: -size * 0.035 }}>{headline}</div>
+        <div style={{ display: "flex", marginTop: 16 }}>
+          <Badges fresh={fresh} color={color} size={21} />
         </div>
-        {(bigYear || hasArt) && (
-          <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", marginTop: 10, height: 170 }}>
-            <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8, paddingBottom: 6 }}>
-            {bigYear && <div style={{ display: "flex", fontSize: 92, fontWeight: 900, color, lineHeight: 1, letterSpacing: -4 }}>{bigYear}</div>}
-            {bigYear && latest && dataYear === new Date().getFullYear() && String(dataYear) === bigYear && (
-              <div
-                style={{
-                  display: "flex",
-                  padding: "6px 12px",
-                  borderRadius: 10,
-                  border: `2px solid ${color}`,
-                  color,
-                  fontSize: 15,
-                  fontWeight: 800,
-                  letterSpacing: 1.5,
-                }}
-              >
-                LATEST DATA
-              </div>
-            )}
-            </div>
-            {hasArt && <Art art={art} size={170} />}
-          </div>
-        )}
         <div style={{ display: "flex", flex: 1 }} />
-        {isCountries && rest.length > 0 ? (
-          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-            <FlagStack rows={rest} size={40} max={7} />
-            <div style={{ display: "flex", alignItems: "baseline", gap: 10 }}>
-              <div style={{ display: "flex", fontSize: 24, fontWeight: 900, color: INK }}>{`+${rest.length} more.`}</div>
-              <div style={{ display: "flex", fontSize: 19, fontWeight: 600, color: GREY_TEXT }}>Is yours here?</div>
-            </div>
+        <div style={{ display: "flex", flexDirection: "column", width: 600 }}>
+          <div style={{ display: "flex", fontSize: 18, fontWeight: 800, color: "#3c4043", marginBottom: 9 }}>{`${clip(chart.title ?? "", 64 - scope(chart).length)}${scope(chart)}`}</div>
+          <Cards chart={chart} color={color} n={5} width={600} height={54} gap={7} />
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 10, height: 36 }}>
+            <More chart={chart} n={5} size={30} />
+            {chart.source && <div style={{ display: "flex", fontSize: 14, fontWeight: 600, color: GREY_TEXT, whiteSpace: "nowrap" }}>{`Source: ${shortSource(chart.source)}`}</div>}
           </div>
-        ) : (
-          <div style={{ display: "flex", flexDirection: "column", fontSize: 24, fontWeight: 900, color }}>
-            {rest.length > 0 ? `+${rest.length} more in the full chart` : "See the full chart"}
-          </div>
-        )}
-        {source && <div style={{ display: "flex", marginTop: 14, fontSize: 15, color: GREY_TEXT }}>{`Source: ${clip(source, 64)}`}</div>}
+        </div>
       </div>
-      <div style={{ display: "flex", flex: 1, padding: "40px 44px 0 8px", position: "relative" }}>
-        <RankingCard chart={chart} color={color} />
-      </div>
-      {/* fade the card into the backdrop where it runs off the bottom */}
-      <div
-        style={{
-          position: "absolute",
-          left: 520,
-          right: 0,
-          bottom: 0,
-          height: 90,
-          backgroundImage: `linear-gradient(180deg, rgba(255,255,255,0), ${tint})`,
-        }}
-      />
     </div>
   );
 }
 
 /** Site-wide card (homepage, topic pages and posts without a chart). */
-export function SiteOgImage({ kicker, title, color = BLUE_DARK, tint = BLUE_TINT }: { kicker: string; title: string; color?: string; tint?: string }) {
-  const size = title.length > 70 ? 60 : title.length > 40 ? 68 : 80;
+export function SiteOgImage({ kicker, title, color = BLUE_DARK }: { kicker: string; title: string; color?: string }) {
+  const size = [84, 72, 64].find((s) => wrapLines(title, 660, s) * s <= 340) ?? 56;
   return (
-    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", fontFamily: "Inter", position: "relative", ...backdrop(tint) }}>
-      <div
-        style={{
-          position: "absolute",
-          left: -150,
-          top: -200,
-          width: 1100,
-          height: 1000,
-          borderRadius: 999,
-          backgroundImage: "radial-gradient(circle, rgba(255,255,255,0.95), rgba(255,255,255,0) 65%)",
-        }}
-      />
-      <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", flex: 1, padding: 64, position: "relative" }}>
-        <Brand />
+    <div style={{ width: "100%", height: "100%", display: "flex", fontFamily: "Inter", position: "relative" }}>
+      <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", width: 740, height: OG_SIZE.height, padding: "52px 0 60px 56px", position: "relative" }}>
+        <Brand size={34} />
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontSize: 24, fontWeight: 900, color, letterSpacing: 2.5, textTransform: "uppercase", marginBottom: 16 }}>
-            {kicker}
-          </div>
-          <div style={{ display: "flex", fontSize: size, fontWeight: 900, color: INK, lineHeight: 1.02, letterSpacing: -2.5, maxWidth: 1000 }}>{title}</div>
+          <div style={{ display: "flex", fontSize: 24, fontWeight: 900, color, letterSpacing: 2.5, textTransform: "uppercase", marginBottom: 16 }}>{kicker}</div>
+          <div style={{ display: "flex", fontSize: size, fontWeight: 900, color: INK, lineHeight: 1.0, letterSpacing: -size * 0.035 }}>{title}</div>
         </div>
       </div>
     </div>
@@ -522,124 +384,44 @@ export function SiteOgImage({ kicker, title, color = BLUE_DARK, tint = BLUE_TINT
 
 /**
  * Small card preview (800×450) for the homepage, topic pages and lists. It carries no headline (the
- * card shows that next to it): the #1 entry drawn big, the next two, the rest as a stack of flags, and
- * the story's illustration on the right.
+ * card shows that next to it): the scene, the year, and the top three drawn large enough for a phone.
  */
-export function PostThumbImage({ chart, color, tint, art = [] }: { chart: ChartSpec; color: string; tint: string; art?: string[] }) {
-  const { rows: picked, all, ranked } = pickRows(chart, 9);
-  const top = picked.slice(0, 3);
-  const shown = new Set(top.map((r) => r.label));
-  const rest = all.filter((r) => !shown.has(r.label));
-  const max = Math.max(...top.map((r) => Math.abs(r.value))) || 1;
-  const hasFlags = top.some((r) => flagData(r.label));
-  const anyHl = chart.highlight.length > 0;
-  const restFlags = rest.filter((r) => flagData(r.label)).length;
-  const hasArt = art.some((a) => artData(a));
-
-  const Bar = ({ r, h }: { r: Row; h: number }) => (
-    <div style={{ display: "flex", height: h }}>
-      <div
-        style={{
-          width: `${Math.max(3, (Math.abs(r.value) / max) * 100)}%`,
-          height: "100%",
-          borderRadius: 999,
-          backgroundImage: barFill(color, chart.highlight.includes(r.label), anyHl),
-        }}
-      />
-    </div>
-  );
-
-  const Rank = ({ r, hero }: { r: Row; hero: boolean }) =>
-    ranked ? (
-      <div style={{ display: "flex", width: hero ? 44 : 40, fontSize: hero ? 36 : 28, fontWeight: 900, color: hero ? color : "#80868b" }}>{r.rank}</div>
-    ) : null;
-
-  const Hero = ({ r }: { r: Row }) => {
-    const value = formatValue(chart, r.value);
-    return (
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          height: 126,
-          padding: "0 22px 0 18px",
-          marginBottom: 8,
-          borderRadius: 22,
-          background: "#ffffff",
-          boxShadow: "0 6px 24px rgba(20,20,30,0.10)",
-        }}
-      >
-        <Rank r={r} hero />
-        {hasFlags && (
-          <div style={{ display: "flex", width: 92 }}>
-            <RoundFlag label={r.label} size={70} ring={4} />
-          </div>
-        )}
-        <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
-          <div style={{ display: "flex", fontSize: 28, fontWeight: 800, color: INK, overflow: "hidden", whiteSpace: "nowrap" }}>
-            {clip(label(r.label, 14), 20)}
-          </div>
-          <div style={{ display: "flex", fontSize: value.length > 9 ? 40 : 48, fontWeight: 900, color, letterSpacing: -1, lineHeight: 1.05 }}>
-            {value}
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", marginTop: 6 }}>
-            <Bar r={r} h={12} />
-          </div>
-        </div>
-      </div>
-    );
-  };
-
-  const Small = ({ r }: { r: Row }) => (
-    <div style={{ display: "flex", alignItems: "center", height: 72, padding: "0 22px 0 18px" }}>
-      <Rank r={r} hero={false} />
-      {hasFlags && (
-        <div style={{ display: "flex", width: 66 }}>
-          <RoundFlag label={r.label} size={46} ring={3} />
-        </div>
-      )}
-      <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
-        <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between" }}>
-          <div style={{ display: "flex", fontSize: 27, fontWeight: 900, color: INK, overflow: "hidden", whiteSpace: "nowrap" }}>
-            {clip(label(r.label, 12), 16)}
-          </div>
-          <div style={{ display: "flex", fontSize: 27, fontWeight: 900, color: INK }}>{formatValue(chart, r.value)}</div>
-        </div>
-        <div style={{ display: "flex", flexDirection: "column", marginTop: 6 }}>
-          <Bar r={r} h={10} />
-        </div>
-      </div>
-    </div>
-  );
-
+export function PostThumbImage({ chart, color, fresh }: { chart: ChartSpec; color: string; fresh: Freshness }) {
+  const { height } = THUMB_SIZE;
   return (
-    <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", fontFamily: "Inter", padding: "26px 34px", ...backdrop(tint) }}>
-      <div style={{ display: "flex", flexDirection: "column", width: hasArt ? 520 : 732 }}>
-        <div style={{ display: "flex", fontSize: 22, fontWeight: 800, color, marginBottom: 10, paddingLeft: 4 }}>
-          {clip(chart.title ?? "", hasArt ? 40 : 54)}
-        </div>
-        {top.map((r, i) => (ranked && i === 0 ? <Hero key={r.label} r={r} /> : <Small key={r.label} r={r} />))}
-        <div style={{ display: "flex", flex: 1 }} />
-        {rest.length > 0 && (
-          <div style={{ display: "flex", alignItems: "center", gap: 14, paddingLeft: 4 }}>
-            {restFlags > 0 && <FlagStack rows={rest} size={34} max={8} />}
-            <div
-              style={{
-                display: "flex",
-                padding: "5px 15px",
-                borderRadius: 999,
-                background: INK,
-                color: "#ffffff",
-                fontSize: 22,
-                fontWeight: 800,
-              }}
-            >
-              {`+${rest.length} more`}
-            </div>
-          </div>
-        )}
+    <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", fontFamily: "Inter" }}>
+      <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", width: 490, height, padding: "24px 0 20px 26px", position: "relative" }}>
+        <Badges fresh={fresh} color={color} size={23} />
+        <Cards chart={chart} color={color} n={3} width={464} height={86} gap={10} />
+        <More chart={chart} n={3} size={40} />
       </div>
-      {hasArt && <Art art={art} size={170} left={608} top={150} />}
     </div>
   );
+}
+
+const backgrounds = new Map<string, Promise<Buffer>>();
+
+/** The photo scene at the image's size, with a white haze over its left side so text and cards stay readable. */
+function background(scene: string, { width, height }: Size): Promise<Buffer> {
+  const key = `${scene}@${width}`;
+  if (!backgrounds.has(key)) {
+    const haze = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><defs><linearGradient id="g"><stop stop-color="#fff" stop-opacity=".93"/><stop offset=".55" stop-color="#fff" stop-opacity=".84"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect width="${Math.round(width * 0.72)}" height="${height}" fill="url(#g)"/></svg>`;
+    backgrounds.set(key, sharp(scene).resize(width, height).composite([{ input: Buffer.from(haze) }]).removeAlpha().raw().toBuffer());
+  }
+  return backgrounds.get(key)!;
+}
+
+type Size = { width: number; height: number };
+
+/**
+ * Draws one of the images above over a photo scene (a file path) and returns a JPEG. Only the text and cards go
+ * through next/og, which is slow with photos; sharp puts them on the scene.
+ */
+export async function poster(front: React.ReactElement, scene: string, size: Size, headers?: Record<string, string>): Promise<Response> {
+  const [png, back] = await Promise.all([new ImageResponse(front, { ...size, fonts: ogFonts() }).arrayBuffer(), background(scene, size)]);
+  const jpg = await sharp(back, { raw: { ...size, channels: 3 } })
+    .composite([{ input: Buffer.from(png) }])
+    .jpeg({ quality: 84, mozjpeg: true, chromaSubsampling: "4:4:4" })
+    .toBuffer();
+  return new Response(new Uint8Array(jpg), { headers: { ...headers, "Content-Type": "image/jpeg" } });
 }

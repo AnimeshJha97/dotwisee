@@ -50,7 +50,7 @@ collections:
         name: title
         widget: string
         hint: >
-          Says exactly what the chart shows, e.g. "Ranked: Average Monthly Salary in 40 Countries (2026)".
+          Says exactly what the chart shows, e.g. "Average Monthly Salary by Country (2027 Update)". Always show the year of the last update.
           This is the headline, the Google result title and the share title. Aim for 50–65 characters; never
           change it to the same title as another post. The web address is made from it and must not change later.
         pattern: ['^.{10,90}$', "Keep the title between 10 and 90 characters (50–65 is best for Google)."]
@@ -98,7 +98,7 @@ collections:
         value_type: int
         min: 1900
         max: 2100
-        hint: The year the headline numbers are for. Shown as a "2026 data" badge and on the share image; put it in a current post's title.
+        hint: The year the headline numbers are for. Shown under the headline and on the preview images. If it is older than this year, the title ends with "(2027 Update)".
       - label: Sources
         name: sources
         widget: list
@@ -137,18 +137,19 @@ collections:
         widget: image
         required: false
         hint: >
-          Optional 1200×675 share image. Leave empty: one is drawn from the first chart (title, top 8 countries with
-          flags, data year), which is what Google and social feeds show.
-      - label: Illustrations
-        name: art
+          Optional 1200×675 share image. Leave empty: one is drawn from a photo scene and the top of the first
+          chart, which is what Google and social feeds show.
+      - label: Photo scene
+        name: scene
         widget: select
-        multiple: true
-        max: 2
         required: false
-        options: [none, alarm-clock, baby, ballot, bank, banknotes, battery, beer, books, brain, briefcase, bulb, burger, bus, car, cart, chart-down, chart-up, cigarette, city, coin, credit-card, dove, factory, family, fire, football, globe, globe-americas, globe-asia, graduation, heart, helmet, hospital, hourglass, house, laptop, lightning, luggage, map, microbe, money-bag, nuclear, office, oil, package, parliament, people, pill, plane, plug, receipt, robot, rock, rocket, satellite, scales, school, shield, ship, siren, smile, smog, sun, syringe, tent, thermometer, trophy, wind, wine, woman-worker, worker]
-        hint: >
-          Up to two pictures for the preview images, e.g. car for a car story. Leave empty and one is picked from
-          the title. Pick "none" for no picture.
+        options: [ai, airport, baby, ballot, bank, burger, cafe, champion, child-clinic, city, coal, compute, crowd, curious, debt, deficit, democracy, economy, electric-car, electricity, factory, family, food, footballer, forest, future-city, glacier, goal, gold, graduate, grid, grill, growth, happy, heat, hospital, hours, income-climb, inequality, inflation, interview, jet, jobs, lantern, long-life, market, median-age, navy, new-shop, night-street, nuclear, oil, old-classroom, parliament, peace, productivity, quiet-village, refugee-camp, refugee-road, rich, rocket, satellites, school, silver, smoking, solar, steam-age, trade, traffic, vaccine, virus, wheat, wildfire, wind, wine, women-work, world, young-city]
+        hint: The photo behind the preview images. Leave empty and one is picked from the title.
+      - label: Poster headline
+        name: poster
+        widget: string
+        required: false
+        hint: Headline on the share image, 6 words or fewer. Leave empty to use the title.
       - label: Draft (hidden from the site)
         name: draft
         widget: boolean

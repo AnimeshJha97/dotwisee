@@ -1,12 +1,15 @@
 ---
-title: "Years in School, 1870 to 2020"
+title: "Years in School by Country Since 1870 (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The average adult had 8.8 years of schooling in 2020, up from just 0.5 in 1870. Among the 30 most populous countries, South Korea leads with 13.7 years."
+scene: "old-classroom"
+poster: "Who Stays in School Longest?"
 tags: ["people", "careers"]
 region: "global"
 kind: "history"
 dataYear: 2020
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/mean-years-of-schooling-long-run", "https://dataexplorer.wittgensteincentre.org/"]
 related: ["university-degree-share", "pisa-scores", "human-development-index", "women-in-the-workforce"]
 faq:

@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Adjusted for local prices, Singapore leads 2027 at $186,558 per person, 6.3 times the world average of $29,432. See the top 30."
+scene: "market"
+poster: "Richest After Counting Prices"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

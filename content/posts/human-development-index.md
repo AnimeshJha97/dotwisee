@@ -1,13 +1,15 @@
 ---
-title: "Ranked: Human Development Index by Country (2025)"
+title: "Human Development Index by Country (2027 Update)"
 date: "2026-12-28"
-summary: "Iceland scores highest for health, schooling and income at 0.975 out of 1. South Sudan is lowest at 0.410, and the world as a whole reached 0.764."
+updated: "2027-01-02"
+summary: "Iceland scored highest for health, schooling and income in 2025, at 0.975 out of 1. South Sudan was lowest at 0.410, and the world as a whole reached 0.764."
+scene: "world"
+poster: "Where Life Is Best, by Numbers"
 tags: ["countries", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
-art: ["globe", "graduation"]
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/human-development-index", "https://hdr.undp.org/data-center/human-development-index"]
 related: ["life-expectancy", "years-in-school", "richest-countries-ppp", "happiest-countries"]
 faq:
@@ -20,7 +22,7 @@ faq:
 ---
 
 Iceland has the highest Human Development Index in the world, at 0.975 out of 1, just ahead of Norway (0.973) and Switzerland (0.971).
-The index rolls health, schooling and income into one score, and it runs all the way down to 0.410 in South Sudan.
+The index rolls health, schooling and income into one score, and it runs all the way down to 0.410 in South Sudan. These are the 2025 scores, the newest published.
 
 ```chart
 type: bar
@@ -136,6 +138,41 @@ data:
 - East Asia & Pacific gained the most of any region, from 0.514 to 0.791. Sub-Saharan Africa is still the lowest at 0.578, up from 0.403.
 - Among the 145 countries with data back to 1990, China (0.492 to 0.813), Guyana (0.485 to 0.778) and Bangladesh (0.394 to 0.681) climbed the most. Only Syria is lower now than it was then, at 0.563 against 0.572.
 - Progress can reverse. 10 countries and territories score lower than in 2015, and Venezuela fell furthest, from 0.782 to 0.719.
+
+## Who is moving now
+
+Guyana has gained the most since 2015, from 0.674 to 0.778, as its new oil income arrived. Ethiopia, Niger and Eswatini follow.
+The other three are poor countries, and that is normal for this index: a country that starts low can gain quickly by getting more children into school
+and keeping more babies alive.
+
+```chart
+type: bar
+title: "Biggest gains in human development since 2015"
+subtitle: "Change in Human Development Index score, 2015 to 2025"
+highlight: []
+source: "UNDP Human Development Report via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/human-development-index"
+data:
+  - ["Guyana", 0.104]
+  - ["Ethiopia", 0.082]
+  - ["Niger", 0.081]
+  - ["Eswatini", 0.079]
+  - ["Ivory Coast", 0.075]
+  - ["Bhutan", 0.071]
+  - ["South Sudan", 0.069]
+  - ["India", 0.068]
+```
+
+The countries at the top move slowly because they have little left to gain on schooling and lifespan. The United States went from 0.878 in 1990 to
+0.940 and is 18th. Japan went from 0.870 to 0.930 and is 25th.
+
+## What the gap looks like
+
+Sub-Saharan Africa scores 0.578 today. The world as a whole was already at 0.607 in 1990, so the region is more than a generation behind the
+world average. South Asia has done better: it started close to Africa, at 0.443 against 0.403, and is now at 0.685.
+
+Progress was small in the newest year. Seven places scored lower than the year before, and only four gained 0.010 or more. South Sudan had the
+biggest rise, from 0.389 to 0.410, and is still last.
 
 ## How we made this
 

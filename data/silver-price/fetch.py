@@ -52,6 +52,7 @@ best = sorted(change, key=lambda y: -change[y])
 real_rank = sorted(years, key=lambda y: -real[y])
 
 emit({
+    "year": int(last[:4]),
     "last_month": last,
     "top_years": [[str(y), rnd(nominal[y], 1)] for y in sorted(years, key=lambda y: -nominal[y])[:15]],
     "line": {"x": years, "series": [

@@ -1,12 +1,15 @@
 ---
-title: "How Smoking Has Fallen Around the World, 2000 to 2024"
+title: "Smoking Rates by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "20.3% of adults used tobacco in 2024, down from 34.8% in 2000. Among the 30 most populous countries, Myanmar has the highest rate (43.4%) and Nigeria the lowest (3.1%)."
+scene: "smoking"
+poster: "Where People Smoke the Most"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/share-of-adults-who-smoke", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/tobacco-control"]
 related: ["alcohol-consumption", "life-expectancy", "adult-obesity"]
 faq:

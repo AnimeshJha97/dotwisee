@@ -61,6 +61,7 @@ peak = max(index_m, key=index_m.get)
 year_ago = f"{int(last[:4]) - 1}{last[4:]}"
 
 emit({
+    "year": int(last[:4]),
     "last_month": last,
     "top_years": [[str(y), rnd(index[y], 1)] for y in rank[:15]],
     "line": {"x": years, "series": [

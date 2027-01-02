@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "The UN projects world life expectancy at 73.9 years in 2027, up from 46.4 in 1950. Among the 30 most populous countries, Japan leads at 85.3."
+scene: "long-life"
+poster: "Where People Live the Longest"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"

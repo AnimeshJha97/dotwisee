@@ -1,12 +1,15 @@
 ---
-title: "Electric Cars' Share of New Car Sales, by Country (2025)"
+title: "Electric Car Sales Share by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "A quarter of new cars sold worldwide in 2025 were electric (25.0%), up from 4.4% in 2020. Norway leads at 97.0%, and China passed half."
+scene: "electric-car"
+poster: "Where Electric Cars Rule"
 tags: ["tech", "climate"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/electric-car-sales-share", "https://ourworldindata.org/grapher/electric-car-sales", "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars"]
 related: ["top-oil-producers", "electricity-demand-growth", "co2-per-person", "world-electricity-mix"]
 faq:

@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "39 countries with 1M+ people are losing population in 2027, home to 27% of humanity. Moldova shrinks fastest, by 0.98% a year."
+scene: "quiet-village"
+poster: "These Countries Are Shrinking"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"

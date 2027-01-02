@@ -1,12 +1,15 @@
 ---
-title: "Where the World Burned: Area Hit by Wildfires in 2026, by Country"
+title: "Countries Hit Hardest by Wildfires (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Wildfires burned 225.4 million hectares worldwide in 2026 up to 10 December. Australia lost the most land to fire (24.77M ha), then DR Congo and Angola."
+scene: "wildfire"
+poster: "Where Wildfires Burned the Most"
 tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/annual-area-burnt-by-wildfires", "https://gwis.jrc.ec.europa.eu/", "https://ourworldindata.org/grapher/share-of-the-total-land-area-burnt-by-wildfires-each-year"]
 related: ["hottest-years", "countries-warmed-most-since-1950", "wheat-per-hectare"]
 faq:

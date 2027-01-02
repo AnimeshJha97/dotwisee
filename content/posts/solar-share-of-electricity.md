@@ -1,9 +1,11 @@
 ---
-title: "Solar's Share of Electricity, by Country (2026)"
+title: "Solar's Share of Electricity by Country (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "Solar made 9.3% of the world's electricity in the 12 months to May 2026, up from 7.7% a year earlier. Among big power producers, Chile leads at 25.6%."
+scene: "solar"
+poster: "Who Runs on Sunshine?"
 tags: ["climate", "tech"]
 region: "global"
 kind: "current"

@@ -1,13 +1,15 @@
 ---
-title: "Gold Price: 50 Years of Highs, 1976 to 2026"
+title: "Gold Price History: 50 Years of Highs (2027 Update)"
 date: "2026-12-22"
+updated: "2027-01-02"
 summary: "An ounce of gold averaged $4,445 in 2026, the highest in 50 years of data and up from $125 in 1976. The monthly peak was $5,020 in February."
+scene: "gold"
+poster: "Gold's Most Expensive Years"
 tags: ["money"]
 region: "global"
 kind: "history"
 dataYear: 2026
-checked: "2026-12-31"
-art: ["coin", "chart-up"]
+checked: "2027-01-02"
 sources: ["https://www.worldbank.org/en/research/commodity-markets", "https://github.com/datasets/gold-prices", "https://github.com/datasets/cpi-us"]
 related: ["silver-price", "inflation-by-country", "world-food-prices"]
 faq:

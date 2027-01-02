@@ -1,12 +1,15 @@
 ---
-title: "Electoral Democracy Score, by Country (2025)"
+title: "Electoral Democracy Score by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Denmark scored highest of 174 countries on V-Dem's electoral democracy index in 2025 (0.91 of 1). Of the 30 most populous, France leads (0.87) and China is lowest (0.07)."
+scene: "democracy"
+poster: "How Democratic Are Big Countries?"
 tags: ["countries", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/electoral-democracy-index", "https://www.v-dem.net/"]
 related: ["people-living-in-democracies", "happiest-countries", "income-inequality-gini-by-country", "human-development-index"]
 faq:

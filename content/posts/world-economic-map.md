@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "In 1980 rich economies made 65.0% of world output, at purchasing power parity. In 2027 it is 38.5%, and China alone makes 20.0%."
+scene: "curious"
+poster: "Who Makes the World's Money?"
 tags: ["money", "countries"]
 region: "global"
 kind: "history"

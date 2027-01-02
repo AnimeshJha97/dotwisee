@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "The Central African Republic's population grows 3.25% in 2027, four times the world's 0.81%. 26 of the 30 fastest-growing countries are in Africa."
+scene: "young-city"
+poster: "The World's Fastest-Growing Populations"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"

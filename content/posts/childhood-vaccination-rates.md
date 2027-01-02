@@ -1,12 +1,15 @@
 ---
-title: "Childhood Vaccination Rates, by Country (2025)"
+title: "Childhood Vaccination Rates by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "85% of one-year-olds got all three doses of the DTP vaccine in 2025, close to the pre-pandemic 86%. Nigeria is lowest of the 30 most populous at 62%."
+scene: "vaccine"
+poster: "Which Countries Vaccinate Their Children?"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/global-vaccination-coverage", "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/who-unicef-estimates-of-national-immunization-coverage"]
 related: ["measles-cases", "child-mortality", "healthcare-spending-per-person"]
 faq:

@@ -1,12 +1,15 @@
 ---
-title: "Ranked: Military Spending by Country (2025)"
+title: "Ranked: Military Spending by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The world spent $2,771 billion on the military in 2025. The United States spent $929.2bn, 34% of the total and close to the next nine countries combined."
+scene: "jet"
+poster: "Who Spends Most on Defence?"
 tags: ["countries", "money"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/military-spending-sipri", "https://www.sipri.org/databases/milex"]
 related: ["military-spending-share-of-gdp", "conflict-deaths", "biggest-economies", "budget-deficits"]
 faq:

@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "By 2031 the IMF expects the world economy to reach $161.7 trillion, with India rising to third place behind the United States and China."
+scene: "future-city"
+poster: "The Biggest Economies of 2031"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

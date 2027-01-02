@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Ireland tops the 2027 ranking of GDP per person at $133,763, 8 times the world average of $16,627. Here are the 30 richest countries."
+scene: "rich"
+poster: "The World's Richest Countries"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

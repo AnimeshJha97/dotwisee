@@ -1,12 +1,15 @@
 ---
-title: "The Countries Hosting the Most Refugees (2025)"
+title: "Countries Hosting the Most Refugees (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Germany hosted the most refugees in 2025 (2.7 million), followed by Turkey and Uganda. Lebanon hosts the most for its size: 91.5 refugees per 1,000 people."
+scene: "refugee-camp"
+poster: "Who Takes In the Most Refugees?"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/refugee-population-by-country-or-territory-of-asylum", "https://www.unhcr.org/refugee-statistics/"]
 related: ["where-refugees-come-from", "where-migrants-live", "conflict-deaths"]
 faq:

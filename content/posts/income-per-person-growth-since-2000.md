@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Since 2000, real GDP per person has grown 577% in China and 278% in India. In Italy it grew just 8%. All 30 big economies ranked, with 2027 figures."
+scene: "income-climb"
+poster: "Where Incomes Grew the Most"
 tags: ["money", "countries"]
 region: "global"
 kind: "history"

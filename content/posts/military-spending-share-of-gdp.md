@@ -1,12 +1,15 @@
 ---
-title: "Military Spending as a Share of GDP, by Country (2025)"
+title: "Military Spending as a Share of GDP (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Ukraine put 39.6% of its economy into defence in 2025, by far the most. 62 of 141 countries spent at least 2% of GDP."
+scene: "navy"
+poster: "Who Puts Most Into Defence?"
 tags: ["countries", "money"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/military-expenditure-share-gdp", "https://www.sipri.org/databases/milex"]
 related: ["military-spending-by-country", "conflict-deaths", "government-debt-by-country"]
 faq:

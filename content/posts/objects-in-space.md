@@ -1,12 +1,15 @@
 ---
-title: "Everything Humans Have Put in Space, 1957 to 2025"
+title: "Everything Humans Have Put in Space (2027 Update)"
 date: "2026-12-20"
-summary: "Humans have launched 24,865 objects into space since Sputnik in 1957. 64% of them went up since 2020, and the United States launched 63% of the total."
+updated: "2027-01-02"
+summary: "Humans launched 24,865 objects into space from 1957 to the end of 2025. 64% of them went up since 2020, and the United States launched 63% of the total."
+scene: "satellites"
+poster: "Who Filled Up Space?"
 tags: ["tech", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/cumulative-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx", "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"]
 related: ["objects-launched-into-space", "ai-models-by-country", "military-spending-by-country"]
 faq:

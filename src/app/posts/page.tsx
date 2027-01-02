@@ -1,30 +1,28 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
-import { PostRow } from "@/components/PostCard";
-import { getAllPosts } from "@/lib/posts";
+import { PostCard } from "@/components/PostCard";
+import { PostFilter, type FilterItem } from "@/components/PostFilter";
+import { getAllPosts, type PostMeta } from "@/lib/posts";
 import { postList } from "@/lib/schema";
-import { site } from "@/lib/site";
+import { site, topicOf } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "All charts",
-  description: `Every ${site.name} chart and data story, newest first.`,
+  description: `Every ${site.name} chart and country ranking. Search for a country or a topic.`,
   alternates: { canonical: "/posts" },
 };
 
-function monthLabel(iso: string): string {
-  const d = new Date(`${iso.slice(0, 7)}-01T00:00:00Z`);
-  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+/** What a search looks through: the words of the post, its topics, and every country or item named in its charts. */
+function searchText(p: PostMeta): string {
+  const names = new Set(p.charts.flatMap((c) => (c.type === "line" ? c.series.map((s) => s.name) : c.data.map((d) => d.label))));
+  return [p.title, p.summary, p.poster ?? "", ...p.tags.map((t) => topicOf(t).name), ...names].join(" ");
 }
 
-// The full list of posts. Every post published from the CMS or the daily task appears here
-// on the next build, newest first, grouped by month.
+// The full list of posts, newest first. Every post published from the CMS or the daily task appears here
+// on the next build.
 export default function AllPostsPage() {
   const posts = getAllPosts();
-  const months = new Map<string, typeof posts>();
-  for (const p of posts) {
-    const key = p.date.slice(0, 7);
-    months.set(key, [...(months.get(key) ?? []), p]);
-  }
+  const items: FilterItem[] = posts.map((p) => ({ slug: p.slug, tags: p.tags, text: searchText(p) }));
   return (
     <>
       <JsonLd
@@ -36,23 +34,19 @@ export default function AllPostsPage() {
           mainEntity: postList(posts),
         }}
       />
-      <header className="mb-8">
+      <header className="mb-6">
         <h1 className="font-serif text-4xl font-bold tracking-tight">All charts</h1>
-        <p className="mt-2 text-zinc-600">{posts.length} {posts.length === 1 ? "story" : "stories"}, newest first.</p>
+        <p className="mt-2 text-zinc-600">Look up your country to see every chart it appears in.</p>
       </header>
-      {posts.length === 0 && <p className="card p-8 text-zinc-500">The first charts are on the way.</p>}
-      <div className="max-w-3xl space-y-10">
-        {[...months.entries()].map(([key, list]) => (
-          <section key={key} aria-labelledby={`m-${key}`}>
-            <h2 id={`m-${key}`} className="text-xs font-semibold uppercase tracking-wider text-zinc-500">{monthLabel(key)}</h2>
-            <ul className="card mt-3 divide-y divide-[var(--line)]">
-              {list.map((p) => (
-                <PostRow key={p.slug} post={p} />
-              ))}
-            </ul>
-          </section>
-        ))}
-      </div>
+      <PostFilter items={items}>
+        <ul id="charts" className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {posts.map((p) => (
+            <li key={p.slug} data-slug={p.slug} className="[&>article]:h-full">
+              <PostCard post={p} />
+            </li>
+          ))}
+        </ul>
+      </PostFilter>
     </>
   );
 }

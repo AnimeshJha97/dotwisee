@@ -1,12 +1,15 @@
 ---
-title: "The Most Productive Workers: Output per Hour Worked, 1950 to 2023"
+title: "The World's Most Productive Workers (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "An hour of work produced $83.5 of output in the United States in 2023, the most of the 30 most populous countries. In DR Congo it produced $1.8."
+scene: "productivity"
+poster: "Who Gets Most Done per Hour?"
 tags: ["careers", "money"]
 region: "global"
 kind: "history"
 dataYear: 2023
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/labor-productivity-per-hour-pennworldtable", "https://www.rug.nl/ggdc/productivity/pwt/"]
 related: ["hours-worked-per-year", "richest-countries-ppp", "university-degree-share", "unemployment-rate-by-country"]
 faq:

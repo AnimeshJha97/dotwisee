@@ -1,13 +1,15 @@
 ---
-title: "Who Still Lives Without Electricity? By Country, 2000 to 2024"
+title: "Who Still Lives Without Electricity? (2027 Update)"
 date: "2026-12-27"
+updated: "2027-01-02"
 summary: "657 million people had no electricity in 2024, about 1 in 12 worldwide. That is half as many as in 2000, and 88% of them live in Sub-Saharan Africa."
+scene: "lantern"
+poster: "Who Still Lives Without Electricity?"
 tags: ["countries", "people"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
-art: ["bulb", "plug"]
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/people-without-electricity-country", "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity", "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"]
 related: ["electricity-use-per-person", "extreme-poverty-by-region", "world-electricity-mix", "human-development-index"]
 faq:
@@ -135,6 +137,37 @@ data:
 - In Sub-Saharan Africa, access more than doubled, from 25.7% to 55.1% of people. The population grew so fast that the number without electricity still rose, from 505.8 million to 579.0 million. It peaked at 623.0 million in 2015.
 - In 15 countries, fewer than half of the people have electricity. South Sudan is lowest at 5.4%, followed by Chad at 13.4% and Malawi at 15.6%.
 - Big jumps are possible. Between 2000 and 2024, access went from 4.4% to 87.8% in Afghanistan and from 16.6% to 99.2% in Cambodia.
+
+## Progress has slowed by half
+
+```chart
+type: column
+title: "How fast the number without electricity is falling"
+subtitle: "Average fall per year, millions of people"
+unit: "M"
+highlight: []
+source: "World Bank via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/people-without-electricity-country"
+data:
+  - ["2000–2004", 10.1]
+  - ["2004–2009", 23.3]
+  - ["2009–2014", 34.0]
+  - ["2014–2019", 49.1]
+  - ["2019–2024", 22.4]
+```
+
+Between 2014 and 2019 the number of people without electricity fell by about 49 million a year. Between 2019 and 2024 it fell by about 22 million a year, and in
+2022 it even went up, from 686 million to 697 million. At the recent pace it would take about 29 more years to reach zero.
+
+The easy part is over. India alone accounts for 61% of the whole fall since 2000: it went from 420 million people without electricity to 1.5
+million. No country left on the list is that large. Most of the people still waiting live in Sub-Saharan Africa, often far from a
+power line, in countries where the population grows by more than 2% a year.
+
+## Countries that went backwards
+
+In some places new connections did not keep up with new people. In the Democratic Republic of Congo the number without electricity went from 47.1 million to
+84.7 million, although the share with access rose from 6.7% to 22.5%. In Nigeria it went from 71.8 million to 87.3 million while access rose from
+43.2% to 62.5%. Our [fastest-growing populations](/posts/fastest-growing-populations) story shows why: both countries add millions of people a year.
 
 ## How we made this
 

@@ -1,12 +1,15 @@
 ---
-title: "Obesity Among Adults, by Country, 1990 to 2024"
+title: "Obesity Rates by Country (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "16.4% of the world's adults had obesity in 2024, up from 6.1% in 1990. Egypt (42.8%) and the United States (41.8%) top the 30 most populous countries."
+scene: "burger"
+poster: "Where Obesity Is Most Common"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/share-of-adults-defined-as-obese", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/body-mass-index"]
 related: ["meat-per-person", "life-expectancy", "healthcare-spending-per-person", "smoking-rates"]
 faq:

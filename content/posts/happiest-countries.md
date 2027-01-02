@@ -1,12 +1,15 @@
 ---
-title: "The Happiest Countries in the World (2025)"
+title: "The Happiest Countries in the World (2027 Update)"
 date: "2026-12-20"
-summary: "Finland is the happiest country again, scoring 7.76 out of 10 in the latest World Happiness Report. See the top 30 of 146 countries."
+updated: "2027-01-02"
+summary: "Finland is the happiest country again, scoring 7.76 out of 10 in the 2025 figures from the World Happiness Report. See the top 30 of 146 countries."
+scene: "happy"
+poster: "The Happiest Countries on Earth"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/happiness-cantril-ladder", "https://worldhappiness.report/", "https://ourworldindata.org/grapher/gdp-per-capita-worldbank"]
 related: ["human-development-index", "richest-countries-gdp-per-person", "hours-worked-per-year", "electoral-democracy-score"]
 faq:
@@ -20,7 +23,7 @@ faq:
 
 When people rate their lives from 0 (the worst possible) to 10 (the best), Finland comes out on top with an average
 of 7.76, ahead of Iceland and Denmark (7.54 each). The typical country scores
-5.94.
+5.94. These are the 2025 figures, the newest published.
 
 ```chart
 type: bar

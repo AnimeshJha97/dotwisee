@@ -9,7 +9,9 @@ import { PostCard, SampleBadge } from "@/components/PostCard";
 import { Sidebar } from "@/components/Sidebar";
 import { TopicChip } from "@/components/TopicChip";
 import { ShareLinks } from "@/components/ShareLinks";
-import { getAllPosts, getPicked, getPost, getRelated, questionId } from "@/lib/posts";
+import { getAllPosts, getPicked, getPost, getRelated, questionId, type Post } from "@/lib/posts";
+import { formatValue } from "@/lib/chart";
+import { freshness } from "@/lib/freshness";
 import { postGraph } from "@/lib/schema";
 import { formatDate, site, topicOf } from "@/lib/site";
 
@@ -45,6 +47,13 @@ export async function generateMetadata({ params }: PageProps<"/posts/[slug]">): 
   };
 }
 
+/** Alt text that says what the poster shows: its headline and the top three. */
+function imageAlt(post: Post): string {
+  const c = post.chart;
+  if (!c || c.type === "line" || c.sort === "none") return post.title;
+  return `${c.title ?? post.title}: ${c.data.slice(0, 3).map((d) => `${d.label} ${formatValue(c, d.value)}`).join(", ")}`;
+}
+
 function hostOf(u: string): string {
   try {
     return new URL(u).hostname.replace(/^www\./, "");
@@ -58,11 +67,17 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
   const post = getPost(slug);
   if (!post) notFound();
   const url = `${site.url}/posts/${post.slug}`;
+  const note = freshness(post).note;
+  // "Newest data: 2025", "Forecast for 2031", or "2027 figures: IMF forecast".
+  const dataNote = note && !/\d{4}/.test(note) ? `${post.dataYear} figures: ${note}` : note;
   const author = post.author ?? site.author;
   const picked = getPicked(post);
   const related = getRelated(post);
   const latest = getAllPosts().filter((p) => p.slug !== post.slug).slice(0, 5);
   const image = post.image ? new URL(post.image, site.url).toString() : `${url}/opengraph-image`;
+
+  // On the page itself a path is enough, so previews show their own image.
+  const poster = post.image ?? `/posts/${post.slug}/opengraph-image`;
 
   return (
     <>
@@ -85,14 +100,6 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
               <div className="flex flex-wrap items-center gap-2">
                 {post.tags[0] && <TopicChip tag={post.tags[0]} />}
                 {post.sample && <SampleBadge />}
-                {post.dataYear && (
-                  <span
-                    className="rounded-full bg-zinc-900 px-2.5 py-0.5 text-xs font-semibold tracking-wide text-white"
-                    title={post.kind === "history" ? `Data runs up to ${post.dataYear}` : `Latest available data: ${post.dataYear}`}
-                  >
-                    {post.dataYear} data
-                  </span>
-                )}
               </div>
               <h1 className="mt-3 font-serif text-[2rem] font-bold leading-[1.12] tracking-tight sm:text-[2.75rem]">
                 {post.title}
@@ -101,24 +108,32 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
               <p className="mt-4 flex flex-wrap gap-x-2.5 gap-y-1 text-sm text-zinc-500">
                 <span>By <Link href="/about" className="font-medium text-zinc-800 hover:underline">{author}</Link></span>
                 <span aria-hidden="true">·</span>
-                <time dateTime={post.date}>{formatDate(post.date)}</time>
-                {post.updated && post.updated !== post.date && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time></span>
-                  </>
+                {post.updated && post.updated > post.date ? (
+                  <span className="font-medium text-zinc-800">Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time></span>
+                ) : (
+                  <time dateTime={post.date}>{formatDate(post.date)}</time>
                 )}
                 <span aria-hidden="true">·</span>
                 <span>{post.readingMinutes} min read</span>
                 <span className="ml-auto"><LikeButton slug={post.slug} /></span>
               </p>
-              {post.dataYear && post.checked && (
-                <p className="mt-1 text-sm text-zinc-500">
-                  Data up to {post.dataYear}, the latest from our source when checked on{" "}
-                  <time dateTime={post.checked}>{formatDate(post.checked)}</time>
+              {post.dataYear && (
+                <p className="mt-3 inline-flex flex-wrap gap-x-1.5 rounded-lg bg-[var(--dw-surface-2)] px-3 py-1.5 text-sm text-zinc-700">
+                  <span className="font-semibold text-zinc-900">{dataNote}</span>
+                  {post.checked && (
+                    <span>· last checked against the source on <time dateTime={post.checked}>{formatDate(post.checked)}</time></span>
+                  )}
                 </p>
               )}
             </header>
+
+            {/* The poster: what Google and social sites show, and what readers can save and share. */}
+            {(post.chart || post.image) && (
+              <figure className="mx-auto mt-6 max-w-[46rem]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={poster} alt={imageAlt(post)} width={1200} height={675} fetchPriority="high" className="h-auto w-full rounded-xl border border-[var(--line)]" />
+              </figure>
+            )}
 
             {post.leadChartHtml && (
               <div className="dw-lead-chart mx-auto max-w-[46rem]" dangerouslySetInnerHTML={{ __html: post.leadChartHtml }} />
@@ -139,15 +154,13 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
             )}
 
             {picked.length > 0 && (
-              <section className="post-body mx-auto mt-10 max-w-[42rem]" aria-labelledby="read-next">
-                <h2 id="read-next">Related charts</h2>
-                <ul>
-                  {picked.map((p) => (
-                    <li key={p.slug}>
-                      <Link href={`/posts/${p.slug}`}>{p.title}</Link>: {p.summary}
-                    </li>
+              <section className="mx-auto mt-12 max-w-[46rem]" aria-labelledby="read-next">
+                <h2 id="read-next" className="font-serif text-[1.6rem] font-semibold">Read next</h2>
+                <div className="mt-4 grid gap-5 sm:grid-cols-2">
+                  {picked.slice(0, 4).map((p) => (
+                    <PostCard key={p.slug} post={p} />
                   ))}
-                </ul>
+                </div>
               </section>
             )}
 
@@ -173,24 +186,14 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
                 </section>
               )}
 
-              {/* The share image, shown on the page so readers can save or post it and search engines can index it. */}
-              {(post.chart || post.image) && (
-              <figure className="mt-10">
-                <a href={image} target="_blank" rel="noopener" className="block overflow-hidden rounded-xl border border-[var(--line)]">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={image} alt={`${post.title}: share image`} width={1200} height={675} loading="lazy" className="h-auto w-full" />
-                </a>
-                <figcaption className="mt-2 text-sm text-zinc-500">
-                  Free to share: post this image anywhere with a link to this page.{" "}
-                  <a href={image} download={`${post.slug}.png`} className="underline hover:text-zinc-900">Download it</a>.
-                </figcaption>
-              </figure>
-              )}
 
               <div className="dw-share mt-8 flex flex-col gap-4 border-t border-[var(--line)] pt-6">
                 <div className="flex flex-wrap items-center gap-3">
                   <LikeButton slug={post.slug} size="lg" />
                   <ShareLinks url={url} title={post.title} />
+                  {(post.chart || post.image) && (
+                    <a href={poster} download={`${post.slug}.jpg`} className="text-sm text-zinc-600 underline hover:text-zinc-950">Download the image</a>
+                  )}
                 </div>
                 <a
                   href={`https://www.google.com/preferences/favorites?q=${hostOf(site.url)}`}

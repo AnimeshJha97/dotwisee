@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "Government debt worldwide reaches 96% of GDP in 2027, up from 60% in 2007. Japan owes the most among big economies at 196%."
+scene: "debt"
+poster: "Which Governments Owe the Most?"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

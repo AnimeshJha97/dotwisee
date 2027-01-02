@@ -1,9 +1,11 @@
 ---
-title: "Nuclear Power's Share of Electricity, by Country (2026)"
+title: "Nuclear Power's Share of Electricity by Country (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "Nuclear made 8.6% of the world's electricity in the 12 months to May 2026, about half its 2000 share. France (70.5%) and Slovakia (67.3%) rely on it most."
+scene: "nuclear"
+poster: "Who Runs on Nuclear Power?"
 tags: ["climate", "tech"]
 region: "global"
 kind: "current"

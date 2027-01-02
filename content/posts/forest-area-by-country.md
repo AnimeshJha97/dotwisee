@@ -1,13 +1,15 @@
 ---
-title: "Ranked: The Most Forested Countries in the World (2025)"
+title: "The Most Forested Countries in the World (2027 Update)"
 date: "2026-12-30"
-summary: "Forest covers 92.2% of the land in Micronesia, the highest share in the world, just ahead of Suriname and Gabon at 91.4% each. The world figure is 31.9%."
+updated: "2027-01-02"
+summary: "Forest covered 92.2% of the land in Micronesia in 2025, the highest share in the world, ahead of Suriname and Gabon (91.4% each). The world figure is 31.9%."
+scene: "forest"
+poster: "The World's Most Forested Countries"
 tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
-art: ["globe-americas", "map"]
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/forest-area-as-share-of-land-area", "https://ourworldindata.org/grapher/forest-area-km"]
 related: ["wildfire-area-burned", "countries-warmed-most-since-1950", "urban-population-share", "wheat-per-hectare"]
 faq:
@@ -19,7 +21,7 @@ faq:
     a: "Forest covers 31.9% of the world's land, or 4.14 billion hectares, in 2025. In 1990 the share was 33.5%."
 ---
 
-Forest covers 31.9% of the world's land, but the share runs from almost nothing in desert countries to more than 90% in four small ones.
+Forest covers 31.9% of the world's land, but the share runs from almost nothing in desert countries to more than 90% in four small ones. The newest figures are for 2025.
 Micronesia leads at 92.2%, followed by Suriname and Gabon (91.4% each) and Palau (91.0%).
 
 ```chart
@@ -132,6 +134,31 @@ data:
 - The world has 4.14 billion hectares of forest, 203.3 million less than in 1990, a fall of 4.7%. Its share of land went from 33.5% to 31.9%. Brazil's net loss alone was 132.4 million hectares, or 21.4% of its 1990 forest.
 - The loss has slowed. The world lost a net 10.7 million hectares a year in the 1990s and 4.1 million a year from 2015 to 2025.
 - Forests grew in 87 countries and shrank in 88. China added the most, 70.0 million hectares, followed by Russia (21.0 million) and India (8.8 million).
+
+## Where the forest went
+
+```chart
+type: bar
+title: "Countries that lost the largest part of their land's forest"
+subtitle: "Fall in the share of land covered by forest, 1990 to 2025, percentage points"
+unit: " pts"
+highlight: []
+source: "FAO Global Forest Resources Assessment 2025 via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/forest-area-as-share-of-land-area"
+data:
+  - ["Benin", 34.1]
+  - ["Paraguay", 28.7]
+  - ["Cambodia", 26.4]
+  - ["Gambia", 20.3]
+  - ["Nicaragua", 19.3]
+  - ["Myanmar", 18.6]
+```
+
+Brazil lost the most forest in total, but some smaller countries lost a larger part of what they had. Forest covered 61.9% of Benin in 1990 and covers 27.8% now.
+Paraguay went from 64.8% to 36.1% and Cambodia from 62.3% to 35.9%.
+
+The world's net loss of 4.1 million hectares a year works out at almost 8 hectares every minute, about eleven football pitches. "Net" means that new and planted forest is
+already counted. Planted trees store carbon and give wood, but they rarely replace all the animals and plants of an old forest.
 
 ## How we made this
 

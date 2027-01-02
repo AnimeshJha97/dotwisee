@@ -1,12 +1,15 @@
 ---
-title: "Share of Adults With a University Degree, 1970 to 2020"
+title: "Countries With the Most University Graduates (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "15.8% of adults aged 25–64 had a university or college degree in 2020, up from 3.6% in 1970. Russia (69.8%) and the US (60.9%) lead the 30 most populous."
+scene: "graduate"
+poster: "Where Most Adults Have Degrees"
 tags: ["careers", "people"]
 region: "global"
 kind: "history"
 dataYear: 2020
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/share-of-the-population-with-completed-tertiary-education", "https://dataexplorer.wittgensteincentre.org/"]
 related: ["years-in-school", "pisa-scores", "labor-productivity-per-hour"]
 faq:

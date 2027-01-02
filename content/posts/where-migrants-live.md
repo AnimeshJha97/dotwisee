@@ -1,12 +1,15 @@
 ---
-title: "Ranked: Where the World's Migrants Live, 1990 to 2024"
+title: "Where the World's Migrants Live (2027 Update)"
 date: "2026-12-21"
+updated: "2027-01-02"
 summary: "The world had 304.0 million international migrants in 2024, twice as many as in 1990. The United States hosts the most, 52.4 million."
+scene: "airport"
+poster: "Where Do Most Migrants Live?"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/migrant-stock-total", "https://ourworldindata.org/grapher/migrant-stock-share", "https://www.un.org/development/desa/pd/content/international-migrant-stock"]
 related: ["where-refugees-come-from", "countries-hosting-most-refugees", "fastest-growing-populations"]
 faq:

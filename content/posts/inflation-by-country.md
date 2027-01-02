@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "The IMF expects world inflation of 4.1% in 2027, down from 8.7% in 2022. Among big economies, Turkey (26.5%) and Argentina (21.2%) top the list."
+scene: "inflation"
+poster: "Where Prices Are Rising Fastest"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

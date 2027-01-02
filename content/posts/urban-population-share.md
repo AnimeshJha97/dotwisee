@@ -1,12 +1,15 @@
 ---
-title: "The Most and Least Urban Countries (2025)"
+title: "The Most and Least Urban Countries (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "57.8% of people lived in cities and towns in 2025. Of the 30 most populous, Japan is the most urban (92.3%) and Ethiopia the least (24.1%)."
+scene: "city"
+poster: "Where Almost Everyone Lives in Cities"
 tags: ["people", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/share-of-population-urban", "https://population.un.org/wup/"]
 related: ["world-population-by-region", "fastest-growing-populations", "people-without-electricity"]
 faq:

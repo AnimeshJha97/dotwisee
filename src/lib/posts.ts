@@ -20,8 +20,10 @@ export type PostMeta = {
   sources: string[];
   author?: string;
   image?: string;
-  /** Illustration names for the preview images (src/art/), from `art:`; unset = picked from the title. */
-  art?: string[];
+  /** Photo scene behind the preview images (a file name in src/scenes/), from `scene:`; unset = picked from the title. */
+  scene?: string;
+  /** Short headline printed on the share image, from `poster:`; unset = the title. */
+  poster?: string;
   /** "current" = today's facts (must use the latest data), "history" = how something changed over time. */
   kind?: "current" | "history";
   /** Year the headline numbers are for, e.g. 2025. Shown as a "2025 data" badge. */
@@ -116,7 +118,8 @@ function readPostFile(dir: string, file: string): Parsed {
       sources: Array.isArray(data.sources) ? data.sources.map(String) : [],
       author: data.author ? String(data.author) : undefined,
       image: data.image ? String(data.image) : undefined,
-      art: Array.isArray(data.art) ? data.art.map(String) : data.art ? [String(data.art)] : undefined,
+      scene: data.scene ? String(data.scene) : undefined,
+      poster: data.poster ? String(data.poster) : undefined,
       kind: data.kind === "current" || data.kind === "history" ? data.kind : undefined,
       dataYear: Number.isInteger(Number(data.dataYear)) && data.dataYear ? Number(data.dataYear) : undefined,
       checked: data.checked ? dateStr(data.checked) : undefined,

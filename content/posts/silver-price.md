@@ -1,13 +1,15 @@
 ---
-title: "Silver Price: 50 Years of Highs, 1976 to 2026"
+title: "Silver Price History: 50 Years of Highs (2027 Update)"
 date: "2026-12-23"
+updated: "2027-01-02"
 summary: "Silver averaged a record $69.6 an ounce in 2026, up 74.9% in a year. Yet after inflation, 1980 was still higher, at $84.8 in today's money."
+scene: "silver"
+poster: "Silver's Most Expensive Years"
 tags: ["money"]
 region: "global"
 kind: "history"
 dataYear: 2026
-checked: "2026-12-31"
-art: ["coin", "chart-up"]
+checked: "2027-01-02"
 sources: ["https://www.worldbank.org/en/research/commodity-markets", "https://github.com/datasets/silver-prices", "https://github.com/datasets/gold-prices", "https://github.com/datasets/cpi-us"]
 related: ["gold-price", "inflation-by-country", "world-food-prices"]
 faq:
@@ -81,6 +83,41 @@ series:
 - Even without counting inflation, silver took 31 years to beat its January 1980 price, in April 2011. It then took until September 2025 to beat the April 2011 level.
 - The average price rose 74.9% in 2026, level with 2011 (74.8%). Only 1979 (105.1%) and 1980 (87.2%) saw bigger jumps. The biggest fall was in 1981, when it dropped 49.4%.
 - One ounce of gold bought 63.9 ounces of silver on average in 2026, close to the 50-year average of 63.1. In April 2020 it bought 111.5.
+
+## Big jumps are often followed by big falls
+
+```chart
+type: bar
+title: "Silver's best and worst years"
+subtitle: "Change in the yearly average price, %"
+unit: "%"
+highlight: []
+source: "World Bank Commodity Markets via DataHub"
+sourceUrl: "https://github.com/datasets/silver-prices"
+data:
+  - ["1979", 105.1]
+  - ["1980", 87.2]
+  - ["2026", 74.9]
+  - ["2011", 74.8]
+  - ["2006", 58.3]
+  - ["2013", -23.4]
+  - ["1982", -24.5]
+  - ["1985", -24.7]
+  - ["1984", -28.6]
+  - ["1981", -49.4]
+```
+
+After the jumps of 1979 and 1980, the price lost 49.4% in 1981, 24.5% in 1982 and 28.6% in 1984. After the jump of 2011 it fell in 2012 and
+lost another 23.4% in 2013. That does not tell us what 2027 will bring, but it is how both of silver's earlier big climbs ended. By November 2026 the
+price was already 48.5% below its January peak.
+
+## Was silver a good way to keep money?
+
+It depends on when you bought. Someone who bought at the 1976 average and held on would have 2.7 times the buying power today. Someone who bought at the 1980
+average would still be 17% down after 46 years, once inflation is counted. Silver pays no interest, so the price is the whole return.
+
+Silver also moves more than gold, partly because industry uses a lot of it, for example in solar panels and electronics. In November 2026 one ounce of gold
+bought 80.6 ounces of silver, so silver was cheap next to gold again. Our [gold price history](/posts/gold-price) has the other half of the story.
 
 ## How we made this
 

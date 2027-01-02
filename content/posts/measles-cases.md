@@ -1,12 +1,15 @@
 ---
-title: "Measles Is Back: Cases Worldwide, 1980 to 2024"
+title: "Measles Is Back: Cases Worldwide (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Countries reported 675,533 measles cases in 2024, 5.5 times the 123,152 of 2021. DR Congo alone reported 311,500."
+scene: "virus"
+poster: "Measles Is Back"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/reported-cases-of-measles", "https://immunizationdata.who.int/"]
 related: ["childhood-vaccination-rates", "child-mortality", "healthcare-spending-per-person"]
 faq:

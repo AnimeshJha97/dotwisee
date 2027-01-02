@@ -1,12 +1,15 @@
 ---
-title: "World Cup 2026 in Numbers: Goals per Match vs Every Past Tournament"
+title: "World Cup Goals per Match, Every Tournament (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "The 2026 World Cup produced 308 goals in 104 matches, 2.96 a game: the highest rate since 1970. 1954 still holds the record at 5.38."
+scene: "goal"
+poster: "The World Cup's Goal Boom"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2026
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://github.com/openfootball/worldcup.json"]
 related: ["world-cup-winners", "most-world-cup-goals-by-country"]
 faq:

@@ -21,11 +21,14 @@ on its own, and when in doubt it should skip a day rather than publish something
   the newest data published anywhere we can use, as close to today's date as it goes.
   - **Look for this year first** (§2.0). If any usable source has this year's numbers for enough countries, use them.
     Finding a 2025 dataset is not a reason to stop looking for a 2026 one.
-  - **If no source has this year yet, the newest year is up to date.** Use it, and name that year in the title of a
-    current post, in the first sentences and in the chart. Set `checked:` to the day you looked. In the report, say
+  - **If no source has this year yet, the newest year is up to date.** Use it, and name that year in the summary, in the
+    first sentences and in the chart. Set `checked:` to the day you looked. In the report, say
     which sources you tried.
-  - `kind: "current"` is how things stand now and may never be older than last year. `kind: "history"` is change over a
+  - `kind: "current"` is how things stand now. It uses this year's or last year's data; two years back is allowed only early
+    in a year, when a yearly dataset has nothing newer and you have checked. `kind: "history"` is change over a
     long span, and its last point is the newest year that exists.
+  - **The title shows the year of the update** (Animesh, 2 Jan 2027): "… in 2027" or "… (2027)" when the data is for this
+    year, "… (2027 Update)" when the newest data is older. See `docs/POSTING.md` §2b.
   - Prefer topics that have this year's data when choosing between topics (§1).
   - **Say exactly what the number is.** A year that isn't over is "2026, January to November", never just "2026". An IMF
     or UN figure for this year is an "estimate" or "projection": say so in the chart's subtitle and in "How we made
@@ -38,7 +41,8 @@ on its own, and when in doubt it should skip a day rather than publish something
   sentence talk about the world, never one nation. Charts show a broad set of countries (20–30) so most readers find
   their own, and set `highlight: []` (or highlight only the leader when the story is about the leader). Don't add a
   country to a chart just to compare against it.
-- One post per run. Never edit or rename a published post (except to fix a broken build).
+- One post per run. Never rename a published post, and edit one only to refresh it with newer data (§1.2) or to fix a
+  broken build.
 - Follow `docs/POSTING.md` for the file format and chart blocks. It wins if this file and it ever disagree.
 
 ## 1. Pick today's topic
@@ -47,8 +51,9 @@ on its own, and when in doubt it should skip a day rather than publish something
    the check fails, or the data is too old for its kind (§0), add `(skipped <date>: <reason>)` to its line and take
    the next one. Pass over lines already marked `(skipped …)` unless you can see the reason no longer holds (for
    example, the newer data is now out). When you publish, tick it (`- [x]`) and add `→ <slug>` in the same commit as the post.
-2. Read every file in `content/posts/` (title, tags, date). Don't repeat a topic from the last 60 days. Revisiting
-   an older topic with newer data is fine (say "updated for <year>").
+2. Read every file in `content/posts/` (title, tags, date). Never write a second post on a topic we already have. If its
+   source has newer data now, refresh that post instead: same file, new numbers in the charts and text, `updated:` and
+   `checked:` set to today. That counts as the day's post.
 3. A news story this week can jump the queue when an open dataset supports it; otherwise follow the order.
    If the queue is empty, pick a question readers anywhere would click on ("Which countries…", "How much…",
    "Ranked: …") and add it to the end of the queue as ticked.
@@ -87,7 +92,7 @@ on its own, and when in doubt it should skip a day rather than publish something
 
 ## 3. Write the post
 
-1. `content/posts/<slug>.md`, `date:` = today's date (UTC), `region: "global"` unless the topic is aimed at one
+1. `content/posts/<slug>.md` (no year in the slug, `docs/POSTING.md` §1), `date:` = today's date (UTC), `region: "global"` unless the topic is aimed at one
    region. Add `sources:` with the dataset URLs.
 2. Body, in this order (see `docs/POSTING.md` §3):
    - Two sentences with the finding and its number (the leader, the spread, or the world figure).
@@ -111,14 +116,15 @@ on its own, and when in doubt it should skip a day rather than publish something
 
 Visual Capitalist is our direct competitor. Their posts win clicks with a big image that shows up in Google
 results, Google Discover and social shares, and makes people ask "is my country on this?". Every Dotwisee post
-gets one automatically at `/posts/<slug>/opengraph-image` (1200×675): the title, the top of the ranking with
-flags and values, a "2026 DATA" badge from `dataYear`, and the source. It is built from the
-**first chart**, so make that chart earn the click:
+gets one automatically at `/posts/<slug>/opengraph-image` (1200×675): a photo scene, a short headline, the year, and the top
+five of the **first chart** with flags and bars. Make it earn the click:
+
+- Choose `scene:` and write `poster:` for every post (`docs/POSTING.md` §4c).
 
 - The first chart should be a ranked `bar` of countries (the image shows the top of the ranking).
   Use country names exactly as in `src/lib/countries.ts` (e.g. "United States", "South Korea") so flags appear.
 - Give it a short, plain `title` (it is printed on the image) and a `subtitle` with the unit.
-- Write the post title as the question the image answers: "Ranked: …", "Which countries …", "… by country (2026)".
+- Write the post title as the question the image answers: "Ranked: …", "Which countries …", "… by Country (2027)".
 - Open `/posts/<slug>/opengraph-image` after `npm run build && npx next start` if you want to see it.
 
 ## 4. Check

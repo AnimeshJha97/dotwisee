@@ -57,7 +57,7 @@ export function sameOrigin(req: NextRequest): boolean {
   }
 }
 
-export type PostInfo = { slug: string; title: string; date: string; summary: string; tags: string[]; draft: boolean };
+export type PostInfo = { slug: string; title: string; date: string; updated: string; summary: string; tags: string[]; draft: boolean };
 
 let postCache: { at: number; posts: PostInfo[] } | null = null;
 
@@ -73,11 +73,13 @@ export function postIndex(): PostInfo[] {
   }
   const posts = files.map((f) => {
     const { data } = matter(fs.readFileSync(path.join(dir, f), "utf8"));
-    const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date ?? "");
+    const day = (v: unknown) => (v instanceof Date ? v.toISOString().slice(0, 10) : String(v ?? ""));
+    const date = day(data.date);
     return {
       slug: f.replace(/\.md$/, ""),
       title: String(data.title ?? f),
       date,
+      updated: day(data.updated),
       summary: String(data.summary ?? ""),
       tags: Array.isArray(data.tags) ? data.tags.map((t: unknown) => String(t).trim().toLowerCase().replace(/\s+/g, "-")) : [],
       draft: Boolean(data.draft),

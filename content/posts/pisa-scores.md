@@ -1,12 +1,15 @@
 ---
-title: "Where Students Score Best in Maths and Reading (PISA 2025)"
+title: "PISA Scores by Country: Maths and Reading (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "Singapore's 15-year-olds scored 563 in maths in PISA 2025, the best of 86 countries and economies. The OECD average fell to 463, from 487 in 2018."
+scene: "school"
+poster: "The World's Top Students"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-mathematics-scale", "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-reading-scale", "https://www.oecd.org/en/about/programmes/pisa.html", "https://ourworldindata.org/grapher/gdp-per-capita-worldbank"]
 related: ["years-in-school", "university-degree-share", "human-development-index"]
 faq:

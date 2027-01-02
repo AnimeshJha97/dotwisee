@@ -1,12 +1,15 @@
 ---
-title: "Which Countries Launched the Most Objects into Space? (2025)"
+title: "Countries That Launched the Most into Space (2027 Update)"
 date: "2026-12-20"
+updated: "2027-01-02"
 summary: "4,510 objects were launched into space in 2025, a record. The United States launched 3,708 of them (82%), mostly satellites, 9.9 times China's 374."
+scene: "rocket"
+poster: "Who Launches the Most?"
 tags: ["tech", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx"]
 related: ["objects-in-space", "ai-models-by-country", "military-spending-by-country"]
 faq:

@@ -4,6 +4,8 @@ date: "2026-12-20"
 updated: "2027-01-02"
 checked: "2027-01-02"
 summary: "China runs the world's biggest current account surplus in 2027, $894 billion. The United States has the biggest deficit, $1,319 billion."
+scene: "trade"
+poster: "Who Sells More Than It Buys?"
 tags: ["money", "countries"]
 region: "global"
 kind: "current"

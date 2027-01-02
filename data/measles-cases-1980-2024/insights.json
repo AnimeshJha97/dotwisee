@@ -1,0 +1,213 @@
+{
+ "per_million": [
+  [
+   "Democratic Republic of Congo",
+   2851
+  ],
+  [
+   "Bosnia and Herzegovina",
+   2515
+  ],
+  [
+   "Kyrgyzstan",
+   2001
+  ],
+  [
+   "Azerbaijan",
+   1798
+  ],
+  [
+   "Kazakhstan",
+   1367
+  ],
+  [
+   "Romania",
+   1341
+  ],
+  [
+   "Iraq",
+   706
+  ],
+  [
+   "Uzbekistan",
+   576
+  ],
+  [
+   "Chad",
+   344
+  ],
+  [
+   "South Sudan",
+   261
+  ],
+  [
+   "Equatorial Guinea",
+   245
+  ],
+  [
+   "Ethiopia",
+   235
+  ],
+  [
+   "Afghanistan",
+   229
+  ],
+  [
+   "Mauritania",
+   214
+  ],
+  [
+   "Burundi",
+   195
+  ],
+  [
+   "Armenia",
+   189
+  ],
+  [
+   "Liberia",
+   188
+  ],
+  [
+   "Burkina Faso",
+   187
+  ],
+  [
+   "Russia",
+   155
+  ],
+  [
+   "Yemen",
+   148
+  ]
+ ],
+ "against_2017_2019": [
+  [
+   "Democratic Republic of Congo",
+   311500,
+   149272
+  ],
+  [
+   "Iraq",
+   32494,
+   1443
+  ],
+  [
+   "Ethiopia",
+   31044,
+   2557
+  ],
+  [
+   "Kazakhstan",
+   28147,
+   4635
+  ],
+  [
+   "Romania",
+   25505,
+   6461
+  ],
+  [
+   "Pakistan",
+   24709,
+   14749
+  ],
+  [
+   "Russia",
+   22455,
+   2584
+  ],
+  [
+   "Uzbekistan",
+   20940,
+   565
+  ],
+  [
+   "Azerbaijan",
+   18584,
+   112
+  ],
+  [
+   "India",
+   18530,
+   13979
+  ],
+  [
+   "Nigeria",
+   14999,
+   15449
+  ],
+  [
+   "Kyrgyzstan",
+   14380,
+   1131
+  ],
+  [
+   "Afghanistan",
+   9769,
+   1292
+  ],
+  [
+   "Thailand",
+   8202,
+   4464
+  ],
+  [
+   "Bosnia and Herzegovina",
+   7957,
+   495
+  ],
+  [
+   "Vietnam",
+   7854,
+   5546
+  ],
+  [
+   "Chad",
+   6978,
+   1116
+  ],
+  [
+   "Indonesia",
+   6328,
+   5433
+  ],
+  [
+   "Yemen",
+   5992,
+   4078
+  ],
+  [
+   "Burkina Faso",
+   4397,
+   1598
+  ]
+ ],
+ "world": {
+  "2016": 132490,
+  "2017": 173457,
+  "2018": 359295,
+  "2019": 873373,
+  "2020": 159240,
+  "2021": 123152,
+  "2022": 206775,
+  "2023": 669083,
+  "2024": 675533
+ },
+ "zero_reported": 57,
+ "n": 194,
+ "coverage_1st_dose_2024": {
+  "Democratic Republic of Congo": 55.0,
+  "Iraq": 96.0,
+  "Ethiopia": 72.0,
+  "Kazakhstan": 62.0,
+  "Romania": 66.0,
+  "Pakistan": 86.0,
+  "Russia": 97.0,
+  "Uzbekistan": 99.0,
+  "Azerbaijan": 71.0,
+  "India": 97.0,
+  "Nigeria": 57.0,
+  "Kyrgyzstan": 91.0
+ }
+}

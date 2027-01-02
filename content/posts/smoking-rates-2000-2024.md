@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/share-of-adults-who-smoke", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/tobacco-control"]
 related: ["alcohol-consumption-2000-2020", "life-expectancy-1950-2023", "adult-obesity-1990-2024"]
 faq:
@@ -91,9 +92,69 @@ series:
 - Of all countries, East Timor (48.8%) and Lebanon (46.9%) have the highest rates.
 - 13 of these 30 countries are above the world average.
 
+## The biggest falls since 2000
+
+```chart
+type: bar
+title: "Where tobacco use has fallen the most"
+subtitle: "Fall in the share of people aged 15+ using tobacco, 2000 to 2024, in percentage points"
+decimals: 1
+highlight: []
+source: "WHO, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/share-of-adults-who-smoke"
+data:
+  - ["Nepal", 34.2]
+  - ["Sierra Leone", 33.4]
+  - ["India", 33.1]
+  - ["Norway", 32.4]
+  - ["Rwanda", 32.1]
+  - ["Sweden", 29.2]
+  - ["Madagascar", 27.5]
+  - ["Laos", 27.4]
+  - ["Austria", 26.0]
+  - ["Bangladesh", 25.9]
+  - ["United Kingdom", 25.4]
+  - ["Paraguay", 24.8]
+  - ["Cuba", 24.4]
+  - ["United States", 22.8]
+  - ["Denmark", 22.6]
+```
+
+Nepal, Sierra Leone, India, Norway and Rwanda all cut tobacco use by more than 32 points in 24 years. In 2000 more than half of
+people aged 15 and over in Nepal (62.9%) and India (55.7%) used tobacco. By 2024 it was 28.7% and 22.6%. Norway went from 45.3% to
+12.9%, which shows that a fall this size is not limited to one income level or one region.
+
+Of the 140 countries with data, 40 at least halved their rate. In 2000 there were 27 countries where 40% or more of people used
+tobacco. In 2024 only three were left: East Timor, Lebanon and Myanmar.
+
+## Where it went up
+
+Fourteen countries had a higher rate in 2024 than in 2000. The largest rise was in Lebanon, from 34.3% to 46.9%, followed by
+Palestine (27.5% to 35.5%), Moldova (23.4% to 28.8%), Egypt (19.7% to 25.0%) and Portugal (23.5% to 28.6%). In several of the
+others, such as Saudi Arabia and Eswatini, the change was under one point, which is too small to read much into.
+
+## The fall is slowing
+
+The world rate dropped 3.9 points between 2000 and 2005, 3.4 points in the next five years, 3.0 in the five after that and 2.5
+between 2015 and 2020. Part of this is simple arithmetic: when fewer people use tobacco, there are fewer left to quit. But it
+also means the next halving would take longer than the first if the slowdown continues.
+
+## A lower share is not always fewer people
+
+The chart shows the share of people, not the number. A country whose population is growing quickly can have a falling rate and
+still have nearly as many tobacco users as before. That matters most in Africa, which has the lowest rates and [the fastest
+population growth](/posts/fastest-growing-populations-2026).
+
+It is also worth knowing what is being counted. These figures cover all tobacco, including chewing tobacco, which is common in
+South Asia, so they are higher than figures for cigarettes alone. WHO builds them from national surveys and fills the
+gaps with a model, and people in surveys tend to under-report. Vaping without tobacco is not included. Smoking is one of several
+risks we track: see also [adult obesity](/posts/adult-obesity-1990-2024).
+
 ## How we made this
 
 We used WHO estimates of current tobacco use among people aged 15 and over, age-standardised so that countries with
 older or younger populations can be compared fairly, as published by Our World in Data (downloaded 20 December 2026).
 Tobacco use includes cigarettes, cigars, pipes, smokeless tobacco and heated tobacco products. We picked the 30
 countries with the largest populations in 2024. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/smoking-rates-2000-2024/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people. They are worked out by `data/insights/people_health.py` and saved in `data/smoking-rates-2000-2024/insights.json`.

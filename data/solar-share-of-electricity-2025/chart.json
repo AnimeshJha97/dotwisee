@@ -1,125 +1,130 @@
 {
- "year": 2025,
+ "year": 2026,
+ "world_to": "May 2026",
+ "ends": [
+  "March 2026",
+  "June 2026"
+ ],
  "bar": [
   [
-   "Spain",
-   21.8
-  ],
-  [
-   "Netherlands",
-   21.1
-  ],
-  [
-   "Australia",
-   19.6
+   "Chile",
+   25.6
   ],
   [
    "Pakistan",
-   18.8
+   24.1
+  ],
+  [
+   "Spain",
+   23.5
+  ],
+  [
+   "Australia",
+   22.5
+  ],
+  [
+   "Netherlands",
+   21.3
   ],
   [
    "Germany",
-   17.9
+   19.2
   ],
   [
    "Italy",
-   16.9
+   18.9
   ],
   [
    "Brazil",
-   11.8
+   13.2
   ],
   [
    "Poland",
-   11.3
-  ],
-  [
-   "China",
-   11.1
-  ],
-  [
-   "Turkey",
-   10.5
-  ],
-  [
-   "Japan",
-   9.8
+   13.0
   ],
   [
    "India",
-   9.4
+   12.3
+  ],
+  [
+   "China",
+   12.1
+  ],
+  [
+   "Turkey",
+   10.7
+  ],
+  [
+   "Japan",
+   10.6
   ],
   [
    "United States",
-   8.6
+   9.4
   ],
   [
    "South Africa",
-   8.0
-  ],
-  [
-   "Mexico",
-   7.4
-  ],
-  [
-   "Vietnam",
-   7.4
+   8.6
   ],
   [
    "United Kingdom",
-   6.6
+   7.6
   ],
   [
    "South Korea",
-   6.1
+   6.8
   ],
   [
    "France",
-   5.6
+   6.0
   ],
   [
    "Taiwan",
-   5.4
+   6.0
   ],
   [
    "Thailand",
-   5.3
+   5.7
+  ],
+  [
+   "Mexico",
+   5.4
+  ],
+  [
+   "Philippines",
+   4.4
   ],
   [
    "Argentina",
-   3.4
-  ],
-  [
-   "Egypt",
-   3.1
+   4.1
   ],
   [
    "Sweden",
-   2.6
+   2.9
   ],
   [
    "Malaysia",
-   2.2
-  ],
-  [
-   "Canada",
-   1.6
+   1.9
   ],
   [
    "Kazakhstan",
+   1.7
+  ],
+  [
+   "Bangladesh",
    1.6
   ],
   [
-   "Norway",
-   0.3
+   "Canada",
+   1.0
   ],
   [
    "Russia",
    0.2
   ],
   [
-   "Iran",
-   0.2
+   "Norway",
+   0.0
   ]
  ],
  "line": {
@@ -186,53 +191,74 @@
   ]
  },
  "facts": {
-  "world": 8.7,
-  "world_prev": 6.9,
-  "world_2015": 1.1,
-  "world_2000": 0.0,
-  "top": [
-   "Spain",
-   21.8
-  ],
-  "second": [
-   "Netherlands",
-   21.1
-  ],
-  "third": [
-   "Australia",
-   19.6
-  ],
-  "lowest": [
-   "Iran",
-   0.2
-  ],
-  "n_over_world": 12,
-  "n_zero": 0,
-  "n_with_2025_data": 90,
+  "world": 9.3,
+  "world_year_before": 7.7,
+  "world_twh": 2888,
+  "world_twh_change_pct": 24.0,
+  "eu": 14.2,
+  "eu_to": "June 2026",
+  "n": 30,
+  "n_countries": 75,
+  "n_over_world": 14,
+  "n_zero": 1,
+  "n_quarter": 4,
   "top_any": [
    [
     "Luxembourg",
-    30.5
+    33.3
    ],
    [
     "Hungary",
-    27.3
+    29.5
    ],
    [
     "Chile",
+    25.6
+   ],
+   [
+    "Estonia",
     25.1
    ],
    [
-    "North Macedonia",
-    23.8
+    "Pakistan",
+    24.1
    ],
    [
-    "Cyprus",
-    23.2
+    "Spain",
+    23.5
    ]
   ],
-  "china": 11.1,
-  "usa": 8.6,
-  "eu": 13.1
+  "end": {
+   "Chile": "April 2026",
+   "Pakistan": "March 2026",
+   "Spain": "June 2026",
+   "Australia": "June 2026",
+   "Netherlands": "June 2026",
+   "Germany": "June 2026",
+   "Italy": "June 2026",
+   "Brazil": "April 2026",
+   "Poland": "June 2026",
+   "India": "May 2026",
+   "China": "June 2026",
+   "Turkey": "May 2026",
+   "Japan": "March 2026",
+   "United States": "June 2026",
+   "South Africa": "May 2026",
+   "United Kingdom": "June 2026",
+   "South Korea": "May 2026",
+   "France": "June 2026",
+   "Taiwan": "May 2026",
+   "Thailand": "April 2026",
+   "Mexico": "May 2026",
+   "Philippines": "June 2026",
+   "Argentina": "May 2026",
+   "Sweden": "June 2026",
+   "Malaysia": "May 2026",
+   "Kazakhstan": "March 2026",
+   "Bangladesh": "May 2026",
+   "Canada": "April 2026",
+   "Russia": "May 2026",
+   "Norway": "June 2026"
+  }
  }
 }

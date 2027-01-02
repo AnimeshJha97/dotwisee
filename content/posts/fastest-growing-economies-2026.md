@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/NGDP_RPCH@WEO", "https://www.imf.org/external/datamapper/NGDPD@WEO"]
 related: ["biggest-economies-2026", "income-per-person-growth-since-2000", "biggest-economies-2031", "inflation-by-country-2026"]
 faq:
@@ -89,6 +90,63 @@ series:
     values: [3.5, 3.2, 3.9, 3.6, 3, -2.7, 6.7, 3.8, 3.3, 3.5, 3.5, 3.1]
 ```
 
+## The fastest growth is outside the big 30
+
+Large economies rarely top a growth table. Among all 153 countries with at least a million people, the leader is Guyana, where the IMF
+expects growth of 22.3% as oil production expands. Taiwan's 10.7% is good for second place, which is remarkable for an economy that size.
+
+```chart
+type: bar
+title: "The 15 fastest-growing economies of any size, 2026"
+subtitle: "Real GDP growth, %, countries with 1 million+ people"
+suffix: "%"
+decimals: 1
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+data:
+  - ["Guyana", 22.3]
+  - ["Taiwan", 10.7]
+  - ["South Sudan", 10.5]
+  - ["Ethiopia", 9.2]
+  - ["Kyrgyzstan", 9.0]
+  - ["Vietnam", 8.4]
+  - ["Uzbekistan", 7.8]
+  - ["Rwanda", 7.4]
+  - ["Tajikistan", 7.3]
+  - ["Georgia", 7.2]
+  - ["Guinea", 7.2]
+  - ["Benin", 7.0]
+  - ["India", 7.0]
+  - ["Niger", 7.0]
+  - ["Sudan", 7.0]
+```
+
+Very fast growth often starts from a low base. A new oil field, a good harvest or the end of a conflict can add several points to a small economy in one
+year, and the effect fades just as quickly.
+
+The bottom of the full table is in one region. Kuwait (-16.7%), Iraq (-16.0%), Qatar (-15.6%) and Bahrain
+(-11.3%) all shrink by more than a tenth in 2026.
+
+## Growth per person tells a different story
+
+An economy can grow simply because it has more people. Dividing growth by the change in population shows whether the average person is
+producing more.
+
+- **Better than they look:** Germany grows 1.3% overall but 1.6% per person, because its population is falling. Japan goes from 0.7% to 1.2% and
+  Poland from 3.4% to 3.9%.
+- **Worse than they look:** Israel drops from 4.5% to 2.6% per person, Australia from 1.9% to 0.6% and Norway from 1.5% to 0.8%.
+- **Almost standing still:** France grows just 0.1% per person.
+
+## Is 2026 a normal year?
+
+For most of these economies it is a slow one. We compared 2026 with each country's average for 2015 to 2019, before the pandemic. Taiwan is growing 8.0 points faster
+than it used to, and Brazil and Argentina are also up, though from years when both were shrinking. China is 2.2 points slower, at 4.5% against 6.7%. Turkey, Poland and
+France have all lost more than a point.
+
+One year is a thin basis for judging an economy. Ireland shows why: it averaged 9.7% in those earlier years and shrinks 1.0% in 2026, mostly because of how
+global companies record their business there.
+
 ## How we made this
 
 Growth figures are the IMF's real GDP growth series (`NGDP_RPCH`, annual % change at constant prices) from the World
@@ -101,3 +159,5 @@ The IMF reports India's figures by fiscal year (April to March), so India's "202
 
 The code that downloads the data and computes every number is in `data/fastest-growing-economies-2026/` in our
 repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+Growth per person divides real GDP growth by population growth between 2025 and 2026 (IMF `LP`). The full ranking covers countries with at least 1 million people. The code is in `data/insights/economy_imf.py`.

@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://data.bis.org/topics/CBPOL", "https://github.com/datasets/central-bank-policy-rates"]
 related: ["inflation-by-country-2026", "government-debt-by-country-2026", "gold-price-1976-2026", "fastest-growing-economies-2026"]
 art: ["bank", "banknotes"]

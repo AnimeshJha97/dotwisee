@@ -6,7 +6,8 @@ tags: ["climate", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
-sources: ["https://ourworldindata.org/grapher/annual-co2-emissions-per-country", "https://globalcarbonbudget.org/"]
+checked: "2026-12-31"
+sources: ["https://ourworldindata.org/grapher/annual-co2-emissions-per-country", "https://globalcarbonbudget.org/", "https://ourworldindata.org/grapher/co2-by-source", "https://ourworldindata.org/grapher/consumption-co2-emissions"]
 related: ["co2-per-person-2025", "cumulative-co2-emissions-1750-2025", "coal-power-share-2025", "countries-warmed-most-since-1950"]
 faq:
   - q: "Which country emits the most CO2?"
@@ -86,9 +87,86 @@ series:
     values: [2.55, 1.62, 1.48, 1.57, 1.63, 1.64, 1.63, 1.77]
 ```
 
+## Twenty years of ups and downs
+
+```chart
+type: bar
+title: "Where emissions have fallen the most since 2005"
+subtitle: "Fall in yearly CO2 emissions, 2005 to 2025, in million tonnes"
+highlight: []
+source: "Global Carbon Project, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+data:
+  - ["United States", 1090]
+  - ["Japan", 324]
+  - ["Germany", 293]
+  - ["United Kingdom", 250]
+  - ["Italy", 207]
+  - ["Ukraine", 175]
+  - ["France", 162]
+  - ["Spain", 157]
+  - ["Netherlands", 62]
+  - ["Greece", 60]
+  - ["Czechia", 48]
+  - ["Venezuela", 45]
+```
+
+World emissions rose from 29.6 billion tonnes in 2005 to 39.0 billion in 2025. That total hides two opposite movements. In the
+United States, yearly emissions are 1,090 million tonnes lower than in 2005, and Japan, Germany, the United Kingdom, Italy, France and
+Spain have all fallen too.
+
+The rises were larger. China alone added 6,503 million tonnes a year over the same period, about six times what the United States
+cut. India added 2,022 million, Indonesia 469 million and Iran 385 million.
+
+## What changed in the last year
+
+The biggest increase in 2025 was not in Asia. The United States added 124 million tonnes, more than four times the increase in
+India (28 million) or Indonesia (30 million). One year does not make a trend: a cold winter, a change in gas prices or a slow economy can
+move the figure by this much. But it does show that a long decline can pause.
+
+China's increase was just 16 million tonnes on a base of more than 12 billion. After two decades of fast growth, whether that is
+a pause or a peak is one of the biggest open questions in climate data.
+
+## Where the CO2 comes from
+
+```chart
+type: bar
+title: "World CO2 emissions by source"
+subtitle: "Share of fossil and industrial CO2, 2025"
+suffix: "%"
+decimals: 1
+highlight: []
+source: "Global Carbon Project, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/co2-by-source"
+data:
+  - ["Coal", 40.3]
+  - ["Oil", 32.9]
+  - ["Gas", 20.7]
+  - ["Cement", 3.8]
+  - ["Flaring", 1.2]
+  - ["Other industry", 1.0]
+```
+
+Coal is still the largest source, at 40.3% of the total, ahead of oil (32.9%) and gas (20.7%). That explains much of the country
+ranking. The places with the highest totals are usually large, but they also tend to be the ones that burn coal for electricity and
+steel.
+
+## Made here, used elsewhere
+
+These figures count CO2 in the country where it is released. If a factory in one country makes goods for another, the maker gets the
+emissions. Counting by who uses the goods changes some totals a lot. In 2024, the latest year with that data, the United Kingdom's figure
+would be 56% higher, Germany's 32% higher and the United States' 11% higher. China's would be 12% lower and India's 16% lower. The
+order of the top three stays the same either way.
+
+Totals also favour big populations. For the fairer comparison between people, see
+[CO2 per person](/posts/co2-per-person-2025), and for who has emitted the most over all of history, see
+[cumulative emissions](/posts/cumulative-co2-emissions-1750-2025).
+
 ## How we made this
 
 The data is the Global Carbon Project's Global Carbon Budget, as published by Our World in Data (downloaded
 20 December 2026). It covers CO2 from fossil fuels and industry (mainly cement), counted where it is emitted; it leaves
 out land-use change and other greenhouse gases. The latest year is a preliminary estimate. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in
 `data/biggest-co2-emitters-2025/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2025. They are worked out by `data/insights/climate_power.py` and saved in `data/biggest-co2-emitters-2025/insights.json`.

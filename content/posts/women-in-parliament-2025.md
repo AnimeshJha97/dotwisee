@@ -6,6 +6,7 @@ tags: ["countries", "people"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 art: ["parliament", "ballot"]
 sources: ["https://ourworldindata.org/grapher/share-of-women-in-parliament", "https://www.v-dem.net/"]
 related: ["women-in-the-workforce-2025", "electoral-democracy-score-2025", "people-living-in-democracies-2025", "human-development-index-2025"]

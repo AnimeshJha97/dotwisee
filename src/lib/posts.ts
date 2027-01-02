@@ -26,6 +26,8 @@ export type PostMeta = {
   kind?: "current" | "history";
   /** Year the headline numbers are for, e.g. 2025. Shown as a "2025 data" badge. */
   dataYear?: number;
+  /** Day the data was last compared with its source, from `checked:`. Shown with the data year. */
+  checked?: string;
   draft: boolean;
   /** Hand-picked slugs of closely related posts, from `related:`. Linked inside the article. */
   related: string[];
@@ -117,6 +119,7 @@ function readPostFile(dir: string, file: string): Parsed {
       art: Array.isArray(data.art) ? data.art.map(String) : data.art ? [String(data.art)] : undefined,
       kind: data.kind === "current" || data.kind === "history" ? data.kind : undefined,
       dataYear: Number.isInteger(Number(data.dataYear)) && data.dataYear ? Number(data.dataYear) : undefined,
+      checked: data.checked ? dateStr(data.checked) : undefined,
       draft: data.draft === true,
       related: Array.isArray(data.related) ? data.related.map(String) : [],
       faq: Array.isArray(data.faq)

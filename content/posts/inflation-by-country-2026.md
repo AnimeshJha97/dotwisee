@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/PCPIPCH@WEO"]
 related: ["world-food-prices-1990-2026", "gold-price-1976-2026", "fastest-growing-economies-2026", "government-debt-by-country-2026"]
 faq:
@@ -108,6 +109,73 @@ series:
     values: [5.0, 4.7, 3.7, 3.9, 3.8, 4.0, 3.9, 4.2, 6.2, 2.7, 3.6, 4.9, 4.0, 3.6, 3.2, 2.7, 2.7, 3.3, 3.6, 3.6, 3.3, 4.7, 8.7, 6.7, 5.8, 4.1, 4.7]
 ```
 
+## Lower inflation doesn't mean lower prices
+
+When inflation falls from 9% to 3%, prices are still going up, only more slowly. That is why shopping still feels expensive in places
+where the rate looks normal again. To see the lasting effect, we added up every year of inflation since 2020.
+
+```chart
+type: bar
+title: "How much prices have risen since 2020"
+subtitle: "Total rise in consumer prices, 2020 to 2026, %, big economies except Argentina and Turkey"
+suffix: "%"
+decimals: 1
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+data:
+  - ["Russia", 60.6]
+  - ["Poland", 48.4]
+  - ["Brazil", 41.7]
+  - ["Mexico", 35.7]
+  - ["India", 32.8]
+  - ["United Kingdom", 31.5]
+  - ["Netherlands", 30.6]
+  - ["Belgium", 29.9]
+  - ["United States", 29.0]
+  - ["Germany", 28.1]
+  - ["Australia", 27.6]
+  - ["Norway", 26.7]
+  - ["Spain", 26.4]
+  - ["Italy", 24.6]
+  - ["Ireland", 24.5]
+  - ["Sweden", 24.4]
+  - ["Canada", 23.3]
+  - ["France", 20.8]
+  - ["Singapore", 20.2]
+  - ["South Korea", 19.7]
+  - ["Israel", 19.4]
+  - ["Indonesia", 18.1]
+  - ["United Arab Emirates", 14.5]
+  - ["Saudi Arabia", 14.3]
+  - ["Japan", 14.2]
+  - ["Taiwan", 14.1]
+  - ["Switzerland", 7.7]
+  - ["China", 4.4]
+```
+
+Something that cost 100 in 2020 now costs about 129 in the United States, 132 in the United Kingdom and 128 in Germany. In China it costs 104. Across the world as a whole,
+prices are 40% higher.
+
+Two countries don't fit on the chart. In Turkey, prices are almost nine times what they were in 2020. In Argentina they are about
+36 times higher.
+
+## Inflation is rising again
+
+The world rate fell for three years, from 8.7% in 2022 to 4.1% in 2025. In 2026 it goes back up to 4.7%. The increase is broad: inflation is higher than last year in
+18 of the 30 biggest economies. India goes from 2.0% to 5.0%, the United Arab Emirates from 1.3% to 4.5% and the United States from 2.7% to 3.6%.
+
+The IMF expects this to be short, with the world rate back at 4.1% in 2027.
+
+## Reading the numbers for your own budget
+
+- **The rate is an average.** It covers a basket of goods and services for a typical household. If you spend more than most on
+  rent, food or fuel, your own inflation can be quite different.
+- **Wages decide whether it hurts.** Prices that rise 4% while pay rises 6% leave people better off. These figures show only the
+  price side.
+- **Yearly averages hide turning points.** The IMF compares the average of one year with the average of the year before, so the latest monthly figure in the news may be
+  higher or lower.
+
 ## How we made this
 
 Inflation is the IMF's annual change in average consumer prices (`PCPIPCH`) from the World Economic Outlook,
@@ -116,3 +184,5 @@ downloaded from the IMF DataMapper API on 20 December 2026. The 2026 values are 
 with at least 1 million people (IMF `LP`). Group figures (world, advanced, emerging) are the IMF's own aggregates.
 
 The code is in `data/inflation-by-country-2026/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+The rise since 2020 multiplies the yearly inflation rates for 2021 to 2026. The code is in `data/insights/economy_imf.py`.

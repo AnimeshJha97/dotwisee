@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/migrant-stock-total", "https://ourworldindata.org/grapher/migrant-stock-share", "https://www.un.org/development/desa/pd/content/international-migrant-stock"]
 related: ["where-refugees-come-from-2025", "countries-hosting-most-refugees-2025", "fastest-growing-populations-2026"]
 faq:
@@ -111,6 +112,71 @@ data:
 - The United States gained the most migrants since 1990 (29.1 million more), followed by Germany (9.8 million) and Saudi Arabia (9.2 million).
 - Relative to population, the Gulf stands out: 76.7% of people in Qatar and 74.0% in the United Arab Emirates were born abroad.
 
+## Where the share of migrants has grown the most
+
+```chart
+type: bar
+title: "The biggest rises in the migrant share"
+subtitle: "Rise in migrants as a share of the population, 1990 to 2024, in percentage points"
+decimals: 1
+highlight: []
+source: "UN DESA, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/migrant-stock-share"
+data:
+  - ["Qatar", 27.7]
+  - ["Singapore", 24.7]
+  - ["Bahrain", 17.9]
+  - ["Austria", 17.3]
+  - ["Ireland", 16.7]
+  - ["Spain", 16.4]
+  - ["Jordan", 14.5]
+  - ["Norway", 13.6]
+  - ["Oman", 13.4]
+  - ["Lebanon", 12.7]
+  - ["New Zealand", 12.7]
+  - ["Equatorial Guinea", 12.6]
+  - ["Switzerland", 12.4]
+  - ["Sweden", 12.3]
+  - ["Germany", 11.1]
+```
+
+The world's migrant share has crept up by less than one point in 34 years. Single countries have changed far more. Austria went
+from 8.3% to 25.5%, Ireland from 6.5% to 23.1%, Spain from 2.1% to 18.5% and Norway from 4.5% to 18.2%. Spain had 0.8 million
+migrants in 1990 and 8.9 million in 2024.
+
+That was not the general pattern, though. Of the 160 countries we compared, the share rose in 88 and fell in 69.
+
+## Where it has fallen
+
+Some falls are about history rather than movement. In Latvia the share dropped from 24.3% to 11.8%, in Estonia from 24.3% to 14.9%
+and in Kazakhstan from 19.2% to 10.1%. People who moved within the Soviet Union became "international migrants" on
+paper when it broke up in 1991, because their birthplace was now in another country. Many have since left or died.
+Russia has 3.9 million fewer migrants than in 1990 for similar reasons.
+
+India also has fewer, 4.8 million compared with 7.2 million, as the generation that crossed the new borders after
+the partition of 1947 has grown old. In Israel the share fell from 35.7% to 22.3%, as more of the population was born there.
+
+## High and low
+
+In 13 of the 160 countries at least a quarter of the people were born abroad, and in four of those (Qatar, the United Arab Emirates, Kuwait
+and Bahrain) it is more than half. In the Gulf most migrants are workers on temporary permits, and few can become citizens.
+In Switzerland (31.1%), Australia (30.4%) and New Zealand (28.2%), many settle for good. The number looks similar but
+describes two very different systems.
+
+At the other end, 37 countries have a migrant share below 1%. China, with 1,413 million people, is at 0.1%.
+
+## What the count includes
+
+The UN counts people by where they live now and where they were born. That means:
+
+- A person who moved 50 years ago and became a citizen still counts.
+- A child born in the new country to migrant parents does not.
+- Refugees count, wherever governments record them. See [where refugees come from](/posts/where-refugees-come-from-2025).
+- People without legal papers are included only as far as a census or survey reaches them, so true numbers are likely to be
+  higher in some places.
+
+It is a count of people living abroad, not of how many moved this year. The next UN update will move these numbers, but slowly.
+
 ## How we made this
 
 We used the UN Department of Economic and Social Affairs' International Migrant Stock 2024 estimates, as published by
@@ -120,3 +186,5 @@ estimates for 1990, 1995 and every five years to 2020, then 2024, the latest yea
 show the 25 countries with the most migrants in 2024; the share is the UN's figure for migrants as a percentage of each
 country's population. We rounded in code. Our World in Data publishes this data under the CC BY 4.0 licence; we credit
 both OWID and the UN. The code is in `data/where-migrants-live-1990-2024/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/where-migrants-live-1990-2024/insights.json`.

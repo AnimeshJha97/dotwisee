@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/share-of-adults-defined-as-obese", "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/body-mass-index"]
 related: ["meat-per-person-1961-2024", "life-expectancy-1950-2023", "healthcare-spending-per-person-2000-2023", "smoking-rates-2000-2024"]
 faq:
@@ -81,9 +82,72 @@ series:
 - Rates in East and Southeast Asia stay low: Vietnam 2.5%, Japan 5.2%, South Korea 7.5%.
 - The world rate has risen in every year of the series.
 
+## Where the rise was biggest
+
+```chart
+type: bar
+title: "Obesity rose fastest in middle-income countries"
+subtitle: "Rise in the share of adults with obesity, 1990 to 2024, in percentage points"
+decimals: 1
+highlight: []
+source: "WHO, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/share-of-adults-defined-as-obese"
+data:
+  - ["Chile", 28.6]
+  - ["Romania", 28.4]
+  - ["Panama", 27.7]
+  - ["Jamaica", 26.1]
+  - ["Argentina", 25.2]
+  - ["Mexico", 24.9]
+  - ["Egypt", 24.8]
+  - ["Georgia", 24.8]
+  - ["Puerto Rico", 24.5]
+  - ["Qatar", 24.3]
+  - ["Paraguay", 24.0]
+  - ["Uruguay", 23.4]
+  - ["Dominican Republic", 23.3]
+  - ["Honduras", 23.3]
+  - ["Nicaragua", 23.3]
+```
+
+Of the 158 countries we compared, every one had a higher share of adults with obesity in 2024 than in 1990, and in 122 of them
+the share at least doubled. Chile had the largest rise, from 12.5% to 41.1%, just ahead of Romania (9.3% to 37.7%) and Panama
+(10.0% to 37.8%). None of the fifteen countries with the biggest rises was above 20% in 1990.
+
+It also shows how new very high rates are. In 1990 not one of these 158 countries had an obesity rate of 30% or more. In
+2024, 41 of them did.
+
+## Four countries where the share has slipped
+
+Since 2010 the picture is less uniform. The share fell in four countries: Spain (23.2% to 18.9%), France (14.4% to 12.5%), Italy
+(18.7% to 17.9%) and Russia (21.9% to 21.2%). In Germany, Israel, Jordan, Lithuania and the United Arab Emirates it rose by less
+than one point in 14 years. Elsewhere the climb went on: Romania added 15.6 points over the same period and Brazil 13.5.
+
+These are modelled estimates, so a change of a point or less may be noise. Spain's fall is larger than that, but the data
+does not say what caused it.
+
+## Low rates can still be growing quickly
+
+Bangladesh had one of the lowest rates in the world in 1990, 0.3%, and reached 5.7% in 2024. Nepal went from 0.4% to 7.7% and
+India from 0.7% to 8.0%. Those levels are still well under the world average of 16.4%, but in countries this large even a
+small share means a great many people.
+
+## What a BMI cut-off can and can't tell you
+
+BMI is weight divided by height squared. It is cheap to measure and works for comparing large groups, which is why health
+agencies use it. It does not separate fat from muscle, and it says little about one person's health. Some health authorities in
+Asia use lower cut-offs, because health risks there tend to appear at a lower BMI, so the low rates in East and South Asia
+should not be read as low risk.
+
+These figures are also not adjusted for age. A country with many young adults will look a little lower than one with an
+older population. For other habits that affect health, see [smoking rates](/posts/smoking-rates-2000-2024) and
+[alcohol consumption](/posts/alcohol-consumption-2000-2020).
+
 ## How we made this
 
 We used WHO estimates of the share of adults aged 18 and over with a body-mass index (BMI) of 30 or more, modelled by the
 NCD Risk Factor Collaboration from measured height and weight surveys, as published by Our World in Data (downloaded 20
 December 2026). These are crude (not age-standardised) estimates for men and women together. We picked the 30
 countries with the largest populations in 2024. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/adult-obesity-1990-2024/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/adult-obesity-1990-2024/insights.json`.

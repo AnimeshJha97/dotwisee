@@ -6,6 +6,7 @@ tags: ["tech", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2025
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space", "https://www.unoosa.org/oosa/osoindex/search-ng.jspx"]
 related: ["objects-in-space-1957-2025", "ai-models-by-country-2026", "military-spending-by-country-2025"]
 faq:
@@ -63,6 +64,71 @@ data:
 - Yearly launches have grown about 20 times since 2015, driven by large constellations of small internet satellites.
 - Smaller countries such as Finland, Luxembourg and Rwanda appear because companies or agencies there register their own satellites.
 
+## One country, and mostly one kind of satellite
+
+```chart
+type: line
+title: "Objects launched each year"
+subtitle: "Number of objects, world and United States"
+source: "UNOOSA, via Our World in Data"
+sourceUrl: "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"
+x: [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+series:
+  - name: "World"
+    values: [222, 221, 456, 452, 586, 1274, 1814, 2479, 2903, 2849, 4510]
+  - name: "United States"
+    values: [105, 105, 286, 191, 362, 984, 1232, 1936, 2233, 2261, 3708]
+```
+
+In 2015 the United States launched 105 objects, 47% of the world total. In 2025 it launched 3,708, or 82%. Most of that growth comes from
+internet satellites, which are small, built in series and launched by the dozen on one rocket.
+
+The jump from 2024 to 2025 was the largest ever in one year: 1,661 more objects than the year before. It followed a pause, since 2024 had been slightly below
+2023 (2,849 against 2,903).
+
+## The rest of the world is growing too
+
+```chart
+type: column
+title: "Launches outside the United States"
+subtitle: "Objects launched by all other countries together"
+sort: none
+highlight: []
+source: "UNOOSA, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"
+note: "Selected years."
+data:
+  - ["2010", 85]
+  - ["2015", 117]
+  - ["2020", 290]
+  - ["2024", 588]
+  - ["2025", 802]
+```
+
+The American numbers are so large that they hide everyone else. Without them, the world went from 117 objects in 2015 to 290 in 2020 and 802 in
+2025. That is almost seven times as many in ten years.
+
+China went from 38 to 374, and it is building internet networks of its own. Russia went from 27 to 89. Italy and Japan each reached 30, France 25 and South
+Korea 22. In 2010 only 19 countries registered an object. In 2025 there were 47.
+
+## Why so many small countries appear
+
+A satellite used to be a government project costing hundreds of millions. Today a university or a start-up can build one the size of a shoebox and buy a place on
+someone else's rocket. That is how countries with no rockets of their own end up in this list. Registration follows the owner or operator, not the launch
+site.
+
+## The costs of a crowded sky
+
+More satellites bring real benefits: internet in remote places, better weather forecasts, faster help after disasters. They also bring
+problems that did not matter when there were a few hundred. Operators must steer around each other more often. Astronomers find bright streaks
+across their images. And each satellite that burns up at the end of its life leaves a little metal in the upper atmosphere, an effect scientists are only
+starting to study.
+
+This data can't settle any of those questions, but it does show how recent they are. More than half of all the objects ever launched have gone up since 2021. For the full
+history, see [everything launched since Sputnik](/posts/objects-in-space-1957-2025).
+
+Registration can lag behind launch, so the 2025 total may still rise a little as countries send in their paperwork.
+
 ## How we made this
 
 We used the UN Office for Outer Space Affairs (UNOOSA) Online Index of Objects Launched into Outer Space, as published
@@ -70,3 +136,5 @@ by Our World in Data (downloaded 20 December 2026). Objects are counted by the c
 include satellites, probes, landers, crewed spacecraft and space station modules; launch vehicles and debris are not
 counted. Objects registered by international bodies such as the European Space Agency are left out of the country
 ranking but included in the world total. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/objects-launched-into-space-2025/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data. They are worked out by `data/insights/climate_power.py` and saved in `data/objects-launched-into-space-2025/insights.json`.

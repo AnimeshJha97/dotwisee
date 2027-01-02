@@ -6,6 +6,7 @@ tags: ["money", "countries"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/NGDPDPC@WEO", "https://www.imf.org/external/datamapper/LP@WEO"]
 related: ["richest-countries-ppp-2026", "biggest-economies-2026", "income-per-person-growth-since-2000", "income-inequality-gini-by-country"]
 faq:
@@ -89,6 +90,53 @@ data:
   - ["Burundi", 510]
 ```
 
+## Most people live far below the average
+
+A world average of $15,889 sounds like a middle point, but it isn't. Only 22% of people live in a country at or above it. A few rich
+countries pull the figure up, and most of the world sits underneath.
+
+```chart
+type: bar
+title: "How many people live in a country this rich?"
+subtitle: "Share of people living in countries above each level of GDP per person, 2026, %"
+suffix: "%"
+decimals: 1
+sort: none
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+data:
+  - ["$50,000 or more", 9.5]
+  - ["$20,000 or more", 16.7]
+  - ["$10,000 or more", 43.7]
+  - ["$5,000 or more", 53.9]
+  - ["$2,000 or more", 83.6]
+  - ["$1,000 or more", 96.7]
+```
+
+Fewer than one person in ten lives in a country with $50,000 or more per person. The biggest step comes between $20,000 and
+$10,000, where the share goes from 16.7% to 43.7%. That jump is mostly China, at $15,371.
+
+## The list looked very different in 2000
+
+In 2000, Japan had the highest GDP per person of all the countries we compared. It is now 33rd. Measured in dollars, its figure is even 12% lower
+than in 2016, because the yen has lost so much value.
+
+Others have climbed. Guyana went from 65th to 29th after it began pumping oil, and its GDP per person is more than six times what it was
+in 2016. China rose 40 places to 58th. Moldova, Mongolia and Armenia each climbed more than 40.
+
+Conflict, sanctions and falling currencies sit behind several of the biggest drops. Iran fell from 39th to 109th, Venezuela from 44th to 100th and
+Libya from 37th to 83rd.
+
+## Three reasons to be careful with this ranking
+
+- **Output isn't income.** The profits of a foreign company count in the country where they are booked. Ireland is the clearest case, and
+  small financial centres have the same problem.
+- **Oil changes everything.** Norway, Qatar and Guyana owe much of their place to oil and gas, and their rank moves with
+  its price.
+- **Dollars don't buy the same everywhere.** Switzerland is second here but fourth once local prices are counted. Our chart of
+  [the richest countries by purchasing power](/posts/richest-countries-ppp-2026) shows that version.
+
 ## How we made this
 
 GDP per person is the IMF's GDP per capita in current US dollars (`NGDPDPC`) from the World Economic Outlook,
@@ -98,3 +146,5 @@ are IMF estimates. GDP per person measures output, not household income, and it 
 purchasing-power version for that. "World" is the IMF's world figure.
 
 The code is in `data/richest-countries-gdp-per-person-2026/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+Population shares use the IMF's population figures for the same 153 countries. Ranks for 2000 cover the 149 of them with a figure for that year. The code is in `data/insights/economy_imf.py`.

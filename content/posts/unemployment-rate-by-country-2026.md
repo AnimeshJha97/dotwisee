@@ -6,6 +6,7 @@ tags: ["careers", "money"]
 region: "global"
 kind: "current"
 dataYear: 2026
+checked: "2026-12-31"
 sources: ["https://www.imf.org/external/datamapper/LUR@WEO"]
 related: ["unemployment-1990-vs-2026", "women-in-the-workforce-2025", "fastest-growing-economies-2026", "labor-productivity-per-hour-1950-2023"]
 faq:
@@ -85,6 +86,58 @@ series:
     values: [4.7, 5.0, 5.4, 5.2, 4.7, 4.4, 4.1, 3.8, 4.0, 5.1, 5.1, 4.6, 4.3, 4.0, 3.6, 3.4, 3.1, 2.8, 2.4, 2.4, 2.8, 2.8, 2.6, 2.6, 2.5, 2.5, 2.5]
 ```
 
+## The highest rates are outside this group
+
+None of these 30 large economies reaches 10%, but several smaller ones do. The IMF publishes a 2026 rate for 101 economies, and the top of that list looks
+very different.
+
+```chart
+type: bar
+title: "The 15 highest unemployment rates, 2026"
+subtitle: "% of the labour force, all economies with an IMF estimate"
+suffix: "%"
+decimals: 1
+highlight: []
+source: "IMF, World Economic Outlook; Dotwisee calculation"
+sourceUrl: "https://www.imf.org/external/datamapper/LUR@WEO"
+data:
+  - ["Sudan", 59.5]
+  - ["South Africa", 33.2]
+  - ["Georgia", 13.9]
+  - ["Armenia", 12.8]
+  - ["Bosnia and Herzegovina", 12.2]
+  - ["Morocco", 12.2]
+  - ["North Macedonia", 11.5]
+  - ["Finland", 10.2]
+  - ["Ukraine", 10.2]
+  - ["Spain", 9.8]
+  - ["Chile", 9.5]
+  - ["Bahamas", 9.3]
+  - ["Iran", 9.2]
+  - ["Panama", 9.1]
+  - ["Colombia", 9]
+```
+
+Sudan's 59.5% reflects a country at war. South Africa is in another category: one in three people in its workforce has no job, with no war to explain it.
+Several neighbours in the Balkans and the Caucasus are above 10% too, and so is Finland, the only Nordic country to pass that mark.
+
+## Who is better off than before the pandemic?
+
+Compared with 2019, unemployment is lower in 17 of these 30 economies, and the biggest improvements came where the problem was worst.
+Brazil's rate has fallen by 5.8 points, Turkey's by 5.5, and Spain's and Italy's by 4.3 each.
+
+The increases are smaller, but they are in places used to low unemployment. Sweden is up 1.6 points, the United Kingdom 1.5 and Germany 1.0.
+
+## Why a low rate can mislead
+
+- **You have to be looking.** People who have given up on finding work, or who stay at home to care for family, aren't counted as
+  unemployed. A country can have a low rate and still have many adults without a job.
+- **Informal work counts as work.** In Thailand, India or Indonesia, someone who loses a job often can't afford to wait for another one, so they sell
+  goods, drive or farm. The rate stays low although the work may be poorly paid and insecure.
+- **An average hides the young.** Unemployment among people under 25 is usually well above the national figure.
+
+For the long view, see [how unemployment has changed since 1990](/posts/unemployment-1990-vs-2026).
+
 ## How we made this
 
 Unemployment is the IMF's unemployment rate (`LUR`, % of the labour force) from the World Economic Outlook, downloaded
@@ -95,3 +148,5 @@ slightly different ways (who counts as looking for work, for example), so small 
 meaningful.
 
 The code is in `data/unemployment-rate-by-country-2026/` in our repository. Data: © International Monetary Fund, used with attribution under the IMF's copyright and usage terms.
+
+The wider list and the comparison with 2019 use the same IMF series. The code is in `data/insights/work_education.py`.

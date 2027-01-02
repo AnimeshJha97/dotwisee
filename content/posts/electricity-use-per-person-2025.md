@@ -2,6 +2,7 @@
 title: "Ranked: Electricity Use per Person in 30 Countries (2025)"
 date: "2026-12-19"
 updated: "2026-12-20"
+checked: "2026-12-31"
 summary: "Norway uses 24,490 kWh of electricity per person a year, more than six times the world average of 3,860 kWh and 148 times Nigeria's 165 kWh."
 tags: ["countries", "tech"]
 region: "global"
@@ -86,6 +87,78 @@ series:
     values: [2478, 2753, 2877, 3175, 3328, 3553, 3860]
 ```
 
+## Looking at every country
+
+```chart
+type: bar
+title: "The highest electricity use per person"
+subtitle: "Kilowatt-hours per person, 2024, countries with 1M+ people"
+highlight: []
+source: "Ember via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://github.com/owid/energy-data"
+data:
+  - ["Norway", 24866]
+  - ["Bahrain", 23919]
+  - ["Kuwait", 18744]
+  - ["Qatar", 18593]
+  - ["United Arab Emirates", 16053]
+  - ["Canada", 15710]
+  - ["Finland", 15262]
+  - ["Saudi Arabia", 13385]
+  - ["Sweden", 13077]
+  - ["United States", 12752]
+  - ["Taiwan", 12430]
+  - ["South Korea", 12092]
+```
+
+The chart at the top compares thirty selected countries for 2025. For a full list we have to go back one year, because many countries have no 2025 figure yet. For 2024 we have data for 159 countries with at least a million people.
+
+Norway is first there as well, at 24,866 kWh, but the next places go to Bahrain (23,919), Kuwait (18,744) and Qatar (18,593). The reasons are opposite. Norway has cold winters, cheap hydropower and electric heating in most homes. In the Gulf it is air
+conditioning, making drinking water from the sea, and energy-hungry industry.
+
+At the other end, in 39 countries the average is below 500 kWh a year. In Chad it is 18 kWh. That is about what an American uses in half a day.
+
+## The biggest changes since 2000
+
+```chart
+type: bar
+title: "Where use per person has grown the most"
+subtitle: "Electricity use per person in 2024 as a multiple of 2000"
+suffix: "x"
+decimals: 1
+highlight: []
+source: "Ember via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://github.com/owid/energy-data"
+data:
+  - ["Cambodia", 29.4]
+  - ["Equatorial Guinea", 11.1]
+  - ["Laos", 10.5]
+  - ["Vietnam", 8.8]
+  - ["Ethiopia", 7.1]
+  - ["China", 6.7]
+  - ["Afghanistan", 5.6]
+  - ["Bangladesh", 5.4]
+  - ["Nepal", 5.2]
+  - ["Congo", 4.9]
+```
+
+Cambodia used 39 kWh per person in 2000 and 1,134 in 2024, which is 29 times as much. Vietnam went from 344 to 3,042 and China from 1,061 to 7,095. Growth like this usually comes from several things at once: villages get connected, incomes rise,
+and factories open.
+
+Use per person also fell in 27 countries. In some that is a sign of trouble. Lebanon went from 2,622 kWh to 920 as its state power company collapsed, and Syria from 1,518 to 984 through years of war. In others it mostly reflects efficiency and a shift away from heavy industry.
+The United Kingdom is down 31% and Sweden 23%.
+
+## Why a high number is not always better
+
+Up to a certain level, more electricity plainly improves lives. Lights, fridges, clean cooking and hospital equipment all need it. Above that level the link weakens. The average Norwegian uses more than five times as much as the average person in the United Kingdom, but does not
+have five times the comfort.
+
+It also matters who uses it. These figures divide all electricity by all people, so a large aluminium smelter counts the same as millions of homes. Iceland, too small for our list, is the extreme example. The average hides differences inside a country as well: in a place with 160 kWh per
+person, city offices may have plenty and villages none.
+
+For how many people have no connection at all, see [people without electricity](/posts/people-without-electricity-2000-2024). To see which countries' use is growing now, there is
+[electricity demand growth](/posts/electricity-demand-growth-2025).
+
 ## How we made this
 
 We used the `electricity_demand_per_capita` column of Our World in Data's energy dataset, which is built from Ember's
@@ -94,9 +167,12 @@ electricity generated in a country plus imports minus exports, divided by popula
 and services together, not only household use.
 
 We picked 30 large or regionally important economies and used 2025, the latest full year with data for all of
-them (data for 2026 will be published after the year ends). Values are rounded to the nearest kWh. The line chart shows every fourth year from 2001 to 2025.
+them, checked again on 31 December 2026. Ember's monthly data does reach 2026, but it misses some small-scale generation,
+which makes use per person look too low in some countries, so we wait for the full-year figures. Values are rounded to the nearest kWh. The line chart shows every fourth year from 2001 to 2025.
 The code that downloads the data and computes every number is in `data/electricity-use-per-person-2025/` in our repository.
 Data licence: Creative Commons BY 4.0 (Our World in Data and Ember).
 
 This post first went out on 19 December 2026 with 2024 figures; we updated it the same day to 2025 data, swapping
 Indonesia, Saudi Arabia and the UAE (no 2025 figures yet) for Malaysia, Qatar and Thailand.
+
+The five-year comparisons, amounts and extra rankings are our own calculations from the same data. Monthly totals are only compared with monthly totals, and yearly with yearly. They are worked out by `data/insights/electricity.py` and saved in `data/electricity-use-per-person-2025/insights.json`.

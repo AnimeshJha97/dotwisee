@@ -82,6 +82,8 @@ body {
 .post-body img { max-width: 100%; height: auto; border-radius: 8px; }
 .post-body hr { border-color: var(--dw-grid); margin: 2.5rem 0; }
 .post-body > table, .post-body .md-table { width: 100%; font-size: 0.95rem; }
+.post-body :not(pre) > code { overflow-wrap: anywhere; }
+@media (max-width: 480px) { .post-body > table { font-size: 0.82rem; } }
 .post-body > table th, .post-body > table td { border-bottom: 1px solid var(--dw-grid); padding: 0.4rem 0.5rem; text-align: left; }
 
 /* ---------- charts ---------- */

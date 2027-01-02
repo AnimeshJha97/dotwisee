@@ -112,6 +112,12 @@ export default async function PostPage({ params }: PageProps<"/posts/[slug]">) {
                 <span>{post.readingMinutes} min read</span>
                 <span className="ml-auto"><LikeButton slug={post.slug} /></span>
               </p>
+              {post.dataYear && post.checked && (
+                <p className="mt-1 text-sm text-zinc-500">
+                  Data up to {post.dataYear}, the latest from our source when checked on{" "}
+                  <time dateTime={post.checked}>{formatDate(post.checked)}</time>
+                </p>
+              )}
             </header>
 
             {post.leadChartHtml && (

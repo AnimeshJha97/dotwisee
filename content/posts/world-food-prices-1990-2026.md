@@ -6,6 +6,7 @@ tags: ["money"]
 region: "global"
 kind: "history"
 dataYear: 2026
+checked: "2026-12-31"
 art: ["cart", "burger"]
 sources: ["https://www.fao.org/worldfoodsituation/foodpricesindex/en/", "https://github.com/datasets/food-price-index"]
 related: ["inflation-by-country-2026", "meat-per-person-1961-2024", "wheat-per-hectare-1961-2024", "gold-price-1976-2026"]

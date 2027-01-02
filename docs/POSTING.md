@@ -17,7 +17,7 @@ summary: "Switzerland pays the most at $6,100 a month, 15 times the lowest."  # 
 tags: ["money", "careers"] # first tag is the topic label. Pillars: money, careers, tech, countries, climate, people
 region: "global"            # target audience region (used by the scheduler, not shown)
 sources: ["https://data.worldbank.org/..."]   # every dataset used
-kind: "current"             # "current" = how things stand now (must use this or last year's data) or "history"
+kind: "current"             # "current" = how things stand now, or "history" = change over time. Both use the newest data that exists
 dataYear: 2026              # year the headline numbers are for; shown as a "2026 data" badge and on the share image
 related: ["slug-one", "slug-two"]   # 2 to 4 closely related posts, linked inside the article (§4b)
 faq:                                # 2 or 3 questions people search for, answered in one or two sentences (§4b)
@@ -25,6 +25,7 @@ faq:                                # 2 or 3 questions people search for, answer
     a: "Switzerland has the highest average salary, at $6,100 a month in 2026."
 # optional:
 updated: "2027-01-15"       # set when the numbers are refreshed; shown under the headline
+checked: "2026-12-31"       # day you confirmed the data is the newest its source has; shown with the data year
 author: "Name"              # overrides the site's default byline
 image: "/charts/my-preview.png"  # custom 1200x675 share image in public/; otherwise one is drawn from the first chart
 art: ["car", "battery"]     # illustrations on the preview images (names of files in src/art/); "none" for none.
@@ -39,8 +40,10 @@ Posts saved from the CMS editor (`/admin`, see [CMS.md](CMS.md)) write the same 
 Dates are compared in UTC at build time. A post dated in the future only appears after a build on or after that
 date, and a build happens on every commit, so the daily task should commit on (or after) the publish date.
 
-`npm run check` rejects a data post without `kind` and `dataYear`, and a `current` post whose data is older than
-last year: current facts must be the latest facts.
+`npm run check` rejects a data post without `kind` and `dataYear`. Posts published from 31 December 2026 on must use the
+newest data that exists: if no source has this year yet, the newest year is fine, but the post must name it in the text
+and set `checked:` to the day someone looked. The check also compares `dataYear` with the `"year"` in
+`data/<slug>/chart.json`. The full rule is in [DAILY_TASK.md](DAILY_TASK.md) §0.
 
 ## 3. Body: answer first
 

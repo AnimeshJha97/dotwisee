@@ -6,7 +6,8 @@ tags: ["climate", "money"]
 region: "global"
 kind: "history"
 dataYear: 2025
-sources: ["https://ourworldindata.org/grapher/oil-production-by-country", "https://www.energyinst.org/statistical-review"]
+checked: "2026-12-31"
+sources: ["https://ourworldindata.org/grapher/oil-production-by-country", "https://www.energyinst.org/statistical-review", "https://ourworldindata.org/grapher/oil-consumption-by-country"]
 related: ["cumulative-co2-emissions-1750-2025", "electric-car-share-2025", "trade-surpluses-deficits-2026", "biggest-co2-emitters-2025"]
 faq:
   - q: "Which country produces the most oil?"
@@ -88,9 +89,96 @@ series:
 - World oil production is 3.0 times its 1965 level.
 - The ten biggest producers supply 73.4% of the world's oil; OPEC members supply 34.4%.
 
+## Winners and losers of the past twenty years
+
+```chart
+type: bar
+title: "How shares of world oil have shifted"
+subtitle: "Change in share of world output, 2005 to 2025, in percentage points"
+decimals: 1
+highlight: []
+source: "Energy Institute, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/oil-production-by-country"
+data:
+  - ["United States", 11.1]
+  - ["Canada", 2.8]
+  - ["Iraq", 2.3]
+  - ["Brazil", 2.1]
+  - ["Venezuela", -3.1]
+  - ["Mexico", -2.8]
+  - ["Saudi Arabia", -1.7]
+  - ["United Kingdom", -1.5]
+  - ["Norway", -1.5]
+  - ["Nigeria", -1.3]
+  - ["Russia", -0.9]
+  - ["Algeria", -0.8]
+```
+
+In 2005 Saudi Arabia produced 13.1% of the world's oil, Russia 12.1% and the United States 7.9%. By 2025 the American share was 18.9%. No
+other country comes close to that change. Canada, Iraq and Brazil also gained, each by between two and three points.
+
+Someone had to lose. Venezuela went from 4.3% to 1.2% and Mexico from 4.7% to 1.9%. The causes are different. Venezuela's output fell to
+about a third of its 2005 level through years of underinvestment, mismanagement and sanctions. Mexico's largest field simply ran
+down. The United Kingdom and Norway have also declined as the older North Sea fields empty.
+
+## Producing is not the same as having oil to spare
+
+```chart
+type: bar
+title: "Production compared with use"
+subtitle: "Oil produced for every unit of oil used at home, 2025"
+suffix: "x"
+decimals: 2
+highlight: []
+source: "Energy Institute, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/oil-production-by-country"
+data:
+  - ["Norway", 10.74]
+  - ["Kuwait", 5.88]
+  - ["Kazakhstan", 5.32]
+  - ["Iraq", 4.88]
+  - ["United Arab Emirates", 3.75]
+  - ["Saudi Arabia", 3.15]
+  - ["Russia", 3.05]
+  - ["Canada", 2.88]
+  - ["Iran", 2.62]
+  - ["Brazil", 1.64]
+  - ["Mexico", 1.08]
+  - ["United States", 1.02]
+  - ["China", 0.27]
+  - ["India", 0.12]
+```
+
+The United States produces the most oil and also uses the most, 18.1% of the world total. The two almost cancel out: it produces 1.02
+units for every unit it uses. China is a top-six producer and still has to import most of its oil, because it makes only 0.27 units for each one it
+burns. For India the figure is 0.12.
+
+The countries with the most to export relative to their own needs are smaller. Norway produces almost eleven times what it uses, Kuwait nearly six times and
+Kazakhstan more than five times.
+
+## Is the world past its peak?
+
+Not in this data. World output in 2025 was the highest on record, about 5% above 2019, the last year before the pandemic. But single
+countries do peak. We looked up the best year of each large producer. Kuwait and Libya had theirs around 1970, Iran in 1974, the
+United Kingdom in 1999, Norway in 2001 and Mexico in 2004. The United States, Canada, Brazil, China and the United Arab Emirates set new
+records in 2025.
+
+The American case is a warning against calling peaks too early. Its output fell for decades after 1970, and most people thought it would
+keep falling until shale drilling reversed it.
+
+## What the unit means
+
+Oil is usually quoted in barrels per day. This data uses energy instead (terawatt-hours), because a barrel of light oil and
+a barrel of heavy oil do not contain the same amount of energy. Rankings are nearly the same either way, though the exact shares
+differ a little from figures in the news. Burning this oil causes about [a third of the world's CO2 from fossil
+fuels](/posts/biggest-co2-emitters-2025), while [electric cars](/posts/electric-car-share-2025) are starting to
+cut into demand.
+
 ## How we made this
 
 We used oil production by country from the Energy Institute's Statistical Review of World Energy, as published by
 Our World in Data (downloaded 20 December 2026). Production includes crude oil, shale oil, oil sands and natural gas
 liquids, measured in terawatt-hours of energy so that it can be compared with other fuels. Shares are of the world
 total.  Figures for Russia start in 1985; earlier Soviet output is not split by country. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/top-oil-producers-1965-2025/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2025. They are worked out by `data/insights/climate_power.py` and saved in `data/top-oil-producers-1965-2025/insights.json`.

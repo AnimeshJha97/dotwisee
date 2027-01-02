@@ -1,0 +1,494 @@
+{
+ "countries": {
+  "1950": {
+   "closed autocracy": 118,
+   "electoral autocracy": 26,
+   "electoral democracy": 9,
+   "liberal democracy": 14
+  },
+  "1975": {
+   "closed autocracy": 94,
+   "electoral autocracy": 41,
+   "electoral democracy": 16,
+   "liberal democracy": 19
+  },
+  "1990": {
+   "closed autocracy": 63,
+   "electoral autocracy": 47,
+   "electoral democracy": 33,
+   "liberal democracy": 28
+  },
+  "2001": {
+   "closed autocracy": 33,
+   "electoral autocracy": 55,
+   "electoral democracy": 47,
+   "liberal democracy": 39
+  },
+  "2012": {
+   "closed autocracy": 21,
+   "electoral autocracy": 60,
+   "electoral democracy": 49,
+   "liberal democracy": 44
+  },
+  "2015": {
+   "closed autocracy": 22,
+   "electoral autocracy": 59,
+   "electoral democracy": 52,
+   "liberal democracy": 41
+  },
+  "2024": {
+   "closed autocracy": 32,
+   "electoral autocracy": 57,
+   "electoral democracy": 55,
+   "liberal democracy": 30
+  },
+  "2025": {
+   "closed autocracy": 34,
+   "electoral autocracy": 54,
+   "electoral democracy": 55,
+   "liberal democracy": 31
+  }
+ },
+ "moved_2024_2025": [
+  [
+   "United States",
+   "liberal democracy",
+   "electoral democracy",
+   347.3
+  ],
+  [
+   "Nigeria",
+   "electoral autocracy",
+   "electoral democracy",
+   237.5
+  ],
+  [
+   "Bangladesh",
+   "electoral autocracy",
+   "closed autocracy",
+   175.7
+  ],
+  [
+   "South Korea",
+   "electoral democracy",
+   "liberal democracy",
+   51.7
+  ],
+  [
+   "Madagascar",
+   "electoral autocracy",
+   "closed autocracy",
+   32.7
+  ],
+  [
+   "Zambia",
+   "electoral democracy",
+   "electoral autocracy",
+   21.9
+  ],
+  [
+   "Kuwait",
+   "electoral autocracy",
+   "closed autocracy",
+   5.0
+  ],
+  [
+   "Mongolia",
+   "electoral autocracy",
+   "electoral democracy",
+   3.5
+  ],
+  [
+   "Bosnia and Herzegovina",
+   "electoral democracy",
+   "electoral autocracy",
+   3.1
+  ],
+  [
+   "Albania",
+   "electoral democracy",
+   "electoral autocracy",
+   2.8
+  ],
+  [
+   "Lithuania",
+   "electoral democracy",
+   "liberal democracy",
+   2.8
+  ],
+  [
+   "Gabon",
+   "closed autocracy",
+   "electoral autocracy",
+   2.6
+  ],
+  [
+   "Mauritius",
+   "electoral autocracy",
+   "electoral democracy",
+   1.3
+  ],
+  [
+   "Guyana",
+   "electoral autocracy",
+   "electoral democracy",
+   0.8
+  ]
+ ],
+ "largest": {
+  "closed autocracy": [
+   [
+    "China",
+    1416
+   ],
+   [
+    "Bangladesh",
+    176
+   ],
+   [
+    "Vietnam",
+    102
+   ],
+   [
+    "Myanmar",
+    55
+   ],
+   [
+    "Sudan",
+    52
+   ],
+   [
+    "Afghanistan",
+    44
+   ],
+   [
+    "Yemen",
+    42
+   ],
+   [
+    "Morocco",
+    38
+   ]
+  ],
+  "electoral autocracy": [
+   [
+    "India",
+    1464
+   ],
+   [
+    "Indonesia",
+    286
+   ],
+   [
+    "Pakistan",
+    255
+   ],
+   [
+    "Russia",
+    144
+   ],
+   [
+    "Ethiopia",
+    135
+   ],
+   [
+    "Mexico",
+    132
+   ],
+   [
+    "Egypt",
+    118
+   ],
+   [
+    "Philippines",
+    117
+   ]
+  ],
+  "electoral democracy": [
+   [
+    "United States",
+    347
+   ],
+   [
+    "Nigeria",
+    238
+   ],
+   [
+    "Brazil",
+    213
+   ],
+   [
+    "United Kingdom",
+    70
+   ],
+   [
+    "South Africa",
+    65
+   ],
+   [
+    "Kenya",
+    58
+   ],
+   [
+    "Colombia",
+    53
+   ],
+   [
+    "Argentina",
+    46
+   ]
+  ],
+  "liberal democracy": [
+   [
+    "Japan",
+    123
+   ],
+   [
+    "Germany",
+    84
+   ],
+   [
+    "France",
+    67
+   ],
+   [
+    "Italy",
+    59
+   ],
+   [
+    "South Korea",
+    52
+   ],
+   [
+    "Spain",
+    48
+   ],
+   [
+    "Australia",
+    27
+   ],
+   [
+    "Taiwan",
+    23
+   ]
+  ]
+ },
+ "since_2001": [
+  [
+   "India",
+   "electoral democracy",
+   "electoral autocracy",
+   1463.9
+  ],
+  [
+   "Indonesia",
+   "electoral democracy",
+   "electoral autocracy",
+   285.7
+  ],
+  [
+   "Nigeria",
+   "electoral autocracy",
+   "electoral democracy",
+   237.5
+  ],
+  [
+   "Bangladesh",
+   "electoral democracy",
+   "closed autocracy",
+   175.7
+  ],
+  [
+   "Mexico",
+   "electoral democracy",
+   "electoral autocracy",
+   131.9
+  ],
+  [
+   "Philippines",
+   "electoral democracy",
+   "electoral autocracy",
+   116.8
+  ],
+  [
+   "Turkey",
+   "electoral democracy",
+   "electoral autocracy",
+   87.7
+  ],
+  [
+   "Thailand",
+   "electoral democracy",
+   "electoral autocracy",
+   71.6
+  ],
+  [
+   "Kenya",
+   "electoral autocracy",
+   "electoral democracy",
+   57.5
+  ],
+  [
+   "Malaysia",
+   "electoral autocracy",
+   "electoral democracy",
+   36.0
+  ],
+  [
+   "Nepal",
+   "electoral autocracy",
+   "electoral democracy",
+   29.6
+  ],
+  [
+   "Venezuela",
+   "electoral democracy",
+   "electoral autocracy",
+   28.5
+  ],
+  [
+   "Niger",
+   "electoral democracy",
+   "closed autocracy",
+   27.9
+  ],
+  [
+   "Mali",
+   "electoral democracy",
+   "closed autocracy",
+   25.2
+  ],
+  [
+   "Burkina Faso",
+   "electoral democracy",
+   "closed autocracy",
+   24.1
+  ],
+  [
+   "Sri Lanka",
+   "electoral autocracy",
+   "electoral democracy",
+   23.2
+  ],
+  [
+   "Malawi",
+   "electoral autocracy",
+   "electoral democracy",
+   22.2
+  ],
+  [
+   "Benin",
+   "electoral democracy",
+   "electoral autocracy",
+   14.8
+  ],
+  [
+   "Papua New Guinea",
+   "electoral democracy",
+   "electoral autocracy",
+   10.8
+  ],
+  [
+   "Hungary",
+   "liberal democracy",
+   "electoral autocracy",
+   9.6
+  ],
+  [
+   "Nicaragua",
+   "electoral democracy",
+   "electoral autocracy",
+   7.0
+  ],
+  [
+   "Serbia",
+   "electoral democracy",
+   "electoral autocracy",
+   6.7
+  ],
+  [
+   "El Salvador",
+   "electoral democracy",
+   "electoral autocracy",
+   6.4
+  ],
+  [
+   "Liberia",
+   "electoral autocracy",
+   "electoral democracy",
+   5.7
+  ],
+  [
+   "Bosnia and Herzegovina",
+   "electoral democracy",
+   "electoral autocracy",
+   3.1
+  ],
+  [
+   "Armenia",
+   "electoral autocracy",
+   "electoral democracy",
+   3.0
+  ],
+  [
+   "Gambia",
+   "electoral autocracy",
+   "electoral democracy",
+   2.8
+  ],
+  [
+   "Lesotho",
+   "closed autocracy",
+   "electoral democracy",
+   2.4
+  ],
+  [
+   "North Macedonia",
+   "electoral autocracy",
+   "electoral democracy",
+   1.8
+  ],
+  [
+   "East Timor",
+   "electoral autocracy",
+   "electoral democracy",
+   1.4
+  ],
+  [
+   "Fiji",
+   "closed autocracy",
+   "electoral democracy",
+   0.9
+  ],
+  [
+   "Bhutan",
+   "closed autocracy",
+   "electoral democracy",
+   0.8
+  ],
+  [
+   "Solomon Islands",
+   "electoral autocracy",
+   "electoral democracy",
+   0.8
+  ],
+  [
+   "Montenegro",
+   "electoral autocracy",
+   "electoral democracy",
+   0.6
+  ],
+  [
+   "Maldives",
+   "electoral autocracy",
+   "electoral democracy",
+   0.5
+  ],
+  [
+   "Seychelles",
+   "electoral autocracy",
+   "liberal democracy",
+   0.1
+  ]
+ ]
+}

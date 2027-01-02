@@ -6,6 +6,7 @@ tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2024
+checked: "2026-12-31"
 sources: ["https://ourworldindata.org/grapher/reported-cases-of-measles", "https://immunizationdata.who.int/"]
 related: ["childhood-vaccination-rates-2025", "child-mortality-1950-2024", "healthcare-spending-per-person-2000-2023"]
 faq:
@@ -76,9 +77,90 @@ series:
 - The ten countries at the top account for 79% of all reported cases.
 - Cases dropped to 123,152 in 2021, when lockdowns cut contact, then rose again as missed vaccinations caught up with children.
 
+## Measured per person, the ranking changes
+
+```chart
+type: bar
+title: "Measles cases per million people"
+subtitle: "Reported cases per million residents, 2024"
+highlight: []
+source: "WHO; UN population, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/reported-cases-of-measles"
+data:
+  - ["Democratic Republic of Congo", 2851]
+  - ["Bosnia and Herzegovina", 2515]
+  - ["Kyrgyzstan", 2001]
+  - ["Azerbaijan", 1798]
+  - ["Kazakhstan", 1367]
+  - ["Romania", 1341]
+  - ["Iraq", 706]
+  - ["Uzbekistan", 576]
+  - ["Chad", 344]
+  - ["South Sudan", 261]
+  - ["Equatorial Guinea", 245]
+  - ["Ethiopia", 235]
+  - ["Afghanistan", 229]
+  - ["Mauritania", 214]
+  - ["Burundi", 195]
+```
+
+Big countries report more cases partly because they have more people. Per million residents, the Democratic Republic of Congo is
+still first with 2,851 cases, but the next places go to Bosnia and Herzegovina (2,515), Kyrgyzstan (2,001), Azerbaijan (1,798),
+Kazakhstan (1,367) and Romania (1,341). India is among the ten countries with the most cases, yet does not make this list at
+all.
+
+## Several of these outbreaks were new
+
+```chart
+type: bar
+title: "2024 compared with the years before the pandemic"
+subtitle: "Reported measles cases in 2024 divided by the 2017 to 2019 yearly average"
+suffix: "x"
+decimals: 1
+highlight: []
+source: "WHO, via Our World in Data; Dotwisee calculation"
+sourceUrl: "https://ourworldindata.org/grapher/reported-cases-of-measles"
+note: "Ten of the countries with the most cases in 2024."
+data:
+  - ["Uzbekistan", 37.1]
+  - ["Iraq", 22.5]
+  - ["Ethiopia", 12.1]
+  - ["Russia", 8.7]
+  - ["Kazakhstan", 6.1]
+  - ["Romania", 3.9]
+  - ["Democratic Republic of Congo", 2.1]
+  - ["Pakistan", 1.7]
+  - ["India", 1.3]
+  - ["Nigeria", 1.0]
+```
+
+Azerbaijan averaged 112 cases a year from 2017 to 2019 and reported 18,584 in 2024. Uzbekistan went from 565 to 20,940, Iraq from
+1,443 to 32,494 and Ethiopia from 2,557 to 31,044. Nigeria, by contrast, was slightly below its earlier average.
+
+Measles tends to come in waves. When enough children miss a vaccine for a few years, the number who can catch it builds up until one
+imported case sets off a large outbreak. That is why a single year can look so different from the last. The world saw the same
+pattern in 2019, when 873,373 cases were reported, more than in 2024.
+
+## Vaccination explains some of it
+
+About 95% of children need to be vaccinated to stop measles from spreading. In 2024 the first dose reached 55% of children in the
+Democratic Republic of Congo, 57% in Nigeria, 62% in Kazakhstan and 66% in Romania. But Uzbekistan (99%), Russia (97%) and Iraq (96%)
+report high national coverage and still had large outbreaks. A national average can hide pockets with low coverage, two doses
+are needed for the best protection, and some of the people who fell ill were older and missed the vaccine years ago. See
+[childhood vaccination rates](/posts/childhood-vaccination-rates-2025) for every large country.
+
+## Reported is not the same as real
+
+Of 194 countries and territories, 57 reported zero cases in 2024. In some of them that is because measles has been eliminated. In
+others, few people are tested. The totals here are counts sent to WHO, not estimates of how many people were infected, which would
+be many times higher. A country that improves its testing can appear to have a worsening problem when it is only seeing it more
+clearly. 2024 is the latest year in the data we use.
+
 ## How we made this
 
 We used the number of measles cases each country reported to the World Health Organization, as published by Our World
 in Data (downloaded 20 December 2026). 2024 is the latest year with reports from most countries. These are reported
 cases: the true number is higher, because many cases are never tested or recorded, and reporting quality differs
 between countries. Our World in Data publishes this data under the CC BY 4.0 licence; we credit both OWID and the original source. The code is in `data/measles-cases-1980-2024/`.
+
+The changes over time, counts and extra rankings are our own calculations from the same data, for countries with at least one million people in 2024. They are worked out by `data/insights/people_health.py` and saved in `data/measles-cases-1980-2024/insights.json`.

@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "latest_day": "2026-11-05",
+ "latest_day": "2026-12-17",
  "bar": [
   [
    "GPT-6 Astra",
@@ -190,11 +190,11 @@
   ],
   [
    "2026",
-   27
+   29
   ]
  ],
  "facts": {
-  "n_models": 548,
+  "n_models": 550,
   "top": [
    "GPT-6 Astra",
    940.0
@@ -219,7 +219,7 @@
   "growth_total_orders": 10.2,
   "top_vs_2010_x": "1.7e+10",
   "n_over_1e25": 26,
-  "n_over_1e23": 162,
+  "n_over_1e23": 164,
   "gpt3": [
    [
     "GPT-3 175B (davinci)",

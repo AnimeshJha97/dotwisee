@@ -1,35 +1,37 @@
-"""Electricity demand growth from 2024 to 2025 in the 30 countries that use the most electricity, Ember via OWID energy-data.
+"""Electricity demand growth: the latest 12 months against the 12 months before, 30 biggest users, Ember monthly data via OWID.
 
 Run: python3 data/electricity-demand-growth-2025/fetch.py > data/electricity-demand-growth-2025/chart.json
 """
-import os
-import sys
-
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "_lib"))
-from dotdata import emit, fetch, is_country, latest_year, owid, owid_population, rnd  # noqa: E402
-
 import csv
 import io
+import os
+import sys
+from datetime import date
 
-URL = "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv"
-rows = list(csv.DictReader(io.StringIO(fetch(URL))))
-d, iso = {}, {}
-for r in rows:
-    iso[r["country"]] = r["iso_code"]
-    if r["electricity_demand"]:
-        d[(r["country"], int(r["year"]))] = float(r["electricity_demand"])
-isc = lambda e: len(iso.get(e, "")) == 3 and not iso[e].startswith("OWID")
-Y = max(y for (e, y) in d if e == "World")
-big = sorted((e for (e, y) in d if y == Y and isc(e) and (e, Y - 1) in d), key=lambda e: -d[(e, Y)])[:30]
-gr = lambda e, y=Y: 100 * (d[(e, y)] / d[(e, y - 1)] - 1)
-bar = sorted(([e, rnd(gr(e), 1)] for e in big), key=lambda r: -r[1])
-years = list(range(2001, Y + 1))
-col = [[str(y), rnd(d[("World", y)] - d[("World", y - 1)])] for y in range(2015, Y + 1)]
-emit({"year": Y, "bar": bar, "column": col, "facts": {
-    "world": rnd(d[("World", Y)]), "world_growth": rnd(gr("World"), 1), "world_add_twh": rnd(d[("World", Y)] - d[("World", Y - 1)]),
-    "world_growth_prev": rnd(gr("World", Y - 1), 1), "avg_growth_2015_2024": rnd(100 * ((d[("World", Y - 1)] / d[("World", 2014)]) ** (1 / 10) - 1), 1),
-    "top": bar[0], "second": bar[1], "third": bar[2], "lowest": bar[-1], "n_fall": sum(1 for _, v in bar if v < 0),
-    "china": rnd(gr("China"), 1), "usa": rnd(gr("United States"), 1), "china_add": rnd(d[("China", Y)] - d[("China", Y - 1)]),
-    "usa_add": rnd(d[("United States", Y)] - d[("United States", Y - 1)]),
-    "eu": rnd(gr("European Union (27)"), 1) if ("European Union (27)", Y) in d else None,
-}})
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "_lib"))
+from dotdata import emit, fetch, is_country, rnd  # noqa: E402
+from ember import label, latest, monthly, total  # noqa: E402
+
+d, codes = monthly("demand")
+Y = date.today().year
+end = {e: latest(d, e) for e in codes}
+ok = [e for e in codes if end[e] and end[e][:4] == str(Y) and total(d, e, end[e]) and total(d, e, end[e], 1)]
+now = {e: total(d, e, end[e]) for e in ok}
+old = {e: total(d, e, end[e], 1) for e in ok}
+gr = {e: 100 * (now[e] / old[e] - 1) for e in ok}
+big = sorted((e for e in ok if is_country(e, codes)), key=lambda e: -now[e])[:30]
+bar = sorted(([e, rnd(gr[e], 1)] for e in big), key=lambda r: -r[1])
+
+# Yearly totals (full years only) for the second chart.
+rows = csv.DictReader(io.StringIO(fetch("https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv")))
+w = {int(r["year"]): float(r["electricity_demand"]) for r in rows if r["country"] == "World" and r["electricity_demand"]}
+F = max(w)
+W, EU = "World", "EU (Ember)"
+ends = sorted({end[e] for e in big})
+emit({"year": Y, "world_to": label(end[W]), "ends": [label(ends[0]), label(ends[-1])], "bar": bar,
+      "column": [[str(y), rnd(w[y] - w[y - 1])] for y in range(F - 10, F + 1)],
+      "facts": {"world": rnd(now[W]), "world_growth": rnd(gr[W], 1), "world_add": rnd(now[W] - old[W]),
+                "full_year": F, "full_year_growth": rnd(100 * (w[F] / w[F - 1] - 1), 1), "full_year_add": rnd(w[F] - w[F - 1]),
+                "n_fall": sum(1 for _, v in bar if v < 0), "eu_growth": rnd(gr[EU], 1), "eu_to": label(end[EU]),
+                "adds": sorted(([e, rnd(now[e] - old[e]), label(end[e])] for e in big), key=lambda r: -r[1])[:4],
+                "end": {e: label(end[e]) for e in big}}})

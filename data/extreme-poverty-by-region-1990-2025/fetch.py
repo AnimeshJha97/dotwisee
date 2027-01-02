@@ -20,11 +20,12 @@ bar = sorted(([n, rnd(p[(r, Y)], 1)] for r, n in REG.items() if r != "World"), k
 years = list(range(1990, Y + 1))
 line = {"x": years, "series": [{"name": n, "values": [rnd(p[(r, y)], 1) if (r, y) in p else None for y in years]} for r, n in REG.items()]}
 fall = sorted(([n, rnd(p[(r, 1990)] - p[(r, Y)], 1)] for r, n in REG.items() if r != "World"), key=lambda x: -x[1])
-pop = data["population_historical"]
+heads, _ = owid("total-population-in-extreme-poverty")  # number of people, for the headcount facts
+poor = heads[[c for c in heads if c.startswith("headcount")][0]]
 emit({"year": Y, "regions": list(REG), "bar": bar, "line": line, "facts": {
     "world": rnd(p[("World", Y)], 1), "world_1990": rnd(p[("World", 1990)], 1), "world_2026": rnd(p[("World", 2026)], 1) if ("World", 2026) in p else None,
     "fall_pp": fall, "ssa_1990": rnd(p[("Sub-Saharan Africa (WB)", 1990)], 1),
     "eap_1990": rnd(p[("East Asia and Pacific (WB)", 1990)], 1), "sa_1990": rnd(p[("South Asia (WB)", 1990)], 1),
-    "world_people_m": rnd(p[("World", Y)] / 100 * pop[("World", Y)] / 1e6) if ("World", Y) in pop else None,
-    "ssa_people_m": rnd(p[("Sub-Saharan Africa (WB)", Y)] / 100 * pop[("Sub-Saharan Africa (WB)", Y)] / 1e6) if ("Sub-Saharan Africa (WB)", Y) in pop else None,
+    "world_people_m": rnd(poor[("World", Y)] / 1e6),
+    "ssa_people_m": rnd(poor[("Sub-Saharan Africa (WB)", Y)] / 1e6),
 }})

@@ -40,9 +40,14 @@ export default function Methodology() {
         only from the datasets and the code, never from an AI model&apos;s memory. Automatic checks
         run on every post before it is published, and an editor reviews posts after they go live.
       </p>
+      <p>
+        The photo-style scenes on our preview images are made with an AI image generator. The people in them are not real. The
+        rankings, flags and bars on top are drawn by our own code from the same data as the charts.
+      </p>
       <h2>Updates</h2>
       <p>
-        When a dataset is updated, we update the post on the same page and show the &quot;Updated&quot; date under the
+        When a dataset is updated, we update the post on the same page. The year in a title is the year of that update, and the line
+        under the headline gives the newest year in the data, which can be earlier. We also show the &quot;Updated&quot; date under the
         headline. Errors are fixed and listed on our <Link href="/corrections">corrections page</Link>.
       </p>
     </Prose>

@@ -1,14 +1,17 @@
 ---
-title: "Ranked: Most World Cup Goals by Country, 1930 to 2026"
+title: "Most World Cup Goals by Country (2027 Update)"
 date: "2026-12-20"
-summary: "Brazil has scored 247 goals at men's World Cups, four more than Germany (243). See the 30 highest-scoring nations of all time."
+updated: "2027-01-02"
+summary: "Brazil has scored 247 goals at men's World Cups up to 2026, four more than Germany (243). See the 30 highest-scoring nations of all time."
+scene: "footballer"
+poster: "Most World Cup Goals Ever"
 tags: ["people", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2026
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://github.com/openfootball/worldcup.json"]
-related: ["world-cup-winners-1930-2026", "world-cup-goals-per-match-1930-2026"]
+related: ["world-cup-winners", "world-cup-goals-per-match"]
 faq:
   - q: "Which country has scored the most World Cup goals?"
     a: "Brazil has scored the most goals at men's World Cups, 247 in 119 matches. Germany is second with 243 and Argentina third with 171."
@@ -174,7 +177,7 @@ teams go home after three or four.
 
 That is why we also show goals per match. By that measure Hungary leads, helped by a golden generation in the 1950s, and Germany and Brazil are
 almost identical at 2.09 and 2.08. For how scoring has changed over time, see [goals per match since
-1930](/posts/world-cup-goals-per-match-1930-2026), and for the trophies, [every World Cup winner](/posts/world-cup-winners-1930-2026).
+1930](/posts/world-cup-goals-per-match), and for the trophies, [every World Cup winner](/posts/world-cup-winners).
 
 ## How we made this
 

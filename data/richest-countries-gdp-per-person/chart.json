@@ -1,0 +1,197 @@
+{
+ "year": 2027,
+ "bar": [
+  [
+   "Ireland",
+   133763
+  ],
+  [
+   "Switzerland",
+   126606
+  ],
+  [
+   "Singapore",
+   114543
+  ],
+  [
+   "Norway",
+   113474
+  ],
+  [
+   "United States",
+   100208
+  ],
+  [
+   "Denmark",
+   85536
+  ],
+  [
+   "Netherlands",
+   81245
+  ],
+  [
+   "Australia",
+   78039
+  ],
+  [
+   "Qatar",
+   76453
+  ],
+  [
+   "Israel",
+   76153
+  ],
+  [
+   "Sweden",
+   70894
+  ],
+  [
+   "Austria",
+   69579
+  ],
+  [
+   "Germany",
+   68093
+  ],
+  [
+   "Belgium",
+   66699
+  ],
+  [
+   "United Kingdom",
+   64030
+  ],
+  [
+   "Canada",
+   63354
+  ],
+  [
+   "Hong Kong",
+   62878
+  ],
+  [
+   "Finland",
+   61984
+  ],
+  [
+   "United Arab Emirates",
+   59499
+  ],
+  [
+   "New Zealand",
+   53636
+  ],
+  [
+   "France",
+   52681
+  ],
+  [
+   "South Korea",
+   49277
+  ],
+  [
+   "Taiwan",
+   47414
+  ],
+  [
+   "Italy",
+   47145
+  ],
+  [
+   "Cyprus",
+   46566
+  ],
+  [
+   "Puerto Rico",
+   43808
+  ],
+  [
+   "Spain",
+   43508
+  ],
+  [
+   "Slovenia",
+   43481
+  ],
+  [
+   "Czechia",
+   41514
+  ],
+  [
+   "Guyana",
+   40806
+  ]
+ ],
+ "low": [
+  [
+   "Central African Republic",
+   919
+  ],
+  [
+   "Somalia",
+   893
+  ],
+  [
+   "Niger",
+   810
+  ],
+  [
+   "Malawi",
+   785
+  ],
+  [
+   "Mozambique",
+   692
+  ],
+  [
+   "Madagascar",
+   684
+  ],
+  [
+   "South Sudan",
+   683
+  ],
+  [
+   "Burundi",
+   551
+  ],
+  [
+   "Yemen",
+   535
+  ],
+  [
+   "Sudan",
+   512
+  ]
+ ],
+ "facts": {
+  "n_countries": 152,
+  "top": [
+   "Ireland",
+   133763
+  ],
+  "second": [
+   "Switzerland",
+   126606
+  ],
+  "third": [
+   "Singapore",
+   114543
+  ],
+  "number30": [
+   "Guyana",
+   40806
+  ],
+  "world": 16627,
+  "lowest": [
+   "Sudan",
+   512
+  ],
+  "top_over_lowest": 261,
+  "usa": 100208,
+  "usa_rank": 5,
+  "top_over_world": 8,
+  "count_over_50k": 21,
+  "count_below_world": 95
+ }
+}

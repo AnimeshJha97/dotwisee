@@ -1,0 +1,163 @@
+{
+ "year": 2027,
+ "bar": [
+  [
+   "Singapore",
+   186558
+  ],
+  [
+   "Ireland",
+   158563
+  ],
+  [
+   "Qatar",
+   126519
+  ],
+  [
+   "Norway",
+   120576
+  ],
+  [
+   "Guyana",
+   116817
+  ],
+  [
+   "Taiwan",
+   112095
+  ],
+  [
+   "Switzerland",
+   110855
+  ],
+  [
+   "United States",
+   100208
+  ],
+  [
+   "Denmark",
+   96991
+  ],
+  [
+   "Netherlands",
+   91747
+  ],
+  [
+   "United Arab Emirates",
+   91517
+  ],
+  [
+   "Hong Kong",
+   90540
+  ],
+  [
+   "Germany",
+   82158
+  ],
+  [
+   "Sweden",
+   82125
+  ],
+  [
+   "Belgium",
+   82031
+  ],
+  [
+   "Austria",
+   81799
+  ],
+  [
+   "Saudi Arabia",
+   81089
+  ],
+  [
+   "Australia",
+   77696
+  ],
+  [
+   "South Korea",
+   74628
+  ],
+  [
+   "Canada",
+   73830
+  ],
+  [
+   "Bahrain",
+   73456
+  ],
+  [
+   "Finland",
+   73252
+  ],
+  [
+   "Cyprus",
+   72000
+  ],
+  [
+   "France",
+   71342
+  ],
+  [
+   "United Kingdom",
+   71233
+  ],
+  [
+   "Italy",
+   68816
+  ],
+  [
+   "Czechia",
+   67463
+  ],
+  [
+   "Slovenia",
+   65544
+  ],
+  [
+   "Lithuania",
+   64433
+  ],
+  [
+   "Poland",
+   63638
+  ]
+ ],
+ "facts": {
+  "n_countries": 154,
+  "top": [
+   "Singapore",
+   186558
+  ],
+  "second": [
+   "Ireland",
+   158563
+  ],
+  "third": [
+   "Qatar",
+   126519
+  ],
+  "number30": [
+   "Poland",
+   63638
+  ],
+  "world": 29432,
+  "lowest": [
+   "Burundi",
+   1086
+  ],
+  "usa": 100208,
+  "usa_rank": 8,
+  "usa_rank_usd": 5,
+  "biggest_ppp_boost_in_top30": [
+   "Guyana",
+   2.9
+  ],
+  "smallest_ppp_boost_in_top30": [
+   "Switzerland",
+   0.9
+  ],
+  "china": 34178,
+  "china_rank": 63,
+  "top_over_world": 6.3
+ }
+}

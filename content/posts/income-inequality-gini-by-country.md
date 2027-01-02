@@ -1,14 +1,17 @@
 ---
-title: "Income Inequality by Country: The Gini Index"
+title: "Income Inequality: Gini Index by Country (2027 Update)"
 date: "2026-12-20"
-summary: "Colombia (54.4) and South Africa (54.1) are the most unequal of the 30 most populous countries, on a 0–100 Gini scale. The middle country scores 34.4."
+updated: "2027-01-02"
+summary: "Colombia (54.4) and South Africa (54.1) are the most unequal of the 30 most populous countries, in surveys up to 2025. The middle country scores 34.4."
+scene: "inequality"
+poster: "Where the Rich-Poor Gap Is Widest"
 tags: ["money", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2025
-checked: "2026-12-31"
+checked: "2027-01-02"
 sources: ["https://ourworldindata.org/grapher/economic-inequality-gini-index", "https://pip.worldbank.org/"]
-related: ["extreme-poverty-by-region-1990-2025", "richest-countries-gdp-per-person-2026", "income-per-person-growth-since-2000", "homicide-rates-2000-2024"]
+related: ["extreme-poverty-by-region", "richest-countries-gdp-per-person", "income-per-person-growth-since-2000", "homicide-rates"]
 faq:
   - q: "Which country has the highest income inequality?"
     a: "Colombia has the highest income inequality of the 133 countries with recent data, with a Gini index of 54.4."
@@ -17,7 +20,7 @@ faq:
 ---
 On the Gini index, where 0 means everyone has the same income and 100 means one person has it all, Colombia
 (54.4), South Africa (54.1) and Brazil (50.3) are the most unequal of the
-30 most populous countries with a survey since 2018.
+30 most populous countries with a survey since 2018. The newest surveys are from 2025.
 
 ```chart
 type: bar

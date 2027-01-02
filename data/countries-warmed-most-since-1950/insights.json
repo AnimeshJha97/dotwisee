@@ -314,7 +314,7 @@
    2.1
   ],
   [
-   "Iran",
+   "Turkey",
    2.0
   ],
   [
@@ -322,8 +322,20 @@
    2.0
   ],
   [
-   "Turkey",
+   "Iran",
    2.0
+  ],
+  [
+   "Afghanistan",
+   1.8
+  ],
+  [
+   "United Arab Emirates",
+   1.8
+  ],
+  [
+   "Saudi Arabia",
+   1.8
   ],
   [
    "Iraq",
@@ -334,27 +346,15 @@
    1.8
   ],
   [
-   "Afghanistan",
-   1.8
-  ],
-  [
-   "Saudi Arabia",
-   1.8
-  ],
-  [
-   "United Arab Emirates",
-   1.8
-  ],
-  [
    "Tajikistan",
    1.7
   ],
   [
-   "Uzbekistan",
+   "Romania",
    1.6
   ],
   [
-   "Romania",
+   "Uzbekistan",
    1.6
   ],
   [
@@ -366,7 +366,7 @@
    1.6
   ],
   [
-   "Poland",
+   "South Sudan",
    1.5
   ],
   [
@@ -374,11 +374,11 @@
    1.5
   ],
   [
-   "Russia",
+   "Poland",
    1.5
   ],
   [
-   "South Sudan",
+   "Russia",
    1.5
   ],
   [
@@ -390,10 +390,6 @@
    1.4
   ],
   [
-   "Morocco",
-   1.4
-  ],
-  [
    "Czechia",
    1.4
   ],
@@ -402,8 +398,8 @@
    1.4
   ],
   [
-   "Guatemala",
-   1.3
+   "Morocco",
+   1.4
   ],
   [
    "Tunisia",
@@ -414,20 +410,8 @@
    1.3
   ],
   [
-   "Netherlands",
-   1.2
-  ],
-  [
-   "South Korea",
-   1.2
-  ],
-  [
-   "Niger",
-   1.2
-  ],
-  [
-   "France",
-   1.2
+   "Guatemala",
+   1.3
   ],
   [
    "Egypt",
@@ -438,7 +422,11 @@
    1.2
   ],
   [
-   "North Korea",
+   "South Korea",
+   1.2
+  ],
+  [
+   "France",
    1.2
   ],
   [
@@ -446,7 +434,19 @@
    1.2
   ],
   [
-   "China",
+   "Niger",
+   1.2
+  ],
+  [
+   "North Korea",
+   1.2
+  ],
+  [
+   "Netherlands",
+   1.2
+  ],
+  [
+   "Sudan",
    1.1
   ],
   [
@@ -454,23 +454,11 @@
    1.1
   ],
   [
-   "Spain",
-   1.1
-  ],
-  [
-   "Sudan",
-   1.1
-  ],
-  [
-   "Rwanda",
-   1.1
-  ],
-  [
    "Mali",
    1.1
   ],
   [
-   "Japan",
+   "Spain",
    1.1
   ],
   [
@@ -478,19 +466,19 @@
    1.1
   ],
   [
-   "Pakistan",
-   1.0
+   "China",
+   1.1
   ],
   [
-   "Bolivia",
-   1.0
+   "Japan",
+   1.1
+  ],
+  [
+   "Rwanda",
+   1.1
   ],
   [
    "Uganda",
-   1.0
-  ],
-  [
-   "Ghana",
    1.0
   ],
   [
@@ -498,7 +486,43 @@
    1.0
   ],
   [
-   "Burundi",
+   "Bolivia",
+   1.0
+  ],
+  [
+   "Ghana",
+   1.0
+  ],
+  [
+   "Pakistan",
+   1.0
+  ],
+  [
+   "Kenya",
+   0.9
+  ],
+  [
+   "Malaysia",
+   0.9
+  ],
+  [
+   "Indonesia",
+   0.9
+  ],
+  [
+   "Ethiopia",
+   0.9
+  ],
+  [
+   "Yemen",
+   0.9
+  ],
+  [
+   "United Kingdom",
+   0.9
+  ],
+  [
+   "Honduras",
    0.9
   ],
   [
@@ -510,55 +534,19 @@
    0.9
   ],
   [
-   "Ethiopia",
-   0.9
-  ],
-  [
-   "Kenya",
-   0.9
-  ],
-  [
-   "United Kingdom",
-   0.9
-  ],
-  [
-   "Malaysia",
-   0.9
-  ],
-  [
-   "Yemen",
-   0.9
-  ],
-  [
-   "Honduras",
-   0.9
-  ],
-  [
    "Ecuador",
    0.9
   ],
   [
-   "Indonesia",
+   "Burundi",
    0.9
-  ],
-  [
-   "South Africa",
-   0.8
-  ],
-  [
-   "Myanmar",
-   0.8
-  ],
-  [
-   "Peru",
-   0.8
   ],
   [
    "Vietnam",
    0.8
   ],
   [
-   "Angola",
+   "South Africa",
    0.8
   ],
   [
@@ -566,15 +554,11 @@
    0.8
   ],
   [
-   "Burkina Faso",
+   "Papua New Guinea",
    0.8
   ],
   [
-   "Venezuela",
-   0.8
-  ],
-  [
-   "Madagascar",
+   "Peru",
    0.8
   ],
   [
@@ -582,7 +566,23 @@
    0.8
   ],
   [
-   "Papua New Guinea",
+   "Madagascar",
+   0.8
+  ],
+  [
+   "Venezuela",
+   0.8
+  ],
+  [
+   "Burkina Faso",
+   0.8
+  ],
+  [
+   "Myanmar",
+   0.8
+  ],
+  [
+   "Angola",
    0.8
   ],
   [
@@ -590,47 +590,11 @@
    0.7
   ],
   [
-   "Cote d'Ivoire",
-   0.7
-  ],
-  [
-   "Argentina",
-   0.7
-  ],
-  [
-   "Philippines",
-   0.7
-  ],
-  [
-   "Nigeria",
-   0.7
-  ],
-  [
-   "Tanzania",
-   0.7
-  ],
-  [
-   "Portugal",
-   0.7
-  ],
-  [
    "Nepal",
    0.7
   ],
   [
-   "Cuba",
-   0.7
-  ],
-  [
-   "Senegal",
-   0.7
-  ],
-  [
    "Haiti",
-   0.7
-  ],
-  [
-   "Guinea",
    0.7
   ],
   [
@@ -642,7 +606,43 @@
    0.7
   ],
   [
-   "India",
+   "Argentina",
+   0.7
+  ],
+  [
+   "Tanzania",
+   0.7
+  ],
+  [
+   "Nigeria",
+   0.7
+  ],
+  [
+   "Portugal",
+   0.7
+  ],
+  [
+   "Guinea",
+   0.7
+  ],
+  [
+   "Senegal",
+   0.7
+  ],
+  [
+   "Cote d'Ivoire",
+   0.7
+  ],
+  [
+   "Cuba",
+   0.7
+  ],
+  [
+   "Philippines",
+   0.7
+  ],
+  [
+   "Mozambique",
    0.6
   ],
   [
@@ -654,19 +654,15 @@
    0.6
   ],
   [
-   "Mozambique",
-   0.6
-  ],
-  [
    "Somalia",
    0.6
   ],
   [
-   "Australia",
-   0.5
+   "India",
+   0.6
   ],
   [
-   "Malawi",
+   "Australia",
    0.5
   ],
   [
@@ -678,19 +674,23 @@
    0.5
   ],
   [
+   "Malawi",
+   0.5
+  ],
+  [
    "Sri Lanka",
    0.4
   ]
  ],
  "share_since_1980s": [
   [
-   "Iran",
-   0.2,
+   "Ukraine",
+   0.1,
    2.4
   ],
   [
-   "Ukraine",
-   0.1,
+   "Iran",
+   0.2,
    2.4
   ],
   [
@@ -704,24 +704,19 @@
    2.1
   ],
   [
-   "Poland",
-   0.2,
-   2.0
-  ],
-  [
    "Romania",
-   -0.0,
+   0.0,
    2.0
   ],
   [
    "Turkey",
-   -0.0,
+   0.0,
    2.0
   ],
   [
-   "Jordan",
+   "Poland",
    0.2,
-   1.9
+   2.0
   ],
   [
    "Germany",
@@ -739,6 +734,11 @@
    1.9
   ],
   [
+   "Jordan",
+   0.2,
+   1.9
+  ],
+  [
    "Italy",
    -0.1,
    1.8
@@ -749,13 +749,13 @@
    1.8
   ],
   [
-   "Belgium",
-   0.1,
+   "United Arab Emirates",
+   0.2,
    1.8
   ],
   [
-   "United Arab Emirates",
-   0.2,
+   "Belgium",
+   0.1,
    1.8
   ]
  ],
@@ -783,35 +783,35 @@
   "2025": 7
  },
  "regions": {
-  "Arctic Ocean (NIAID)": 3.1,
-  "North America (NIAID)": 1.7,
-  "North Atlantic Ocean (NIAID)": 0.7,
-  "Kosovo": 1.7,
-  "Mediterranean Region (NIAID)": 1.3,
   "North Pacific Ocean (NIAID)": 0.8,
   "South China and Easter Archipelagic Seas (NIAID)": 0.8,
-  "Antarctica (NIAID)": 1.9,
-  "Asia (NIAID)": 1.9,
-  "South America (NIAID)": 1.1,
-  "Australia (NIAID)": 0.5,
-  "South Atlantic Ocean (NIAID)": 0.9,
-  "Europe (NIAID)": 2.1,
-  "Southern Ocean (NIAID)": 1.2,
+  "Kosovo": 1.7,
   "Baltic Sea (NIAID)": 2.1,
-  "Africa (NIAID)": 1.8,
-  "South Pacific Ocean (NIAID)": 0.6,
-  "Indian Ocean (NIAID": 0.7,
+  "Mediterranean Region (NIAID)": 1.3,
+  "Asia (NIAID)": 1.9,
+  "Australia (NIAID)": 0.5,
+  "World": 1.1,
+  "Arctic Ocean (NIAID)": 3.1,
   "Oceania (NIAID)": 1.2,
-  "World": 1.1
+  "North America (NIAID)": 1.7,
+  "South Atlantic Ocean (NIAID)": 0.9,
+  "North Atlantic Ocean (NIAID)": 0.7,
+  "Africa (NIAID)": 1.8,
+  "South America (NIAID)": 1.1,
+  "Europe (NIAID)": 2.1,
+  "Indian Ocean (NIAID": 0.7,
+  "Antarctica (NIAID)": 1.9,
+  "Southern Ocean (NIAID)": 1.2,
+  "South Pacific Ocean (NIAID)": 0.6
  },
  "n_warmer_1_5": 58,
  "small": [
   [
-   "Saudi Arabia",
+   "South Sudan",
    2.8
   ],
   [
-   "South Sudan",
+   "Saudi Arabia",
    2.8
   ],
   [
@@ -819,12 +819,20 @@
    2.7
   ],
   [
+   "Algeria",
+   2.6
+  ],
+  [
    "Belarus",
    2.6
   ],
   [
-   "Algeria",
-   2.6
+   "Tunisia",
+   2.5
+  ],
+  [
+   "Ukraine",
+   2.5
   ],
   [
    "Iraq",
@@ -835,23 +843,15 @@
    2.5
   ],
   [
-   "Ukraine",
-   2.5
-  ],
-  [
-   "Tunisia",
-   2.5
-  ],
-  [
-   "Moldova",
-   2.4
-  ],
-  [
    "Kuwait",
    2.4
   ],
   [
-   "Djibouti",
+   "Kazakhstan",
+   2.4
+  ],
+  [
+   "Moldova",
    2.4
   ]
  ]

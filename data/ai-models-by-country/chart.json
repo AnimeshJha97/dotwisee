@@ -1,0 +1,159 @@
+{
+ "asOf": "2026-12-17",
+ "year": 2026,
+ "bar": [
+  [
+   "United States",
+   246
+  ],
+  [
+   "China",
+   208
+  ],
+  [
+   "France",
+   23
+  ],
+  [
+   "South Korea",
+   22
+  ],
+  [
+   "United Arab Emirates",
+   8
+  ],
+  [
+   "United Kingdom",
+   8
+  ],
+  [
+   "Canada",
+   7
+  ],
+  [
+   "Hong Kong",
+   7
+  ],
+  [
+   "Germany",
+   4
+  ],
+  [
+   "Israel",
+   4
+  ],
+  [
+   "Japan",
+   4
+  ],
+  [
+   "Russia",
+   4
+  ],
+  [
+   "Finland",
+   2
+  ],
+  [
+   "Saudi Arabia",
+   2
+  ],
+  [
+   "Singapore",
+   2
+  ],
+  [
+   "Switzerland",
+   2
+  ],
+  [
+   "Australia",
+   1
+  ],
+  [
+   "Bulgaria",
+   1
+  ],
+  [
+   "Poland",
+   1
+  ],
+  [
+   "Ukraine",
+   1
+  ]
+ ],
+ "line": {
+  "x": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "series": [
+   {
+    "name": "United States",
+    "values": [
+     0,
+     2,
+     4,
+     27,
+     74,
+     155,
+     221,
+     246
+    ]
+   },
+   {
+    "name": "China",
+    "values": [
+     0,
+     0,
+     3,
+     5,
+     53,
+     112,
+     194,
+     208
+    ]
+   },
+   {
+    "name": "France",
+    "values": [
+     0,
+     0,
+     0,
+     2,
+     7,
+     17,
+     20,
+     23
+    ]
+   },
+   {
+    "name": "South Korea",
+    "values": [
+     0,
+     0,
+     3,
+     3,
+     11,
+     14,
+     18,
+     22
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "models": 542,
+  "withCountry": 541,
+  "usOrChina": 454,
+  "usAndChina": 0,
+  "joint": 16
+ }
+}

@@ -51,19 +51,25 @@ def label(month):
     return f"{names[int(month[5:]) - 1]} {month[:4]}"
 
 
+def newest_year(end, codes, least=30):
+    """The newest year ("2026") in which at least `least` countries have a month of data. In January no country has the new year yet."""
+    from dotdata import is_country
+    years = [m[:4] for e, m in end.items() if m and is_country(e, codes)]
+    return max(y for y in set(years) if sum(1 for x in years if x >= y) >= least)
+
+
 def share_report(source, only_users=False):
     """Everything a "<source>'s share of electricity, by country" post needs.
 
-    Countries: the latest 12 months each has, if they end this year. World and EU: their own latest 12 months, with the
+    Countries: the latest 12 months each has, if they end in the newest year that at least 30 countries have reached. World and EU: their own latest 12 months, with the
     same 12 months a year earlier. `history` is the yearly world share, for full years only (Ember's yearly data).
     """
-    from datetime import date
     from dotdata import is_country, rnd
 
     g, codes = generation(["total", source])
     tot, src = g["total"], g[source]
-    year = str(date.today().year)
     end = {e: latest(tot, e) for e in codes}
+    year = newest_year(end, codes)
     now = {}
     for e in codes:
         if end[e] and end[e][:4] == year and total(tot, e, end[e]):

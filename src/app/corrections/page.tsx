@@ -13,7 +13,7 @@ const corrections: { date: string; post: string; href: string; note: string }[] 
   {
     date: "28 December 2026",
     post: "Which Countries Build the Most Powerful AI Models?",
-    href: "/posts/ai-models-by-country-2026",
+    href: "/posts/ai-models-by-country",
     note: "We said models built jointly by several countries were left out of the chart. They are included, once for each country. We also gave the US and Chinese share of the country counts (81%) as a share of the models.",
   },
 ];

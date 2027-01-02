@@ -1,3 +1,4 @@
+import moved from "@/lib/moved.json";
 import type { Db } from "mongodb";
 import { topicName } from "@/lib/site";
 import type { EventDoc, SubscriberDoc, ViewDoc } from "./db";
@@ -34,8 +35,12 @@ export async function loadStats(db: Db, days: number, slug?: string) {
   const start = range[0];
   const views = db.collection<ViewDoc>("views");
   const events = db.collection<EventDoc>("events");
+  // Posts that changed address keep their history: old slugs count towards the new one.
+  const old = slug ? Object.entries(moved).filter(([, to]) => to === slug).map(([from]) => from) : [];
+  const slugs = slug ? { $in: [slug, ...old] } : undefined;
+  const now = { $set: { slug: { $switch: { branches: Object.entries(moved).map(([from, to]) => ({ case: { $eq: ["$slug", from] }, then: to })), default: "$slug" } } } };
   const match: Record<string, unknown> = { day: { $gte: start } };
-  if (slug) match.slug = slug;
+  if (slugs) match.slug = slugs;
 
   const [daily, perPost, refs, countries, devices, pages, eventCounts, likeCounts, engaged, live, subs, subDaily, lastCampaign] =
     await Promise.all([
@@ -48,7 +53,8 @@ export async function loadStats(db: Db, days: number, slug?: string) {
         .toArray(),
       views
         .aggregate<{ _id: string; views: number; visitors: number; ms: number; timed: number; scroll: number; deep: number }>([
-          { $match: { ...match, slug: slug ?? { $ne: null } } },
+          { $match: { ...match, slug: slugs ?? { $ne: null } } },
+          now,
           { $group: { _id: { s: "$slug", d: "$day", v: "$visitor" }, n: { $sum: 1 }, ms: { $sum: "$activeMs" }, timed: { $sum: { $cond: [{ $gt: ["$activeMs", 0] }, 1, 0] } }, scroll: { $sum: "$scroll" }, deep: { $sum: { $cond: [{ $gte: ["$scroll", 75] }, 1, 0] } } } },
           { $group: { _id: "$_id.s", views: { $sum: "$n" }, visitors: { $sum: 1 }, ms: { $sum: "$ms" }, timed: { $sum: "$timed" }, scroll: { $sum: "$scroll" }, deep: { $sum: "$deep" } } },
         ])
@@ -59,7 +65,7 @@ export async function loadStats(db: Db, days: number, slug?: string) {
       slug
         ? Promise.resolve([])
         : views.aggregate<{ _id: string; n: number }>([{ $match: { ...match, slug: null } }, { $group: { _id: "$path", n: { $sum: 1 } } }, { $sort: { n: -1 } }, { $limit: 10 }]).toArray(),
-      events.aggregate<{ _id: { name: string; slug: string | null }; n: number }>([{ $match: match }, { $group: { _id: { name: "$name", slug: "$slug" }, n: { $sum: 1 } } }]).toArray(),
+      events.aggregate<{ _id: { name: string; slug: string | null }; n: number }>([{ $match: match }, now, { $group: { _id: { name: "$name", slug: "$slug" }, n: { $sum: 1 } } }]).toArray(),
       db.collection<{ _id: string; n: number }>("likeCounts").find(slug ? { _id: slug } : {}).toArray(),
       views
         .aggregate<{ _id: null; ms: number; timed: number; scroll: number; n: number }>([
@@ -67,7 +73,7 @@ export async function loadStats(db: Db, days: number, slug?: string) {
           { $group: { _id: null, ms: { $sum: "$activeMs" }, timed: { $sum: { $cond: [{ $gt: ["$activeMs", 0] }, 1, 0] } }, scroll: { $sum: "$scroll" }, n: { $sum: 1 } } },
         ])
         .toArray(),
-      views.countDocuments({ ts: { $gte: new Date(Date.now() - 30 * 60_000) }, ...(slug ? { slug } : {}) }),
+      views.countDocuments({ ts: { $gte: new Date(Date.now() - 30 * 60_000) }, ...(slugs ? { slug: slugs } : {}) }),
       slug ? Promise.resolve([]) : db.collection<SubscriberDoc>("subscribers").aggregate<{ _id: string; n: number }>([{ $group: { _id: "$status", n: { $sum: 1 } } }]).toArray(),
       events.aggregate<{ _id: string; n: number }>([{ $match: { day: { $gte: start }, name: { $in: ["subscribe", "unsubscribe"] } } }, { $group: { _id: "$name", n: { $sum: 1 } } }]).toArray(),
       slug ? Promise.resolve(null) : db.collection("campaigns").find({}).sort({ ts: -1 }).limit(1).next(),

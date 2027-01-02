@@ -1,0 +1,283 @@
+{
+ "year": 2027,
+ "bar": [
+  [
+   "Taiwan",
+   23.1
+  ],
+  [
+   "Norway",
+   17.4
+  ],
+  [
+   "Singapore",
+   16.6
+  ],
+  [
+   "South Korea",
+   16.1
+  ],
+  [
+   "Netherlands",
+   8.2
+  ],
+  [
+   "United Arab Emirates",
+   7.8
+  ],
+  [
+   "Ireland",
+   7.5
+  ],
+  [
+   "Switzerland",
+   6.5
+  ],
+  [
+   "Sweden",
+   6.4
+  ],
+  [
+   "Japan",
+   4.3
+  ],
+  [
+   "Germany",
+   4.2
+  ],
+  [
+   "China",
+   3.9
+  ],
+  [
+   "Russia",
+   3.2
+  ],
+  [
+   "Spain",
+   2.0
+  ],
+  [
+   "Israel",
+   1.7
+  ],
+  [
+   "Italy",
+   1.2
+  ],
+  [
+   "Argentina",
+   0.6
+  ],
+  [
+   "France",
+   -0.2
+  ],
+  [
+   "Canada",
+   -0.2
+  ],
+  [
+   "Mexico",
+   -0.5
+  ],
+  [
+   "Indonesia",
+   -1.0
+  ],
+  [
+   "India",
+   -1.3
+  ],
+  [
+   "Saudi Arabia",
+   -1.3
+  ],
+  [
+   "Poland",
+   -1.5
+  ],
+  [
+   "Brazil",
+   -2.0
+  ],
+  [
+   "Turkey",
+   -2.4
+  ],
+  [
+   "Belgium",
+   -2.6
+  ],
+  [
+   "Australia",
+   -2.7
+  ],
+  [
+   "United Kingdom",
+   -3.2
+  ],
+  [
+   "United States",
+   -3.8
+  ]
+ ],
+ "usd": [
+  [
+   "China",
+   894
+  ],
+  [
+   "South Korea",
+   409
+  ],
+  [
+   "Taiwan",
+   253
+  ],
+  [
+   "Germany",
+   240
+  ],
+  [
+   "Japan",
+   190
+  ],
+  [
+   "Netherlands",
+   122
+  ],
+  [
+   "Singapore",
+   117
+  ],
+  [
+   "Norway",
+   113
+  ],
+  [
+   "Russia",
+   84
+  ],
+  [
+   "Switzerland",
+   76
+  ],
+  [
+   "Ireland",
+   56
+  ],
+  [
+   "United Arab Emirates",
+   55
+  ],
+  [
+   "Sweden",
+   49
+  ],
+  [
+   "Spain",
+   43
+  ],
+  [
+   "Italy",
+   33
+  ],
+  [
+   "Israel",
+   14
+  ],
+  [
+   "Argentina",
+   5
+  ],
+  [
+   "Canada",
+   -5
+  ],
+  [
+   "France",
+   -8
+  ],
+  [
+   "Mexico",
+   -11
+  ],
+  [
+   "Indonesia",
+   -15
+  ],
+  [
+   "Poland",
+   -18
+  ],
+  [
+   "Saudi Arabia",
+   -19
+  ],
+  [
+   "Belgium",
+   -21
+  ],
+  [
+   "Turkey",
+   -47
+  ],
+  [
+   "Brazil",
+   -56
+  ],
+  [
+   "India",
+   -59
+  ],
+  [
+   "Australia",
+   -60
+  ],
+  [
+   "United Kingdom",
+   -144
+  ],
+  [
+   "United States",
+   -1319
+  ]
+ ],
+ "facts": {
+  "top": [
+   "Taiwan",
+   23.1
+  ],
+  "second": [
+   "Norway",
+   17.4
+  ],
+  "third": [
+   "Singapore",
+   16.6
+  ],
+  "lowest": [
+   "United States",
+   -3.8
+  ],
+  "second_lowest": [
+   "United Kingdom",
+   -3.2
+  ],
+  "n_surplus": 17,
+  "n_deficit": 13,
+  "biggest_surplus_usd": [
+   "China",
+   894
+  ],
+  "second_surplus_usd": [
+   "South Korea",
+   409
+  ],
+  "biggest_deficit_usd": [
+   "United States",
+   -1319
+  ]
+ }
+}

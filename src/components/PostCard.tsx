@@ -10,17 +10,25 @@ import { TopicChip } from "./TopicChip";
  */
 export function previewImage(post: PostMeta): string | undefined {
   // ?v= changes when the thumb design changes, so browsers drop their cached copy.
-  if (post.chart) return `/posts/${post.slug}/thumb?v=3`;
+  if (post.chart) return `/posts/${post.slug}/thumb?v=4`;
   return post.image;
 }
 
-function Thumb({ post, eager = false, fill = false }: { post: PostMeta; eager?: boolean; fill?: boolean }) {
+/** "Updated 2 Jan 2027" once a post has been refreshed, else the day it was published. */
+export function PostDate({ post }: { post: PostMeta }) {
+  const refreshed = post.updated && post.updated > post.date ? post.updated : undefined;
+  return (
+    <time dateTime={refreshed ?? post.date} className="text-xs text-zinc-500">
+      {refreshed ? `Updated ${formatDate(refreshed)}` : formatDate(post.date)}
+    </time>
+  );
+}
+
+function Thumb({ post, eager = false }: { post: PostMeta; eager?: boolean }) {
   const src = previewImage(post);
-  // fill: stretch to the card's height on wide screens; the image is centred and the topic tint
-  // around it matches the image's own background.
   return (
     <div
-      className={`aspect-[16/9] overflow-hidden ${fill ? "md:flex md:aspect-auto md:h-full md:items-center" : ""}`}
+      className="aspect-[16/9] overflow-hidden"
       style={{ background: topicOf(post.tags[0] ?? "").tint }}
     >
       {src ? (
@@ -32,7 +40,7 @@ function Thumb({ post, eager = false, fill = false }: { post: PostMeta; eager?: 
           height={450}
           loading={eager ? "eager" : "lazy"}
           fetchPriority={eager ? "high" : undefined}
-          className={`w-full object-cover transition-transform duration-300 group-hover:scale-[1.02] ${fill ? "h-full md:h-auto" : "h-full"}`}
+          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
         />
       ) : (
         <div className="flex h-full w-full items-center justify-center p-5">
@@ -46,13 +54,13 @@ function Thumb({ post, eager = false, fill = false }: { post: PostMeta; eager?: 
 /** Big card for the lead story: preview image, headline and summary. */
 export function FeatureCard({ post, lead = false }: { post: PostMeta; lead?: boolean }) {
   return (
-    <article className="card group relative grid overflow-hidden md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+    <article className="card group relative grid overflow-hidden">
       <span className="absolute inset-x-0 top-0 z-10 h-1.5" style={{ background: topicOf(post.tags[0] ?? "").color }} aria-hidden="true" />
-      <Thumb post={post} eager={lead} fill />
-      <div className="p-5 sm:p-7 md:self-center">
+      <Thumb post={post} eager={lead} />
+      <div className="p-5 sm:p-7">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           {post.tags[0] && <TopicChip tag={post.tags[0]} />}
-          <time dateTime={post.date} className="text-xs text-zinc-500">{formatDate(post.date)}</time>
+          <PostDate post={post} />
           {post.sample && <SampleBadge />}
         </div>
         <h2 className={`mt-3 font-serif font-bold leading-[1.15] tracking-tight ${lead ? "text-[1.7rem] sm:text-[2rem]" : "text-2xl"}`}>
@@ -78,7 +86,7 @@ export function PostCard({ post }: { post: PostMeta }) {
       <div className="flex flex-1 flex-col p-5">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           {post.tags[0] && <TopicChip tag={post.tags[0]} />}
-          <time dateTime={post.date} className="text-xs text-zinc-500">{formatDate(post.date)}</time>
+          <PostDate post={post} />
         </div>
         <h3 className="mt-2.5 font-serif text-lg font-bold leading-snug tracking-tight">
           <Link href={`/posts/${post.slug}`} className="after:absolute after:inset-0 group-hover:text-[var(--dw-blue-text)]">
@@ -87,39 +95,6 @@ export function PostCard({ post }: { post: PostMeta }) {
         </h3>
       </div>
     </article>
-  );
-}
-
-/** Row for long lists: small preview image on the left, headline and summary on the right. */
-export function PostRow({ post }: { post: PostMeta }) {
-  const src = previewImage(post);
-  return (
-    <li className="group relative flex gap-4 px-4 py-4 sm:px-5">
-      <div className="w-28 shrink-0 self-start overflow-hidden rounded-lg sm:w-40" style={{ background: topicOf(post.tags[0] ?? "").tint }}>
-        <div className="aspect-[16/9]">
-          {src ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={src} alt="" width={800} height={450} loading="lazy" className="h-full w-full object-cover" />
-          ) : (
-            <div className="flex h-full w-full items-center justify-center p-2">
-              <DotsPlaceholder />
-            </div>
-          )}
-        </div>
-      </div>
-      <div className="min-w-0">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          {post.tags[0] && <TopicChip tag={post.tags[0]} />}
-          <time dateTime={post.date} className="text-xs text-zinc-500">{formatDate(post.date)}</time>
-        </div>
-        <h3 className="mt-1.5 font-serif text-base font-bold leading-snug sm:text-lg">
-          <Link href={`/posts/${post.slug}`} className="after:absolute after:inset-0 group-hover:text-[var(--dw-blue-text)]">
-            {post.title}
-          </Link>
-        </h3>
-        {post.summary && <p className="mt-1 hidden text-sm text-zinc-600 sm:block">{post.summary}</p>}
-      </div>
-    </li>
   );
 }
 
@@ -132,7 +107,7 @@ export function PostLine({ post, index }: { post: PostMeta; index: number }) {
         <Link href={`/posts/${post.slug}`} className="font-medium leading-snug after:absolute after:inset-0 group-hover:text-[var(--dw-blue-text)]">
           {post.title}
         </Link>
-        <p className="mt-0.5 text-xs text-zinc-500">{formatDate(post.date)}</p>
+        <p className="mt-0.5"><PostDate post={post} /></p>
       </div>
     </li>
   );

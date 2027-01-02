@@ -27,7 +27,7 @@ save("most-world-cup-goals-by-country", {
     "per_match": sorted(([x, rnd(scored[x] / played[x], 2)] for x in played if played[x] >= 30), key=lambda r: -r[1])})
 tot = {y: [r for r in one if r[0] == y] for y in T}
 dist = Counter(min(r[3] + r[4], 7) for r in one)
-save("world-cup-goals-per-match-1930-2026", {
+save("world-cup-goals-per-match", {
     "matches_by_goals_pct": [[str(k) if k < 7 else "7 or more", rnd(100 * dist[k] / len(one), 1)] for k in range(8)], "n": len(one),
     "era": {f"{a}-{b}": rnd(sum(r[3] + r[4] for r in one if a <= r[0] <= b) / sum(1 for r in one if a <= r[0] <= b), 2) for a, b in ((1930, 1958), (1962, 1990), (1994, 2022), (2026, 2026))},
     "goalless_pct": {y: rnd(100 * sum(1 for r in rs if r[3] + r[4] == 0) / len(rs), 1) for y, rs in tot.items()},
@@ -37,7 +37,7 @@ save("world-cup-goals-per-match-1930-2026", {
     "teams": {y: len({x for r in rs for x in r[1:3]}) for y, rs in tot.items()}})
 fin = {y: next((r for r in rs if r[7] == "Final"), None) for y, rs in tot.items()}
 tour = Counter(x for x, _ in by_t)
-save("world-cup-winners-1930-2026", {
+save("world-cup-winners", {
     "list": [[y, w, r, f"{fin[y][3]}-{fin[y][4]}" if fin[y] else "final group", ("penalties" if fin[y][6] else "extra time" if fin[y][5] else "") if fin[y] else ""] for y, (w, r) in champ.items()],
     "finals": Counter(x for w, r in champ.values() for x in (w, r)).most_common(), "appearances": tour.most_common(12),
     "titles_per_10": sorted(([w, rnd(10 * n / tour[w], 1), n, tour[w]] for w, n in Counter(w for w, _ in champ.values()).items()), key=lambda r: -r[1]),
@@ -54,13 +54,13 @@ for d, e, x in ms:
 med = lambda v: sorted(v)[len(v) // 2]
 yr = range(2012, 2027)
 cross = {k: next([d, e] for d, e, x in ms if x >= k_) for k, k_ in (("1e21", 1e21), ("1e22", 1e22), ("1e23", 1e23), ("1e24", 1e24), ("1e25", 1e25), ("1e26", 1e26)) if any(x >= k_ for *_, x in ms)}
-save("ai-training-compute-2010-2026", {"records_1e21": [[e, d[:4], rnd(x / 1e21, 3)] for d, e, x in rec], "first_over": cross, "median_1e21": {y: rnd(med([x for d, _, x in ms if d[:4] == str(y)]) / 1e21, 3) for y in yr if any(d[:4] == str(y) for d, *_ in ms)},
+save("ai-training-compute", {"records_1e21": [[e, d[:4], rnd(x / 1e21, 3)] for d, e, x in rec], "first_over": cross, "median_1e21": {y: rnd(med([x for d, _, x in ms if d[:4] == str(y)]) / 1e21, 3) for y in yr if any(d[:4] == str(y) for d, *_ in ms)},
                                        "n_by_year": {y: sum(1 for d, *_ in ms if d[:4] == str(y)) for y in yr}, "best_by_year_1e24": {y: max((rnd(x / 1e24, 5), e) for d, e, x in ms if d[:4] == str(y)) for y in yr},
                                        "over_1e25_by_year": {y: sum(1 for d, _, x in ms if d[:4] == str(y) and x >= 1e25) for y in range(2022, 2027)}})
-k = json.load(open("data/ai-models-by-country-2026/chart.json"))
+k = json.load(open("data/ai-models-by-country/chart.json"))
 ser = {r["name"]: r["values"] for r in k["line"]["series"]}
 new = {c: [b - a for a, b in zip([0] + v, v)] for c, v in ser.items()}
 from common import owid_population
 P = owid_population(2026)
-save("ai-models-by-country-2026", {"new_each_year": new, "years": k["line"]["x"], "china_per_100_us": [rnd(100 * c / u) if u else None for c, u in zip(ser["China"], ser["United States"])],
+save("ai-models-by-country", {"new_each_year": new, "years": k["line"]["x"], "china_per_100_us": [rnd(100 * c / u) if u else None for c, u in zip(ser["China"], ser["United States"])],
                                    "per_10m_people": sorted(([e, rnd(n / P[e] * 1e7, 1), n] for e, n in k["bar"] if e in P), key=lambda r: -r[1]), "others_total": sum(n for e, n in k["bar"] if e not in ("United States", "China"))})

@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import moved from "./src/lib/moved.json";
 
 const nextConfig: NextConfig = {
   // Server routes that read post files at request time (stats, likes, new-post emails).
@@ -13,8 +14,8 @@ const nextConfig: NextConfig = {
   // Posts that were replaced by a newer-data version keep their old address working.
   async redirects() {
     return [
-      { source: "/posts/electricity-use-per-person-2024", destination: "/posts/electricity-use-per-person-2025", permanent: true },
-      { source: "/posts/ai-models-by-country-2025", destination: "/posts/ai-models-by-country-2026", permanent: true },
+      // Post addresses carried a year until 2 Jan 2027. Now a post keeps one address and is updated in place.
+      ...Object.entries(moved).map(([from, to]) => ({ source: `/posts/${from}`, destination: `/posts/${to}`, permanent: true })),
       // The "India vs the world" topic was retired on 20 Dec 2026 (the site no longer singles out a country).
       { source: "/topics/india", destination: "/posts", permanent: true },
     ];

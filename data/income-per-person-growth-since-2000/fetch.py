@@ -1,4 +1,4 @@
-"""Growth in real GDP per person from 2000 to 2026 in the 30 largest economies, computed from IMF WEO real GDP growth and population.
+"""Growth in real GDP per person from 2000 to 2027 in the 30 largest economies, computed from IMF WEO real GDP growth and population.
 
 Run: python3 data/income-per-person-growth-since-2000/fetch.py > data/income-per-person-growth-since-2000/chart.json
 """
@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "_lib"))
 from dotdata import emit, imf, imf_countries, imf_largest, imf_name, imf_population, rnd  # noqa: E402
 
-Y, START = 2026, 2000
+Y, START = 2027, 2000
 g = imf("NGDP_RPCH")  # real GDP growth, %
 lp = imf("LP")        # population, millions
 top = [c for c in imf_largest(Y, 40) if all(t in g.get(c, {}) for t in range(START + 1, Y + 1)) and START in lp.get(c, {})][:30]

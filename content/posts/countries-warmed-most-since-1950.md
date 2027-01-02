@@ -1,15 +1,17 @@
 ---
-title: "The Countries That Warmed the Most Since the 1950s"
+title: "Countries That Warmed the Most Since 1950 (2027 Update)"
 date: "2026-12-20"
-updated: "2026-12-31"
-checked: "2026-12-31"
+updated: "2027-01-02"
+checked: "2027-01-02"
 summary: "The world warmed 1.1°C between the 1950s and 2017–2026. Saudi Arabia and South Sudan warmed most, 2.8°C, among 93 countries of 10M+ people."
+scene: "heat"
+poster: "These Countries Heated Up Most"
 tags: ["climate", "countries"]
 region: "global"
 kind: "history"
 dataYear: 2026
 sources: ["https://ourworldindata.org/grapher/annual-temperature-anomalies", "https://ourworldindata.org/grapher/country-level-monthly-temperature-anomalies", "https://climate.copernicus.eu/climate-reanalysis"]
-related: ["hottest-years-2026", "biggest-co2-emitters-2025", "cumulative-co2-emissions-1750-2025", "wildfire-area-burned-2026"]
+related: ["hottest-years", "biggest-co2-emitters", "cumulative-co2-emissions", "wildfire-area-burned"]
 faq:
   - q: "How much has the world warmed since the 1950s?"
     a: "The world's average surface temperature was 1.1°C higher in 2017–2026 than in the 1950s. Land warms faster than the oceans, so most countries warmed more than that."
@@ -123,8 +125,8 @@ small rise in a place that is already hot, such as India, can also do more harm 
 
 The figures for the 1950s are less certain, because there were fewer weather stations and no satellites. ERA5 fills the gaps with a weather model. Differences
 of a tenth of a degree between two countries should be treated as a tie. For the world as a whole, see
-[the hottest years on record](/posts/hottest-years-2026), and for who released the CO2, see
-[emissions since 1750](/posts/cumulative-co2-emissions-1750-2025).
+[the hottest years on record](/posts/hottest-years), and for who released the CO2, see
+[emissions since 1750](/posts/cumulative-co2-emissions).
 
 ## How we made this
 

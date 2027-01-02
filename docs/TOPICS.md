@@ -101,8 +101,8 @@ Full plan with reasons: https://claude.ai/artifact/2ZDm5MT3FsaYZhvEjTh9xM
 - [x] 82. Women in parliament by country (current, 2025). Source: V-Dem via OWID. → women-in-parliament
 - [x] 83. The most forested countries (current, 2025). Source: FAO Forest Resources Assessment 2025 via OWID. → forest-area-by-country
 - [x] 85. The cheapest and most expensive countries to live in (current, 2026). Source: IMF WEO, price level = NGDPD / PPPGDP. → most-expensive-countries
-- [ ] 86. How long people live, by country (current, 2026). Source: UN WPP via OWID (life-expectancy-at-birth-including-the-un-projections, projected column). UN projection: say so.
-- [ ] 87. Where war has killed the most people in 2026 (current, 2026 so far). Source: UCDP via OWID (deaths-in-armed-conflicts-by-country). **Check:** the 2026 figures cover part of the year; find which months in OWID's notes and state them, or skip.
+- [ ] 86. How long people live, by country (current, 2026). Source: UN WPP via OWID (life-expectancy-at-birth-including-the-un-projections, projected column). UN projection: say so. (skipped 2027-01-02: already published as life-expectancy; refresh that post instead)
+- [ ] 87. Where war has killed the most people in 2026 (current, 2026 so far). Source: UCDP via OWID (deaths-in-armed-conflicts-by-country). **Check:** the 2026 figures cover part of the year; find which months in OWID's notes and state them, or skip. (skipped 2027-01-02: already published as conflict-deaths; refresh that post instead)
 - [x] 88. The oldest and youngest countries: median age (current, 2026). Source: UN WPP via OWID (median-age, projected column). → median-age-by-country
 - [ ] 89. Oil prices: the biggest highs and crashes (history, 1987-2026). Source: EIA via DataHub (datasets/oil-prices, Brent monthly, public domain).
 - [ ] 90. How much governments collect: revenue as a share of GDP (current, 2026). Source: IMF Fiscal Monitor (GGR_G01_GDP_PT).
